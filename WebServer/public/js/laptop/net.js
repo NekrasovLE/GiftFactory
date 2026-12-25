@@ -1,7 +1,31 @@
 // Copyright NekrasovLE. All Rights Reserved.
 // WebSocket client (/ws?role=laptop), reconnect, and server protocol handlers
 
-import { getSelectedColor, playerId, profile, serverState, setKnownGroupEpoch } from './state.js';
+import {
+  game,
+  getSelectedColor,
+  playerId,
+  profile,
+  readStorage,
+  serverState,
+  setKnownGroupEpoch,
+} from './state.js';
+
+function syncPersonalStatsFromRecord(p) {
+  if (!p || typeof p !== 'object') return;
+  if (Number.isFinite(Number(p.giftsSent))) {
+    game.giftsSent = Math.max(game.giftsSent, Number(p.giftsSent));
+  }
+  if (Number.isFinite(Number(p.maxCombo))) {
+    game.maxCombo = Math.max(game.maxCombo, Number(p.maxCombo));
+  }
+  if (Number.isFinite(Number(p.virusesFixed))) {
+    game.virusesDefeated = Math.max(game.virusesDefeated, Number(p.virusesFixed));
+  }
+  if (p.currentCombo !== undefined && Number.isFinite(Number(p.currentCombo))) {
+    game.combo = Math.max(game.combo, Number(p.currentCombo));
+  }
+}
 
 let ws = null;
 let wsReconnectTimer = null;
@@ -102,8 +126,9 @@ export function applyServerState(s, skipEpochCheck = false) {
 
   if (Array.isArray(s.leaderboard)) {
     const me = s.leaderboard.find((p) => p.id === playerId);
-    if (me && me.difficulty) {
-      serverState.difficulty = me.difficulty;
+    if (me) {
+      if (me.difficulty) serverState.difficulty = me.difficulty;
+      syncPersonalStatsFromRecord(me);
     } else if (s.globalDifficulty) {
       serverState.difficulty = s.globalDifficulty;
     }
@@ -190,12 +215,15 @@ export function connectWS() {
       if (msg.state) applyServerState(msg.state, true);
       if (profile.registered) {
         sendRegister();
+      } else if (readStorage(sessionStorage, 'gf_registered') === '1' && profile.name && profile.name.trim()) {
+        handlers.onAutoResumeShift?.();
       }
       return;
     }
 
-    if (msg.type === 'PLAYER_REGISTERED' && msg.player && msg.player.difficulty) {
-      serverState.difficulty = msg.player.difficulty;
+    if (msg.type === 'PLAYER_REGISTERED' && msg.player) {
+      if (msg.player.difficulty) serverState.difficulty = msg.player.difficulty;
+      syncPersonalStatsFromRecord(msg.player);
     }
 
     if (msg.type === 'SESSION_RESET') {

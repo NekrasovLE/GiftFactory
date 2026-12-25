@@ -223,6 +223,9 @@ export function resetRegistrationFormForNewGroup() {
   }
   try {
     sessionStorage.removeItem('gf_last_name');
+    sessionStorage.removeItem('gf_registered');
+    sessionStorage.removeItem('gf_wrap_color');
+    sessionStorage.removeItem('gf_wrap_pattern');
   } catch {
     // ignore
   }
@@ -406,14 +409,17 @@ export function redrawPatternThumbnails() {
   });
 }
 
-export function startShift() {
+export function startShift(silent = false) {
   if (game.started) return;
-  const cleanName = (el.regName.value || '').trim() || 'Инженер';
+  const cleanName = (el.regName.value || '').trim() || profile.name || 'Инженер';
   profile.name = cleanName;
   profile.registered = true;
   writeStorage(sessionStorage, 'gf_last_name', cleanName);
+  writeStorage(sessionStorage, 'gf_registered', '1');
+  writeStorage(sessionStorage, 'gf_wrap_color', profile.wrapColorId);
+  writeStorage(sessionStorage, 'gf_wrap_pattern', profile.wrapPatternId);
 
-  sfx.startShift();
+  if (!silent) sfx.startShift();
   sendRegister();
 
   el.regOverlay.classList.add('is-hidden');

@@ -526,6 +526,34 @@ function tests() {
     assert.strictEqual(errCalls[0].meta.role, 'laptop');
     assert.strictEqual(errCalls[0].meta.line, 123);
   }
+
+  // 16. Offline same-name reclaim preserves personal gifts & avoids duplicate leaderboard rows on tab reopen
+  {
+    const room = createRoom({ stats: makeStats() });
+    const admin = makeWs('admin');
+    const kidA = makeWs('laptop');
+    room.addClient(admin, 'admin');
+    room.addClient(kidA, 'laptop');
+    register(room, kidA, 'old_tok', 'Алиса');
+    room.handleMessage(admin, { type: 'ADMIN_SET_SETTINGS', targetCount: 200, autoTarget: false, virusEnabled: false });
+    room.handleMessage(admin, { type: 'ADMIN_START' });
+    for (let i = 0; i < 5; i++) {
+      room.handleMessage(kidA, { type: 'GIFT_COMPLETED', countAdded: 1 });
+    }
+    assert.strictEqual(stateFrom(admin).sessionCount, 5);
+    room.removeClient(kidA);
+
+    // Same kid reopens browser with a fresh token and lowercase same name
+    const kidB = makeWs('laptop');
+    room.addClient(kidB, 'laptop');
+    register(room, kidB, 'new_tok', 'алиса');
+    const regMsg = kidB.sent.filter((m) => m.type === 'PLAYER_REGISTERED').pop();
+    assert.ok(regMsg && regMsg.player, 'PLAYER_REGISTERED must be sent');
+    assert.strictEqual(regMsg.player.giftsSent, 5, 'reclaimed player must keep giftsSent === 5');
+    assert.strictEqual(stateFrom(admin).leaderboard.length, 1, 'no duplicate leaderboard row allowed');
+    assert.strictEqual(stateFrom(admin).leaderboard[0].giftsSent, 5);
+    assert.strictEqual(stateFrom(admin).sessionCount, 5, 'sessionCount must stay untouched');
+  }
 }
 
 try {

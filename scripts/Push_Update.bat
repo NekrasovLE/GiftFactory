@@ -26,7 +26,12 @@ if errorlevel 1 (
 echo [1/4] Running unit tests...
 node WebServer\test_unit.js
 if errorlevel 1 (
-  echo [ERROR] Unit tests failed. Push aborted.
+  echo [ERROR] Server unit tests failed. Push aborted.
+  goto :fail
+)
+node WebServer\test_client.js
+if errorlevel 1 (
+  echo [ERROR] Client unit tests failed. Push aborted.
   goto :fail
 )
 

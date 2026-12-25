@@ -786,12 +786,26 @@ function createRoom({ stats, adminPin = null, logger = NOOP_LOGGER }) {
 
   function handleRegister(ws, msg) {
     const token = cleanToken(msg.playerId || ws.playerId) || 'p_' + Math.random().toString(36).slice(2, 10);
-    const existing = players.get(token);
     const cleanName = cleanString(msg.name, 16, 'Инженер') || 'Инженер';
     const wrapColor = cleanHexColor(msg.wrapColor, '#3b82f6');
     const wrapPattern = cleanSlug(msg.wrapPattern, 32, 'stars');
     const clientType =
       ws.role === 'player' || msg.client === 'ue5_laptop' || msg.clientType === 'UE5' ? 'UE5' : 'Web';
+
+    let existing = players.get(token);
+    let reclaimed = false;
+    if (!existing) {
+      const targetName = cleanName.trim().toLowerCase();
+      for (const p of players.values()) {
+        if (p.registered && !p.online && p.name.trim().toLowerCase() === targetName) {
+          players.delete(p.id);
+          p.id = token;
+          existing = p;
+          reclaimed = true;
+          break;
+        }
+      }
+    }
 
     const record = existing || {
       id: token,
@@ -829,6 +843,8 @@ function createRoom({ stats, adminPin = null, logger = NOOP_LOGGER }) {
     recalcAutoTarget();
     if (!existing) {
       pushEvent(`👋 К линии подключился инженер ${record.name} (${clientType})`, 'info');
+    } else if (reclaimed) {
+      pushEvent(`🔄 Инженер ${record.name} вернулся на линию (прогресс сохранён: ${record.giftsSent} 🎁)`, 'info');
     }
 
     sendSafe(ws, {

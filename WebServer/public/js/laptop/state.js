@@ -36,8 +36,8 @@ export function rotatePlayerId() {
 
 export const profile = {
   name: readStorage(sessionStorage, 'gf_last_name') || '',
-  wrapColorId: 'crimson',
-  wrapPatternId: 'foton',
+  wrapColorId: readStorage(sessionStorage, 'gf_wrap_color') || 'crimson',
+  wrapPatternId: readStorage(sessionStorage, 'gf_wrap_pattern') || 'foton',
   registered: false,
 };
 

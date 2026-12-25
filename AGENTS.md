@@ -27,6 +27,7 @@ Instructions for AI coding agents working in this repository.
 | Offline update from release zip | `scripts\Update_From_Zip.bat` |
 | Run server manually | `node WebServer\server.js` |
 | Run unit tests | `node WebServer\test_unit.js` |
+| Run client unit tests | `node WebServer\test_client.js` |
 | Run 15-laptop simulation test | `node WebServer\test_sim15.js` |
 | Syntax-check JS files | `node -c WebServer\public\js\laptop\main.js` |
 

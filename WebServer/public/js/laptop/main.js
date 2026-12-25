@@ -69,6 +69,7 @@ import {
   setFotonMood,
   setUiHooks,
   showVictory,
+  startShift,
   syncMuteButton,
   updateHud,
   updateOrderTimerDom,
@@ -113,6 +114,9 @@ let lastServerPhase = serverState.phase;
 
 setNetHandlers({
   onWsStatusChange: updateWsIndicator,
+  onAutoResumeShift: () => {
+    if (!game.started) startShift(true);
+  },
   onServerStateApplied: () => {
     const prevPhase = lastServerPhase;
     const nextPhase = serverState.phase;
