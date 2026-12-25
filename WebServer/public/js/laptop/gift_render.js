@@ -514,9 +514,6 @@ export function drawBow25D(ctx, bowShape, size, lidCenterY, topAnchorScale, bowA
   if (!imgReady(bowImg)) return;
   const bowS = size * 0.52 * topAnchorScale * (1 + bowAnim * 0.22);
   ctx.save();
-  ctx.shadowColor = 'rgba(0, 0, 0, 0.42)';
-  ctx.shadowBlur = 8;
-  ctx.shadowOffsetY = 3;
   ctx.drawImage(bowImg, -bowS * 0.5, lidCenterY - bowS * 0.58, bowS, bowS);
   ctx.restore();
 }
@@ -548,8 +545,6 @@ export function drawTopper25D(ctx, topper, size, lidCenterY, topAnchorScale, top
   }
 
   ctx.save();
-  ctx.shadowColor = 'rgba(56, 232, 255, 0.55)';
-  ctx.shadowBlur = 10;
   ctx.drawImage(topImg, -topS * 0.5, topY, topS, topS);
   ctx.restore();
 }

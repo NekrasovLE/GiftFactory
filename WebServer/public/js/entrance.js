@@ -471,8 +471,14 @@
       // Slight horizontal perspective squash to reinforce glass depth angle
       ctx.scale(0.94, 1);
       ctx.globalAlpha = alpha;
-      ctx.shadowColor = 'rgba(56, 232, 255, 0.80)';
-      ctx.shadowBlur = 16 * (cover.w / 1920);
+      const auraR = drawH * 0.54;
+      const aura = ctx.createRadialGradient(0, bobY - kh * 0.02, auraR * 0.14, 0, bobY - kh * 0.02, auraR);
+      aura.addColorStop(0, 'rgba(56, 232, 255, 0.36)');
+      aura.addColorStop(1, 'rgba(56, 232, 255, 0)');
+      ctx.fillStyle = aura;
+      ctx.beginPath();
+      ctx.arc(0, bobY - kh * 0.02, auraR, 0, Math.PI * 2);
+      ctx.fill();
       ctx.drawImage(sprite, -drawW * 0.5, -drawH * 0.5 + bobY - kh * 0.02, drawW, drawH);
       ctx.restore();
     };

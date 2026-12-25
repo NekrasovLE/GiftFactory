@@ -9,12 +9,17 @@
 //  5. Ice Freeze micro-event (4 clickable shards -> unfreeze).
 //  6. Victory lock (no btn-victory-close in HTML, victory-wait-note present) & new group name reset.
 //  7. groupEpoch change detection in laptop/net.js.
+//  8. Personal progress restore across reload & gf_registered cleanup.
+//  9. Capsule client runtime (layout, state, gifts, Virus hit/steal, physics, renderFrame).
+// 10. Laptop Belt Virus, all 5 Station Hack modes & Bow Connect-the-Dots runtime.
+// 11. FORCE_RELOAD, serverBootId LOBBY auto-reload vs PLAYING no-reload & CLIENT_ERROR reporter.
+// 12. GiftFactory_Release.zip integrity (pure-Node ZIP central directory check).
 
 const assert = require('assert');
 const fs = require('fs');
 const path = require('path');
 const Module = require('module');
-const { pathToFileURL } = require('url');
+const { fileURLToPath, pathToFileURL } = require('url');
 
 const ROOT_DIR = path.resolve(__dirname, '..');
 const PUBLIC_DIR = path.join(__dirname, 'public');
@@ -137,30 +142,21 @@ function testStaticIntegrityAndHygiene() {
     }
   }
 
-  // Zero backdrop-filter in laptop & capsule CSS
-  for (const cssRel of ['css/workshop.css', 'css/capsule.css']) {
-    const css = fs.readFileSync(path.join(PUBLIC_DIR, cssRel), 'utf8');
-    assert.ok(!/backdrop-filter\s*:/i.test(css), `${cssRel} must not contain backdrop-filter`);
+  // ZERO backdrop-filter across ALL CSS files
+  const cssDir = path.join(PUBLIC_DIR, 'css');
+  for (const name of fs.readdirSync(cssDir)) {
+    if (!name.endsWith('.css')) continue;
+    const css = fs.readFileSync(path.join(cssDir, name), 'utf8');
+    assert.ok(!/backdrop-filter\s*:/i.test(css), `css/${name} must not contain backdrop-filter`);
   }
 
-  // Zero shadowBlur assignments in boss_arcade.js & capsule drawVirusWithPortal()
-  {
-    const arcadeCode = stripCommentsAndStrings(
-      fs.readFileSync(path.join(PUBLIC_DIR, 'js/laptop/boss_arcade.js'), 'utf8')
-    );
-    assert.ok(!/\.shadowBlur\s*=/.test(arcadeCode), 'js/laptop/boss_arcade.js must not assign .shadowBlur');
-
-    const capCode = stripCommentsAndStrings(
-      fs.readFileSync(path.join(PUBLIC_DIR, 'js/capsule/renderer.js'), 'utf8')
-    );
-    const fnStart = capCode.indexOf('function drawVirusWithPortal');
-    if (fnStart >= 0) {
-      const fnSlice = capCode.slice(fnStart, fnStart + 2500);
-      assert.ok(
-        !/\.shadowBlur\s*=\s*[1-9]/.test(fnSlice),
-        'capsule/renderer.js drawVirusWithPortal must not use heavy non-zero shadowBlur'
-      );
-    }
+  // ZERO .shadowBlur = and ZERO per-frame ctx.filter = across ALL JS files
+  const allJsFiles = walkJsFiles(JS_DIR);
+  for (const jf of allJsFiles) {
+    const rel = path.relative(ROOT_DIR, jf);
+    const code = stripCommentsAndStrings(fs.readFileSync(jf, 'utf8'));
+    assert.ok(!/\.shadowBlur\s*=/.test(code), `${rel} must not assign .shadowBlur`);
+    assert.ok(!/\bctx\.filter\s*=/.test(code), `${rel} must not assign per-frame ctx.filter`);
   }
 
   // All .bat files strictly pure 7-bit ASCII + CRLF
@@ -331,7 +327,15 @@ function installBrowserGlobals() {
   global.innerWidth = 1366;
   global.innerHeight = 768;
   global.devicePixelRatio = 1;
-  global.addEventListener = () => {};
+  const windowListeners = new Map();
+  global.addEventListener = (type, fn) => {
+    if (!windowListeners.has(type)) windowListeners.set(type, []);
+    windowListeners.get(type).push(fn);
+  };
+  global._dispatchWindowEvent = (type, ev) => {
+    const list = windowListeners.get(type) || [];
+    for (const fn of list) fn(ev);
+  };
   global.requestAnimationFrame = () => 0;
   global.Image = class MockImage {
     constructor() {
@@ -345,18 +349,37 @@ function installBrowserGlobals() {
     constructor() { this.state = 'suspended'; this.currentTime = 0; }
     resume() { return Promise.resolve(); }
   };
+  const createdSockets = [];
+  global._mockSockets = createdSockets;
   global.WebSocket = class MockWebSocket {
-    constructor() { this.readyState = 3; }
-    addEventListener() {}
-    send() {}
-    close() {}
+    constructor(url) {
+      this.url = url;
+      this.readyState = 0;
+      this.sent = [];
+      this._listeners = new Map();
+      createdSockets.push(this);
+    }
+    addEventListener(type, fn) {
+      if (!this._listeners.has(type)) this._listeners.set(type, []);
+      this._listeners.get(type).push(fn);
+    }
+    _emit(type, ev) {
+      for (const fn of this._listeners.get(type) || []) fn(ev);
+    }
+    send(raw) {
+      this.sent.push(JSON.parse(raw));
+    }
+    close() {
+      this.readyState = 3;
+    }
   };
   global.WebSocket.CONNECTING = 0;
   global.WebSocket.OPEN = 1;
   global.WebSocket.CLOSED = 3;
 
-  // Map root-relative `/js/...` browser ES module specifiers to local disk files
+  // Map root-relative `/js/...` specifiers & force ESM format (silences typeless warning)
   assert.strictEqual(typeof Module.registerHooks, 'function', 'Node 22.15+/24 module.registerHooks is required');
+  const publicJsPrefix = pathToFileURL(JS_DIR + path.sep).href;
   Module.registerHooks({
     resolve(specifier, context, nextResolve) {
       if (specifier.startsWith('/js/')) {
@@ -367,7 +390,43 @@ function installBrowserGlobals() {
       }
       return nextResolve(specifier, context);
     },
+    load(url, context, nextLoad) {
+      if (url.startsWith(publicJsPrefix) && url.endsWith('.js')) {
+        return {
+          format: 'module',
+          shortCircuit: true,
+          source: fs.readFileSync(fileURLToPath(url), 'utf8'),
+        };
+      }
+      return nextLoad(url, context);
+    },
   });
+}
+
+function readZipEntryNames(zipPath) {
+  const buf = fs.readFileSync(zipPath);
+  let eocdOffset = -1;
+  const minOffset = Math.max(0, buf.length - 65558);
+  for (let i = buf.length - 22; i >= minOffset; i--) {
+    if (buf.readUInt32LE(i) === 0x06054b50) {
+      eocdOffset = i;
+      break;
+    }
+  }
+  assert.ok(eocdOffset >= 0, 'valid ZIP EOCD record must exist');
+  const totalEntries = buf.readUInt16LE(eocdOffset + 10);
+  let ptr = buf.readUInt32LE(eocdOffset + 16);
+  const names = [];
+  for (let i = 0; i < totalEntries; i++) {
+    assert.strictEqual(buf.readUInt32LE(ptr), 0x02014b50, 'valid ZIP central directory header');
+    const nameLen = buf.readUInt16LE(ptr + 28);
+    const extraLen = buf.readUInt16LE(ptr + 30);
+    const commentLen = buf.readUInt16LE(ptr + 32);
+    const name = buf.toString('utf8', ptr + 46, ptr + 46 + nameLen).replace(/\\/g, '/');
+    names.push(name);
+    ptr += 46 + nameLen + extraLen + commentLen;
+  }
+  return names;
 }
 
 // ==================== CLIENT UNIT TESTS ====================
@@ -599,6 +658,162 @@ async function main() {
     assert.strictEqual(sessionStorage.getItem('gf_registered'), null, 'gf_registered must be cleared on new group');
     assert.strictEqual(sessionStorage.getItem('gf_wrap_color'), null, 'gf_wrap_color must be cleared on new group');
     assert.strictEqual(sessionStorage.getItem('gf_wrap_pattern'), null, 'gf_wrap_pattern must be cleared on new group');
+  }
+
+  // Test 9: Capsule client runtime (layout, state, gifts, Virus hit/steal, physics, renderFrame)
+  {
+    const capCfg = await import(toUrl('js/capsule/config.js'));
+    const capPhys = await import(toUrl('js/capsule/physics.js'));
+    const capRend = await import(toUrl('js/capsule/renderer.js'));
+    const capNet = await import(toUrl('js/capsule/net.js'));
+
+    capPhys.computeLayout();
+    capPhys.initAmbientScene();
+    capCfg.appState.connected = true;
+    capNet.applyServerState({
+      phase: 'PLAYING',
+      sessionCount: 25,
+      targetCount: 100,
+      progressPct: 25,
+      autoBalance: true,
+      virusAttack: {
+        active: true,
+        hp: 12,
+        maxHp: 12,
+        bossPhase: 2,
+        contributorsCount: 1,
+        requiredContributors: 2,
+        teamReady: false,
+      },
+      teamChallenge: {
+        active: true,
+        kind: 'gifts',
+        target: 5,
+        progress: 2,
+        remainingSeconds: 20,
+        title: 'Квест',
+      },
+    });
+    assert.strictEqual(capCfg.appState.progressPct, 25, 'capsule must store authoritative progressPct');
+    assert.strictEqual(capCfg.appState.autoBalance, true);
+    assert.strictEqual(capCfg.appState.virusHook.bossPhase, 2);
+
+    capPhys.spawnGiftBox({
+      id: 'g1',
+      playerName: 'Тест',
+      wrapColor: '#ef4444',
+      wrapPattern: 'foton',
+      isGold: true,
+    });
+    assert.ok(capCfg.particles.giftBoxes.length >= 1, 'spawnGiftBox must add box');
+
+    capPhys.triggerVirusHit(2, 'Тест');
+    capPhys.triggerVirusSteal(3);
+    capPhys.stepGiftPhysics(0.016);
+    capPhys.updateVirusAnimation(0.016, 1.0);
+    capPhys.updateParticlesAndCelebration(0.016, 1.0);
+    capRend.renderFrame(1.0);
+  }
+
+  // Test 10: Laptop Belt Virus, all 5 Station Hack modes & Bow Connect-the-Dots
+  {
+    game.started = true;
+    serverState.paused = false;
+    minigames.resetLocalMinigames();
+
+    minigames.startBeltVirus();
+    assert.strictEqual(game.beltVirus.active, true, 'beltVirus must activate');
+    minigames.hitBeltVirus();
+    minigames.hitBeltVirus();
+    minigames.hitBeltVirus();
+    assert.strictEqual(game.beltVirus.shredding, true, '3 hits must send beltVirus to shredder');
+    game.beltVirus.active = false;
+    game.beltVirus.shredding = false;
+
+    for (const mode of ['wires', 'calib', 'reboot', 'simon_code', 'spam_popups']) {
+      minigames.startStationHack(mode);
+      assert.strictEqual(game.stationHack.active, true, `hack mode ${mode} must activate`);
+      assert.strictEqual(game.stationHack.mode, mode, `hack mode must be ${mode}`);
+      minigames.closeStationHack(false);
+      assert.strictEqual(game.stationHack.active, false, `hack mode ${mode} must close cleanly`);
+    }
+
+    const mockGift = { id: 99, tier2Shape: null, step: 1, state: 'moving' };
+    minigames.startBowConnectDots(mockGift, 'classic');
+    assert.strictEqual(game.bowDots.active, true, 'bowDots must activate');
+    minigames.closeBowDots();
+    assert.strictEqual(game.bowDots.active, false, 'bowDots must close cleanly');
+  }
+
+  // Test 11: FORCE_RELOAD, serverBootId LOBBY auto-reload vs PLAYING no-reload & CLIENT_ERROR reporter
+  {
+    let reloads = 0;
+    global.location.reload = () => { reloads += 1; };
+    state.setKnownGroupEpoch('g_rel');
+
+    net.connectWS();
+    const sock = global._mockSockets[global._mockSockets.length - 1];
+    assert.ok(sock, 'connectWS must create a WebSocket');
+    sock.readyState = 1;
+    sock._emit('open', {});
+
+    // First WELCOME sets boot id (no reload)
+    sock._emit('message', {
+      data: JSON.stringify({ type: 'WELCOME', state: { phase: 'LOBBY', serverBootId: 'boot_1', groupEpoch: 'g_rel' } }),
+    });
+    assert.strictEqual(reloads, 0, 'first WELCOME must not reload');
+
+    // Changed boot id during PLAYING must NOT reload active shift
+    sock._emit('message', {
+      data: JSON.stringify({ type: 'WELCOME', state: { phase: 'PLAYING', serverBootId: 'boot_2', groupEpoch: 'g_rel' } }),
+    });
+    assert.strictEqual(reloads, 0, 'changed boot id during PLAYING must NOT reload');
+
+    // Changed boot id during LOBBY MUST reload
+    sock._emit('message', {
+      data: JSON.stringify({ type: 'WELCOME', state: { phase: 'LOBBY', serverBootId: 'boot_3', groupEpoch: 'g_rel' } }),
+    });
+    assert.strictEqual(reloads, 1, 'changed boot id during LOBBY must reload');
+
+    // FORCE_RELOAD must always reload
+    sock._emit('message', { data: JSON.stringify({ type: 'FORCE_RELOAD', reason: 'admin' }) });
+    assert.strictEqual(reloads, 2, 'FORCE_RELOAD must trigger location.reload()');
+
+    // Window error event must report CLIENT_ERROR over open WebSocket
+    global._dispatchWindowEvent('error', {
+      message: 'TestError: sample',
+      filename: 'app.js',
+      lineno: 42,
+      colno: 7,
+      error: { stack: 'Error: sample\n  at app.js:42' },
+    });
+    const errMsg = sock.sent.find((m) => m.type === 'CLIENT_ERROR');
+    assert.ok(errMsg, 'window error must emit CLIENT_ERROR over WebSocket');
+    assert.strictEqual(errMsg.message, 'TestError: sample');
+    assert.strictEqual(errMsg.line, 42);
+  }
+
+  // Test 12: Release archive integrity (GiftFactory_Release.zip)
+  {
+    const zipPath = path.join(ROOT_DIR, 'GiftFactory_Release.zip');
+    if (fs.existsSync(zipPath)) {
+      const names = readZipEntryNames(zipPath);
+      const nameSet = new Set(names);
+      for (const req of [
+        'Start_GiftFactory.bat',
+        'WebServer/server.js',
+        'WebServer/node_modules/ws/index.js',
+        'scripts/Play_GiftFactory.bat',
+        'scripts/Update_From_Zip.bat',
+        'WebServer/data/daily_stats.json',
+      ]) {
+        assert.ok(nameSet.has(req), `GiftFactory_Release.zip missing required entry: ${req}`);
+      }
+      assert.ok(
+        !names.some((n) => n.startsWith('WebServer/logs/')),
+        'GiftFactory_Release.zip must NOT bundle WebServer/logs/'
+      );
+    }
   }
 
   console.log('[CLIENT] ALL CHECKS PASSED!');

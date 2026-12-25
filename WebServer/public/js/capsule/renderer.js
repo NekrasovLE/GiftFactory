@@ -154,8 +154,15 @@ export function drawFoton(t) {
     const drawH = f.height;
     const drawW = drawH * aspect;
 
-    ctx.shadowColor = 'rgba(56, 232, 255, 0.65)';
-    ctx.shadowBlur = 18;
+    // Cheap radial cyan rim aura behind Foton (replaces heavy shadowBlur pass)
+    const auraR = drawH * 0.54;
+    const aura = ctx.createRadialGradient(0, 0, auraR * 0.14, 0, 0, auraR);
+    aura.addColorStop(0, 'rgba(56, 232, 255, 0.34)');
+    aura.addColorStop(1, 'rgba(56, 232, 255, 0)');
+    ctx.fillStyle = aura;
+    ctx.beginPath();
+    ctx.arc(0, 0, auraR, 0, Math.PI * 2);
+    ctx.fill();
 
     if (appState.foton.blend < 1 && prevImg && prevImg.complete && prevImg.naturalWidth > 0) {
       const prevAspect = prevImg.naturalWidth / prevImg.naturalHeight;
@@ -166,7 +173,6 @@ export function drawFoton(t) {
     }
     ctx.drawImage(activeImg, -drawW * 0.5, -drawH * 0.5, drawW, drawH);
     ctx.globalAlpha = 1;
-    ctx.shadowBlur = 0;
   }
 
   ctx.restore();
@@ -215,13 +221,7 @@ export function drawTractorBeam(t) {
   ctx.closePath();
   ctx.fill();
 
-  // Animated pulsing energy rings moving from capsule into Virus portal
-  ctx.strokeStyle = isMega
-    ? `rgba(249, 168, 212, ${(0.82 * alpha).toFixed(3)})`
-    : `rgba(167, 243, 208, ${(0.78 * alpha).toFixed(3)})`;
-  ctx.lineWidth = 2.4;
-  ctx.shadowColor = isMega ? '#d946ef' : '#34d399';
-  ctx.shadowBlur = 14;
+  // Animated pulsing energy rings moving from capsule into Virus portal (double-stroke glow)
   for (let i = 0; i < 5; i++) {
     const p = ((t * 1.8 + i * 0.2) % 1);
     const rx = tx + (sx - tx) * p;
@@ -229,6 +229,15 @@ export function drawTractorBeam(t) {
     const ringR = (1 - p) * (cap.glassWidth * 0.34) + 10;
     ctx.beginPath();
     ctx.ellipse(rx, ry, ringR * 0.35, ringR, -0.15, 0, Math.PI * 2);
+    ctx.strokeStyle = isMega
+      ? `rgba(217, 70, 239, ${(0.32 * alpha).toFixed(3)})`
+      : `rgba(52, 211, 153, ${(0.30 * alpha).toFixed(3)})`;
+    ctx.lineWidth = 7;
+    ctx.stroke();
+    ctx.strokeStyle = isMega
+      ? `rgba(249, 168, 212, ${(0.82 * alpha).toFixed(3)})`
+      : `rgba(167, 243, 208, ${(0.78 * alpha).toFixed(3)})`;
+    ctx.lineWidth = 2.4;
     ctx.stroke();
   }
 
@@ -268,23 +277,23 @@ export function drawCombatOverlays(t) {
       const bolt = lightningBolts[i];
       const alpha = Math.max(0, bolt.life / bolt.maxLife);
 
-      // Outer cyan electric glow
+      // Outer cyan electric glow (wide soft stroke instead of shadowBlur)
       ctx.globalAlpha = alpha;
-      ctx.strokeStyle = '#38e8ff';
-      ctx.lineWidth = 9 * alpha + 2;
-      ctx.shadowColor = '#38e8ff';
-      ctx.shadowBlur = 24;
       ctx.beginPath();
       bolt.pts.forEach((pt, idx) => {
         if (idx === 0) ctx.moveTo(pt.x, pt.y);
         else ctx.lineTo(pt.x, pt.y);
       });
+      ctx.strokeStyle = 'rgba(56, 232, 255, 0.34)';
+      ctx.lineWidth = 18 * alpha + 4;
+      ctx.stroke();
+      ctx.strokeStyle = '#38e8ff';
+      ctx.lineWidth = 8.5 * alpha + 2;
       ctx.stroke();
 
       // Crisp white-cyan lightning core
       ctx.strokeStyle = '#ffffff';
       ctx.lineWidth = 3.2 * alpha + 1;
-      ctx.shadowBlur = 12;
       ctx.stroke();
 
       // Secondary fork branch
@@ -337,8 +346,6 @@ export function drawCombatOverlays(t) {
       ctx.lineWidth = 5;
       ctx.strokeStyle = 'rgba(4, 14, 28, 0.85)';
       ctx.strokeText(ft.text, 0, 0);
-      ctx.shadowColor = ft.color;
-      ctx.shadowBlur = 16;
       ctx.fillStyle = ft.color;
       ctx.fillText(ft.text, 0, 0);
       ctx.restore();
@@ -430,18 +437,23 @@ export function drawVirusWithPortal(t) {
     ctx.ellipse(v.cx, v.cy, portalRx * 0.98, portalRy * 0.98, 0, 0, Math.PI * 2);
     ctx.fill();
 
-    // Luminous inner rim halo
+    // Luminous inner rim halo (double-stroke glow instead of shadowBlur)
     ctx.globalCompositeOperation = 'screen';
+    ctx.beginPath();
+    ctx.ellipse(v.cx, v.cy, portalRx * 0.94, portalRy * 0.94, 0, 0, Math.PI * 2);
+    ctx.strokeStyle = isShocked
+      ? `rgba(56, 232, 255, ${(0.34 * portalScale).toFixed(3)})`
+      : isMega
+      ? `rgba(217, 70, 239, ${(0.34 * portalScale).toFixed(3)})`
+      : `rgba(52, 211, 153, ${(0.30 * portalScale).toFixed(3)})`;
+    ctx.lineWidth = 10 * portalScale;
+    ctx.stroke();
     ctx.strokeStyle = isShocked
       ? `rgba(126, 243, 255, ${(0.92 * portalScale).toFixed(3)})`
       : isMega
       ? `rgba(249, 168, 212, ${(0.84 * portalScale).toFixed(3)})`
       : `rgba(167, 243, 208, ${(0.75 * portalScale).toFixed(3)})`;
     ctx.lineWidth = 3.2 * portalScale;
-    ctx.shadowColor = isShocked ? '#38e8ff' : isMega ? '#d946ef' : '#34d399';
-    ctx.shadowBlur = 18;
-    ctx.beginPath();
-    ctx.ellipse(v.cx, v.cy, portalRx * 0.94, portalRy * 0.94, 0, 0, Math.PI * 2);
     ctx.stroke();
 
     // Swirling counter-rotating portal rings (double-stroke glow instead of shadowBlur)
@@ -703,32 +715,37 @@ export function drawTopVortexPortal(t) {
   ctx.ellipse(vx, vy, rx * 1.25, ry * 2.3, 0, 0, Math.PI * 2);
   ctx.fill();
 
-  // Animated counter-rotating electric-blue energy rings
+  // Animated counter-rotating electric-blue energy rings (double-stroke glow)
   for (let ring = 0; ring < 3; ring++) {
     const rScale = 0.44 + ring * 0.28;
     const rot = t * (ring % 2 === 0 ? 2.5 : -3.2) + ring * 1.3;
-    ctx.strokeStyle = ring === 0 ? '#e0fbff' : ring === 1 ? '#38e8ff' : '#3b82f6';
-    ctx.lineWidth = 2.4 - ring * 0.45;
-    ctx.shadowColor = '#38e8ff';
-    ctx.shadowBlur = 10;
     ctx.beginPath();
     for (let seg = 0; seg < 2; seg++) {
       const startA = rot + seg * Math.PI;
       ctx.ellipse(vx, vy, rx * rScale, ry * rScale, 0, startA, startA + Math.PI * 0.68);
     }
+    ctx.strokeStyle = 'rgba(56, 232, 255, 0.28)';
+    ctx.lineWidth = 6.2 - ring * 0.9;
+    ctx.stroke();
+    ctx.strokeStyle = ring === 0 ? '#e0fbff' : ring === 1 ? '#38e8ff' : '#3b82f6';
+    ctx.lineWidth = 2.4 - ring * 0.45;
     ctx.stroke();
   }
 
-  // Orbiting subtle portal sparkles
-  ctx.shadowBlur = 6;
+  // Orbiting subtle portal sparkles (concentric soft circle)
   for (let i = 0; i < 6; i++) {
     const a = t * (1.8 + (i % 3) * 0.55) + (i * Math.PI) / 3;
     const sx = vx + Math.cos(a) * rx * (0.55 + (i % 2) * 0.32);
     const sy = vy + Math.sin(a) * ry * (0.65 + (i % 2) * 0.35);
     const alpha = 0.45 + 0.55 * (0.5 + 0.5 * Math.sin(t * 5 + i * 2));
+    const sr = 1.5 + (i % 2) * 0.9;
+    ctx.fillStyle = `rgba(56, 232, 255, ${(alpha * 0.32).toFixed(2)})`;
+    ctx.beginPath();
+    ctx.arc(sx, sy, sr * 2.1, 0, Math.PI * 2);
+    ctx.fill();
     ctx.fillStyle = `rgba(215, 252, 255, ${alpha.toFixed(2)})`;
     ctx.beginPath();
-    ctx.arc(sx, sy, 1.5 + (i % 2) * 0.9, 0, Math.PI * 2);
+    ctx.arc(sx, sy, sr, 0, Math.PI * 2);
     ctx.fill();
   }
 
@@ -801,12 +818,12 @@ export function drawEnergyLiquid(t) {
     if (px === x0) ctx.moveTo(px, wy);
     else ctx.lineTo(px, wy);
   }
+  ctx.strokeStyle = appState.victoryActive ? 'rgba(255, 213, 79, 0.28)' : 'rgba(56, 232, 255, 0.28)';
+  ctx.lineWidth = 6.5;
+  ctx.stroke();
   ctx.strokeStyle = appState.victoryActive ? 'rgba(255, 245, 180, 0.82)' : 'rgba(165, 250, 255, 0.78)';
   ctx.lineWidth = 2.2;
-  ctx.shadowColor = appState.victoryActive ? '#ffd54f' : '#38e8ff';
-  ctx.shadowBlur = 10;
   ctx.stroke();
-  ctx.shadowBlur = 0;
 
   // Rising energy bubbles inside the liquid
   const liqH = Math.max(8, cap.glassBottom - surfaceY);
@@ -1056,9 +1073,6 @@ function renderGiftBoxToCanvas(ctx, box, s) {
     ctx.save();
     ctx.imageSmoothingEnabled = true;
     ctx.imageSmoothingQuality = 'high';
-    ctx.shadowColor = 'rgba(2, 10, 24, 0.58)';
-    ctx.shadowBlur = 7;
-    ctx.shadowOffsetY = 3;
     ctx.drawImage(bowImg, -bowW * 0.5, bowY - bowH * 0.78, bowW, bowH);
     ctx.restore();
   } else {
@@ -1119,8 +1133,6 @@ function renderGiftBoxToCanvas(ctx, box, s) {
     ctx.save();
     ctx.imageSmoothingEnabled = true;
     ctx.imageSmoothingQuality = 'high';
-    ctx.shadowColor = box.isGold ? 'rgba(255, 213, 79, 0.72)' : 'rgba(56, 232, 255, 0.48)';
-    ctx.shadowBlur = 8;
     ctx.drawImage(topperImg, -topW * 0.5, bowY - s * 0.62, topW, topH);
     ctx.restore();
   }
@@ -1241,12 +1253,6 @@ export function drawScaleTicks() {
         : 'rgba(56, 232, 255, 0.94)'
       : 'rgba(175, 225, 255, 0.42)';
     ctx.lineWidth = isMajor ? 2 : 1;
-    if (reached && isMajor) {
-      ctx.shadowColor = appState.victoryActive ? '#ffd54f' : '#38e8ff';
-      ctx.shadowBlur = 7;
-    } else {
-      ctx.shadowBlur = 0;
-    }
     ctx.beginPath();
     ctx.moveTo(leftX, ty);
     ctx.lineTo(leftX + (isMajor ? 15 : 7), ty);
@@ -1257,22 +1263,20 @@ export function drawScaleTicks() {
   ctx.font = '800 11px "Segoe UI", system-ui, sans-serif';
   ctx.textAlign = 'left';
   ctx.textBaseline = 'middle';
+  ctx.lineWidth = 3;
+  ctx.strokeStyle = 'rgba(4, 14, 28, 0.85)';
   for (let i = 0; i < levels.length; i++) {
     const frac = levels[i];
     const ty = cap.scaleBotY - ySpan * frac;
     const reached = appState.displayCharge >= frac - 0.005;
+    const lbl = `${Math.round(frac * 100)}%`;
+    ctx.strokeText(lbl, leftX + 19, ty);
     ctx.fillStyle = reached
       ? appState.victoryActive
         ? '#ffd54f'
         : '#8bf5ff'
       : 'rgba(195, 234, 255, 0.68)';
-    ctx.shadowColor = reached
-      ? appState.victoryActive
-        ? '#ffd54f'
-        : '#38e8ff'
-      : 'rgba(0, 12, 24, 0.85)';
-    ctx.shadowBlur = reached ? 9 : 4;
-    ctx.fillText(`${Math.round(frac * 100)}%`, leftX + 19, ty);
+    ctx.fillText(lbl, leftX + 19, ty);
   }
   ctx.restore();
 }
@@ -1352,7 +1356,6 @@ export function drawCelebrationEffects() {
     ctx.stroke();
   }
 
-  ctx.shadowBlur = 0;
   for (let i = 0; i < confetti.length; i++) {
     const c = confetti[i];
     ctx.save();

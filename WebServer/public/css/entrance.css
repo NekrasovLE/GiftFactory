@@ -74,9 +74,7 @@ body {
 /* Chamfered Dark-Teal Glass + Gold Panel */
 .chamfer-panel {
   position: relative;
-  background: linear-gradient(160deg, rgba(10, 34, 52, 0.86) 0%, var(--glass-bg) 55%, rgba(5, 19, 32, 0.90) 100%);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  background: linear-gradient(160deg, rgba(10, 34, 52, 0.92) 0%, var(--glass-bg) 55%, rgba(5, 19, 32, 0.94) 100%);
   border: 1.5px solid var(--gold-border);
   clip-path: polygon(
     14px 0%,

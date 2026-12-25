@@ -698,9 +698,7 @@ select.diff-select {
   align-items: center;
   justify-content: center;
   padding: 18px;
-  background: rgba(3, 10, 20, 0.82);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
+  background: rgba(3, 10, 20, 0.90);
 }
 .admin-pin-overlay[hidden] {
   display: none !important;

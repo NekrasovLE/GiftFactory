@@ -1009,10 +1009,14 @@ function drawBeltVirus(ctx, timeSec, map) {
 
   if (imgReady(iconImages.virus_cube)) {
     ctx.save();
-    if (bv.hitFlash > 0.1) {
-      ctx.filter = 'brightness(1.7) hue-rotate(90deg)';
-    }
     ctx.drawImage(iconImages.virus_cube, -s * 0.56, -s * 0.56, s * 1.12, s * 1.12);
+    if (bv.hitFlash > 0.1) {
+      ctx.globalCompositeOperation = 'lighter';
+      ctx.fillStyle = `rgba(56, 232, 255, ${(Math.min(0.65, bv.hitFlash * 0.65)).toFixed(3)})`;
+      ctx.beginPath();
+      ctx.arc(0, 0, s * 0.56, 0, Math.PI * 2);
+      ctx.fill();
+    }
     ctx.restore();
   }
 
