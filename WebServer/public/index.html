@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Фабрика подарков Фотона — Конвейер 2.0</title>
+  <link rel="stylesheet" href="/css/workshop.css" />
+</head>
+<body>
+  <div id="app" class="app-root is-registering">
+    <!-- ==================== MAIN GAME SHELL (ALWAYS LIVE BEHIND OVERLAY) ==================== -->
+    <div id="game-shell" class="game-shell">
+      <!-- TOP MINIMAL HUD BAR -->
+      <header id="hud-bar" class="hud-bar" aria-label="Панель состояния смены">
+        <div id="hud-normal-wrap" class="hud-normal-wrap">
+          <div class="hud-group hud-capsule">
+            <span class="hud-label">КОЛБА</span>
+            <div class="capsule-meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div id="hud-capsule-fill" class="capsule-meter-fill" style="width: 0%"></div>
+              <div class="capsule-meter-shine"></div>
+            </div>
+            <span id="hud-capsule-pct" class="hud-value hud-pct">0%</span>
+            <span id="hud-mode-pill" class="hud-mode-pill" hidden>РЕЖИМ РАЗМИНКИ</span>
+          </div>
+
+          <div class="hud-divider" aria-hidden="true"></div>
+
+          <div class="hud-group hud-stat" title="Оставшееся время смены">
+            <svg class="hud-icon icon-cyan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="13" r="8" />
+              <path d="M12 9v4l2.5 1.8" />
+              <path d="M9 2h6" />
+              <path d="M12 2v3" />
+            </svg>
+            <span id="hud-timer" class="hud-value hud-mono">10:00</span>
+          </div>
+
+          <div class="hud-divider" aria-hidden="true"></div>
+
+          <div class="hud-group hud-stat" title="Собранные подарки">
+            <svg class="hud-icon icon-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="8" width="18" height="4" rx="1" />
+              <path d="M12 8v13" />
+              <path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7" />
+              <path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5" />
+            </svg>
+            <span id="hud-gifts" class="hud-value">0</span>
+          </div>
+
+          <div class="hud-divider" aria-hidden="true"></div>
+
+          <div id="hud-combo-pill" class="hud-group hud-combo" title="Серия идеальных сборок">
+            <span class="hud-combo-label">КОМБО</span>
+            <span id="hud-combo-val" class="hud-combo-val">x0</span>
+          </div>
+        </div>
+
+        <!-- DRAMATIC BOSS STORM HUD BAR (REPLACES NORMAL STATS DURING BOSS STORM) -->
+        <div id="hud-boss-wrap" class="hud-boss-wrap" hidden>
+          <span class="boss-badge">⚠ ШТУРМ</span>
+          <span id="hud-boss-label" class="boss-title">БОСС ВИРУС: 12 / 12 HP</span>
+          <div class="boss-hp-meter">
+            <div id="hud-boss-fill" class="boss-hp-fill" style="width: 100%"></div>
+          </div>
+          <span id="hud-boss-team" class="boss-team-pill is-locked">👥 0 / 1</span>
+          <span id="hud-boss-hint" class="boss-hint">Кликай мышкой по дронам Вируса!</span>
+        </div>
+
+        <div class="hud-spacer"></div>
+
+        <button id="btn-shield" class="hud-shield-btn" type="button" disabled title="Активируется на комбо x3">
+          <svg class="hud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            <path d="M9.5 12.2 11.3 14l3.5-3.8" />
+          </svg>
+          <span>ЩИТ ДРУГУ</span>
+        </button>
+
+        <span id="ws-status-dot" class="ws-status-dot" title="Статус связи с сервером"></span>
+        <button id="btn-mute" class="hud-mute-btn" type="button" aria-label="Включить или выключить звук" title="Звук">
+          <svg id="icon-sound-on" class="hud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+          </svg>
+          <svg id="icon-sound-off" class="hud-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" hidden>
+            <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+          </svg>
+        </button>
+      </header>
+
+      <!-- CENTER 2.5D STUDIO PLAYFIELD -->
+      <main class="playfield">
+        <canvas id="workshop-canvas"></canvas>
+
+        <!-- LIVE ORDER LIST (SHOWS ALL 1–3 ACTIVE ORDERS SIDE-BY-SIDE, EMITTERS 100% UNOBSTRUCTED) -->
+        <aside id="order-card" class="order-card" aria-label="Список активных заказов">
+          <div id="order-queue-list" class="order-queue-list" aria-label="Активные заказы"></div>
+          <div class="order-card-header" hidden>
+            <span class="order-dot"></span>
+            <span class="order-title">ЗАКАЗ</span>
+            <span id="order-badge" class="order-badge">#1</span>
+            <div id="order-urgent-wrap" class="order-urgent-wrap" hidden>
+              <span class="order-urgent-label">⚡ ×2</span>
+              <span id="order-urgent-time" class="order-urgent-time" hidden>×2</span>
+              <div class="order-urgent-track" hidden>
+                <div id="order-urgent-fill" class="order-urgent-fill" style="width: 100%"></div>
+              </div>
+            </div>
+          </div>
+          <div id="order-recipe-grid" class="order-recipe-grid" hidden>
+            <div class="order-slot" data-step="0">
+              <span class="order-slot-step">ФОРМА</span>
+              <span id="order-slot-tier2-pill" class="order-tier2-pill" hidden>2 ЭТ.</span>
+              <span class="order-slot-check" aria-hidden="true">✓</span>
+              <div id="order-slot-icon-0" class="order-slot-icon">
+                <img id="order-slot-img-0-top" class="order-tier-img-top" src="/assets/icons/icon_box_cube.png" alt="" draggable="false" hidden />
+                <img id="order-slot-img-0" class="order-tier-img-base" src="/assets/icons/icon_box_cube.png" alt="" draggable="false" />
+              </div>
+              <span id="order-slot-label-0" class="order-slot-label">Куб</span>
+            </div>
+            <div class="order-slot" data-step="1">
+              <span class="order-slot-step">БАНТ</span>
+              <span class="order-slot-check" aria-hidden="true">✓</span>
+              <div class="order-slot-icon">
+                <img id="order-slot-img-1" src="/assets/icons/icon_bow_classic.png" alt="" draggable="false" />
+              </div>
+              <span id="order-slot-label-1" class="order-slot-label">Классика</span>
+            </div>
+            <div class="order-slot" data-step="2">
+              <span id="order-slot-step-2" class="order-slot-step">ДЕКОР</span>
+              <span class="order-slot-check" aria-hidden="true">✓</span>
+              <div id="order-slot-icon-2" class="order-slot-icon">
+                <img id="order-slot-img-2" src="/assets/icons/icon_topper_foton.png" alt="" draggable="false" />
+                <div id="order-slot-pixel-badge" class="order-pixel-badge" hidden>
+                  <span class="order-pixel-star">★</span>
+                  <span class="order-pixel-mult">×2</span>
+                </div>
+              </div>
+              <span id="order-slot-label-2" class="order-slot-label">Фотон</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- SPECIAL ORDER GOLDEN VIGNETTE & FOTON BADGE -->
+        <div id="special-order-vignette" class="special-order-vignette" hidden aria-hidden="true">
+          <div class="special-order-banner">
+            <img class="special-order-foton" src="/assets/foton/foton_fly.png" alt="" draggable="false" />
+            <div class="special-order-copy">
+              <span class="special-order-pill">×2 ЗАРЯДА</span>
+              <span class="special-order-text">СПЕЦЗАКАЗ ФОТОНА!</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- GREEN SCREEN GLITCH OVERLAY (BELT VIRUS BREACH) -->
+        <div id="virus-glitch-overlay" class="virus-glitch-overlay" hidden aria-hidden="true">
+          <div class="virus-glitch-scan"></div>
+          <div class="virus-glitch-text">⚠ СБОЙ ПОРТАЛА! ВИРУС ПРОРВАЛСЯ!</div>
+        </div>
+
+        <!-- VIRUS SPAM POPUPS LAYER (INTERACTIVE HACK MODE) -->
+        <div id="spam-popups-layer" class="spam-popups-layer" hidden role="dialog" aria-label="Спам-окна Вируса">
+          <div class="spam-banner">
+            <span class="spam-banner-pill">⚠ СПАМ-АТАКА</span>
+            <span id="spam-banner-text" class="spam-banner-text">Закрой все спам-окна Вируса! (0 / 5)</span>
+          </div>
+          <div id="spam-popups-stage" class="spam-popups-stage"></div>
+        </div>
+
+        <!-- TEAM MINI-CHALLENGE PILL FROM FOTON -->
+        <div id="challenge-pill" class="challenge-pill" hidden aria-live="polite">
+          <span class="challenge-pill-dot" aria-hidden="true"></span>
+          <span id="challenge-text" class="challenge-pill-text">🎯 Квест Фотона</span>
+        </div>
+
+        <!-- CONVEYOR ICE FREEZE LAYER (4 CLICKABLE ICE SHARDS) -->
+        <div id="ice-freeze-layer" class="ice-freeze-layer" hidden aria-label="Заморозка конвейера">
+          <div class="ice-freeze-banner">❄ ЗАМОРОЗКА КОНВЕЙЕРА! Разбей все 4 льдинки!</div>
+          <div id="ice-shards-stage" class="ice-shards-stage"></div>
+        </div>
+
+        <!-- PHASE 2 MEGA-VIRUS: 4-GAME BOSS ARCADE (MOUSE-ONLY) -->
+        <div id="cyber-dash-overlay" class="cyber-dash-overlay" hidden role="dialog" aria-label="Мини-игра против Мега-Вируса">
+          <div class="cyber-dash-card">
+            <div class="cyber-dash-header">
+              <span class="cyber-dash-pill">🔥 ФАЗА 2 • ТРАНСФОРМАЦИЯ</span>
+              <h2 id="cyber-dash-title" class="cyber-dash-title">КИБЕР-РЫВОК ПРОТИВ МЕГА-ВИРУСА!</h2>
+              <p id="dash-subtitle" class="dash-subtitle cyber-dash-sub">Пройди 5 препятствий, чтобы нанести Мега-Удар <strong>−3 HP</strong>!</p>
+            </div>
+            <div class="cyber-dash-status-row">
+              <span id="dash-mode-badge" class="dash-mode-badge is-parkour">УРОВЕНЬ 1 • 🟢 ПАРКУР</span>
+              <div id="dash-pips" class="dash-pips" aria-label="Прогресс трассы">
+                <span class="dash-pip"></span>
+                <span class="dash-pip"></span>
+                <span class="dash-pip"></span>
+                <span class="dash-pip"></span>
+                <span class="dash-pip"></span>
+              </div>
+              <span id="dash-status-text" class="dash-status-text">Кликай мышкой, чтобы прыгать!</span>
+            </div>
+            <canvas id="cyber-dash-canvas" class="cyber-dash-canvas" width="700" height="240"></canvas>
+            <div class="cyber-dash-footer">
+              <button id="btn-dash-jump" class="cyber-dash-jump-btn" type="button">⬆ ПРЫЖОК! (клик мышкой)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUBTLE ENGINEER BADGE TOP-RIGHT -->
+        <div id="engineer-chip" class="engineer-chip" hidden>
+          <span id="engineer-chip-dot" class="engineer-chip-dot" title="Цвет упаковки"></span>
+          <span id="engineer-chip-name" class="engineer-chip-name">Макс</span>
+        </div>
+      </main>
+
+      <!-- BENCH-APRON STATION-BOUND CONTROL BAR (4 ALIGNED GROUPS + CONVEYOR CONTROLS) -->
+      <footer id="control-deck" class="control-deck" aria-label="Пульт управления станцией">
+        <div id="deck-jam-bar" class="deck-jam-bar" hidden>
+          <div id="deck-jam-fill" class="deck-jam-fill" style="width: 100%"></div>
+          <span class="deck-jam-text">⚠ СТАНЦИЯ ЗАКЛИНИЛА! ПОДОЖДИ...</span>
+        </div>
+
+        <div id="belt-controls-bar" class="belt-controls-bar">
+          <div class="belt-drive-group" role="group" aria-label="Управление лентой конвейера" hidden>
+            <button id="btn-belt-back" class="belt-ctrl-btn" type="button" title="Двигать ленту назад">◀ НАЗАД</button>
+            <button id="btn-belt-stop" class="belt-ctrl-btn" type="button" title="Остановить ленту">СТОП</button>
+            <button id="btn-belt-fwd" class="belt-ctrl-btn is-active" type="button" title="Двигать ленту вперёд">ДАЛЬШЕ ▶</button>
+          </div>
+          <button id="btn-quick-reverse" class="belt-quick-reverse-btn" type="button" hidden>◀ ВЕРНУТЬ НА 2-Й ЭТАЖ</button>
+          <div id="deck-status-hint" class="deck-status-hint">Выбери нужную деталь мышкой!</div>
+        </div>
+
+        <div class="station-groups-row">
+          <div id="station-group-0" class="station-group station-group-shape is-active-group">
+            <div class="station-group-hdr">1 · ФОРМА</div>
+            <div id="station-btns-0" class="station-group-btns"></div>
+          </div>
+          <div id="station-group-1" class="station-group station-group-bow is-dimmed">
+            <div class="station-group-hdr">2 · БАНТ</div>
+            <div id="station-btns-1" class="station-group-btns"></div>
+          </div>
+          <div id="station-group-2" class="station-group station-group-topper is-dimmed">
+            <div class="station-group-hdr">3 · ДЕКОР</div>
+            <div id="station-btns-2" class="station-group-btns"></div>
+          </div>
+          <div id="station-group-3" class="station-group station-group-shred">
+            <div class="station-group-hdr">ШРЕДЕР</div>
+            <button id="btn-shredder" class="deck-btn deck-btn-shred" type="button" title="Отправить брак или вирус в шредер">
+              <span class="deck-btn-icon"><img src="/assets/icons/icon_shredder.png" alt="" draggable="false" /></span>
+              <span id="btn-shredder-label" class="deck-btn-label">В ШРЕДЕР!</span>
+            </button>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- ==================== REGISTRATION OVERLAY (UI_Panel_Registration.png) ==================== -->
+    <section id="registration-overlay" class="reg-overlay" role="dialog" aria-modal="true" aria-labelledby="reg-heading">
+      <div class="reg-panel">
+        <!-- Corner tech accents -->
+        <span class="reg-corner reg-corner-tl" aria-hidden="true"></span>
+        <span class="reg-corner reg-corner-tr" aria-hidden="true"></span>
+        <span class="reg-corner reg-corner-bl" aria-hidden="true"></span>
+        <span class="reg-corner reg-corner-br" aria-hidden="true"></span>
+        <span class="reg-edge-bar reg-edge-top" aria-hidden="true"></span>
+        <span class="reg-edge-bar reg-edge-bottom" aria-hidden="true"></span>
+
+        <header class="reg-header">
+          <h1 id="reg-heading" class="reg-title">ФАБРИКА ПОДАРКОВ ФОТОНА</h1>
+          <div class="reg-subtitle">РЕГИСТРАЦИЯ ИНЖЕНЕРА</div>
+        </header>
+
+        <div class="reg-body">
+          <!-- LEFT COLUMN: NAME, 8 JEWEL SPHERES, 10 PATTERN CARDS -->
+          <div class="reg-left">
+            <div class="reg-field">
+              <div class="reg-label-row">
+                <label for="reg-name" class="reg-label">ИМЯ ИНЖЕНЕРА</label>
+              </div>
+              <input
+                id="reg-name"
+                class="reg-input"
+                type="text"
+                maxlength="16"
+                placeholder="Макс"
+                autocomplete="off"
+                spellcheck="false"
+              />
+            </div>
+
+            <div class="reg-field">
+              <div class="reg-label-row">
+                <span class="reg-label">ЦВЕТ УПАКОВКИ</span>
+                <span id="reg-color-name" class="reg-selected-meta">Алый</span>
+              </div>
+              <div id="reg-color-row" class="reg-color-row" role="radiogroup" aria-label="Цвет упаковки"></div>
+            </div>
+
+            <div class="reg-field reg-field-patterns">
+              <div class="reg-label-row">
+                <span class="reg-label">ГЕРОЙ ПАТТЕРНА</span>
+                <span id="reg-pattern-name" class="reg-selected-meta">Выбрано: Фотон</span>
+              </div>
+              <div id="reg-pattern-grid" class="reg-pattern-grid" role="radiogroup" aria-label="Герой паттерна"></div>
+            </div>
+          </div>
+
+          <!-- VERTICAL DIVIDER -->
+          <div class="reg-divider" aria-hidden="true"></div>
+
+          <!-- RIGHT COLUMN: GREETING + WAVING FOTON + LIVE 2.5D GIFT PREVIEW -->
+          <div class="reg-right">
+            <div class="reg-foton-zone">
+              <div id="reg-greeting" class="reg-greeting-bubble">ПРИВЕТ, МАКС!</div>
+              <img
+                id="reg-foton-img"
+                class="reg-foton-img"
+                src="/assets/foton/foton_wave.png"
+                alt="Фотон приветствует инженера"
+                draggable="false"
+              />
+            </div>
+
+            <div class="reg-preview-card">
+              <div class="reg-preview-title">ПРЕВЬЮ ПОДАРКА</div>
+              <div class="reg-preview-stage">
+                <canvas id="reg-preview-canvas" width="340" height="240"></canvas>
+              </div>
+              <div id="reg-preview-caption" class="reg-preview-caption">Алый • Фотон • Золотой бант</div>
+            </div>
+          </div>
+        </div>
+
+        <footer class="reg-footer">
+          <button id="btn-start-shift" class="reg-start-btn" type="button">
+            НАЧАТЬ СМЕНУ!
+          </button>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ==================== PIXEL-ART HOLO-STAMP MODAL (CREATIVE GOLDEN ORDERS ×2) ==================== -->
+    <section id="pixel-stamp-modal" class="pixel-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="pixel-stamp-title">
+      <div class="pixel-panel">
+        <header class="pixel-header">
+          <span class="pixel-gold-pill">✨ ЗОЛОТОЙ ГОЛО-ШТАМП ×2</span>
+          <h2 id="pixel-stamp-title" class="pixel-title">Ёлочка</h2>
+          <p class="pixel-subtitle">Нажимай на клеточки СПРАВА, чтобы повторить жёлтый рисунок СЛЕВА!</p>
+        </header>
+
+        <div class="pixel-body">
+          <div class="pixel-col">
+            <div class="pixel-col-label">ОБРАЗЕЦ (смотри)</div>
+            <div id="pixel-target-grid" class="pixel-grid pixel-grid-target" aria-label="Образец штампа"></div>
+          </div>
+          <div class="pixel-arrow" aria-hidden="true">→</div>
+          <div class="pixel-col">
+            <div class="pixel-col-label pixel-col-label-action">ТВОЙ ШТАМП (кликай сюда!)</div>
+            <div id="pixel-paint-grid" class="pixel-grid pixel-grid-paint" aria-label="Поле для рисования штампа"></div>
+          </div>
+        </div>
+
+        <footer class="pixel-footer">
+          <span id="pixel-stamp-progress" class="pixel-progress-text">Пиксели: 0 / 0</span>
+          <button id="btn-pixel-clear" class="pixel-clear-btn" type="button">Очистить</button>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ==================== STATION HACK MINI-GAME MODAL ==================== -->
+    <section id="station-hack-modal" class="hack-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="hack-title">
+      <div class="hack-panel">
+        <img id="hack-virus-mascot" class="hack-virus-mascot" src="/assets/virus/virus_zap.png" alt="Вирус" draggable="false" />
+        <header class="hack-header">
+          <span class="hack-alert-pill">⚠ САБОТАЖ</span>
+          <h2 id="hack-title" class="hack-title">ВИРУС ВЗЛОМАЛ СТАНЦИЮ!</h2>
+          <p id="hack-subtitle" class="hack-subtitle">Соедини цветные провода, чтобы восстановить конвейер</p>
+        </header>
+
+        <!-- MODE A: COLORED WIRES (Default / senior) -->
+        <div id="hack-wires-stage" class="hack-stage hack-wires-stage" hidden>
+          <div id="hack-wires-left" class="wire-col wire-col-left"></div>
+          <svg id="hack-wires-svg" class="wires-svg" viewBox="0 0 420 220" preserveAspectRatio="none"></svg>
+          <div id="hack-wires-right" class="wire-col wire-col-right"></div>
+        </div>
+
+        <!-- MODE B: POWER CALIBRATION (middle) -->
+        <div id="hack-calib-stage" class="hack-stage hack-calib-stage" hidden>
+          <div class="calib-pips" id="hack-calib-pips">
+            <span class="calib-pip"></span>
+            <span class="calib-pip"></span>
+          </div>
+          <div class="calib-track" id="hack-calib-track">
+            <div class="calib-zone" id="hack-calib-zone"></div>
+            <div class="calib-marker" id="hack-calib-marker"></div>
+          </div>
+          <button id="btn-calib-stop" class="hack-action-btn" type="button">⚡ ФИКСИРОВАТЬ!</button>
+        </div>
+
+        <!-- MODE C: REBOOT (junior) -->
+        <div id="hack-reboot-stage" class="hack-stage hack-reboot-stage" hidden>
+          <div class="calib-pips" id="hack-reboot-pips">
+            <span class="calib-pip"></span>
+            <span class="calib-pip"></span>
+            <span class="calib-pip"></span>
+          </div>
+          <button id="btn-reboot-tap" class="hack-reboot-btn" type="button">⚡ ПЕРЕЗАПУСТИТЬ</button>
+        </div>
+
+        <!-- MODE D: SIMON CODE LOCK (middle / senior) -->
+        <div id="hack-simon-stage" class="hack-stage hack-simon-stage" hidden>
+          <div class="simon-top-row">
+            <span id="hack-simon-status" class="simon-status-pill">СМОТРИ КОД...</span>
+            <button id="btn-simon-replay" type="button" class="simon-replay-btn" title="Повторить последовательность и звук">🔊 Повторить звук</button>
+            <div class="calib-pips" id="hack-simon-pips"></div>
+          </div>
+          <div id="hack-simon-grid" class="simon-grid">
+            <button type="button" class="simon-pad simon-pad-cyan" data-pad="0" aria-label="Циан">
+              <span class="simon-pad-symbol">◆</span>
+            </button>
+            <button type="button" class="simon-pad simon-pad-gold" data-pad="1" aria-label="Золото">
+              <span class="simon-pad-symbol">★</span>
+            </button>
+            <button type="button" class="simon-pad simon-pad-magenta" data-pad="2" aria-label="Маджента">
+              <span class="simon-pad-symbol">▲</span>
+            </button>
+            <button type="button" class="simon-pad simon-pad-emerald" data-pad="3" aria-label="Изумруд">
+              <span class="simon-pad-symbol">●</span>
+            </button>
+          </div>
+        </div>
+
+        <footer class="hack-footer">
+          <span id="hack-progress-text" class="hack-progress-text">Прогресс ремонта: 0 / 3</span>
+        </footer>
+      </div>
+    </section>
+
+    <!-- ==================== LOBBY WAITING OVERLAY ==================== -->
+    <section id="lobby-wait-overlay" class="pause-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="lobby-wait-title">
+      <div class="pause-card">
+        <img class="pause-foton-img" src="/assets/foton/foton_wave.png" alt="Фотон машет" draggable="false" />
+        <div class="pause-pill">ОЖИДАНИЕ СТАРТА</div>
+        <h2 id="lobby-wait-title" class="pause-title">Ждём общего начала смены!</h2>
+        <p id="lobby-wait-subtitle" class="pause-subtitle">Твой конвейер готов. Как только преподаватель нажмёт «СТАРТ СМЕНЫ», игра начнётся у всех одновременно!</p>
+        <div id="lobby-wait-count" class="lobby-wait-count">Подключено инженеров: 1</div>
+      </div>
+    </section>
+
+    <!-- ==================== PAUSED OVERLAY ==================== -->
+    <section id="pause-overlay" class="pause-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="pause-title">
+      <div class="pause-card">
+        <img class="pause-foton-img" src="/assets/foton/foton_wave.png" alt="Фотон машет" draggable="false" />
+        <div class="pause-pill">ПАУЗА СМЕНЫ</div>
+        <h2 id="pause-title" class="pause-title">Смена на паузе — слушаем преподавателя!</h2>
+        <p class="pause-subtitle">Конвейер бережно остановлен. Скоро продолжим сборку подарков!</p>
+      </div>
+    </section>
+
+    <!-- ==================== VICTORY HERO DIPLOMA OVERLAY ==================== -->
+    <section id="victory-overlay" class="victory-overlay" hidden aria-live="polite">
+      <canvas id="victory-confetti-canvas" class="victory-confetti-canvas"></canvas>
+      <div class="victory-card">
+        <img class="victory-foton-img" src="/assets/foton/foton_fly.png" alt="Фотон празднует победу" draggable="false" />
+        <div id="victory-kicker" class="victory-kicker">ДИПЛОМ ГЕРОЯ ФАБРИКИ • КОЛБА 100%</div>
+        <h2 class="victory-title">НОВЫЙ ГОД СПАСЁН!</h2>
+        <div id="victory-hero-name" class="victory-hero-name">Инженер Макс</div>
+        <div class="victory-stats-grid">
+          <div class="victory-stat-box">
+            <span class="victory-stat-val" id="victory-stat-gifts">0</span>
+            <span class="victory-stat-lbl">Подарков</span>
+          </div>
+          <div class="victory-stat-box">
+            <span class="victory-stat-val" id="victory-stat-combo">x0</span>
+            <span class="victory-stat-lbl">Макс. комбо</span>
+          </div>
+          <div class="victory-stat-box">
+            <span class="victory-stat-val" id="victory-stat-viruses">0</span>
+            <span class="victory-stat-lbl">Вирусов</span>
+          </div>
+          <div class="victory-stat-box">
+            <span class="victory-stat-val" id="victory-stat-arts">0</span>
+            <span class="victory-stat-lbl">Пиксель-артов</span>
+          </div>
+        </div>
+        <p id="victory-summary" class="victory-summary">Отличная смена, инженер!</p>
+        <div class="victory-wait-note">Смена завершена! Ждём команду преподавателя.</div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="/js/laptop/main.js"></script>
+</body>
+</html>

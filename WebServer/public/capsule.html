@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Фабрика подарков Фотона — Главный экран</title>
+  <link rel="stylesheet" href="/css/capsule.css" />
+</head>
+<body>
+  <div class="stage" id="stage">
+    <!-- Full-viewport 2.5D Workshop, Capsule Physics, Foton & Fireworks Canvas -->
+    <canvas id="workshopCanvas" aria-label="Энергетическая колба фабрики подарков Фотона"></canvas>
+
+    <!-- Top Center HUD: Charge Meter & Shift Timer -->
+    <header class="hud-top">
+      <div class="glass-panel charge-panel">
+        <div class="corner-accent tl"></div>
+        <div class="corner-accent tr"></div>
+        <div class="corner-accent bl"></div>
+        <div class="corner-accent br"></div>
+
+        <div class="charge-header">
+          <div class="charge-title-group">
+            <span class="status-dot" id="wsStatusDot" title="Статус подключения"></span>
+            <span class="charge-label">ЗАРЯД КОЛБЫ:</span>
+            <span class="charge-pct" id="chargePct">0%</span>
+          </div>
+          <div class="charge-meta">
+            <span class="gift-counter" id="giftCounter">0 / 60</span>
+            <div class="timer-pill" id="timerPill">
+              <svg class="timer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="13" r="8"></circle>
+                <path d="M12 9v4l2.5 2"></path>
+                <path d="M9 2h6"></path>
+              </svg>
+              <span id="shiftTimer">10:00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="charge-bar-track">
+          <div class="charge-bar-fill" id="chargeBarFill" style="width: 0%">
+            <div class="charge-bar-sheen"></div>
+          </div>
+          <div class="charge-tick" style="left: 25%"></div>
+          <div class="charge-tick" style="left: 50%"></div>
+          <div class="charge-tick" style="left: 75%"></div>
+        </div>
+      </div>
+
+      <!-- Boss Storm HP Bar (slides in smoothly during FINAL_STORM / virusAttack) -->
+      <div class="boss-hp-panel" id="bossHpPanel" aria-live="polite">
+        <div class="boss-hp-header">
+          <div class="boss-hp-title">
+            <span class="boss-alert-dot"></span>
+            <span class="boss-label" id="bossLabel">БОСС ВИРУС:</span>
+            <span class="boss-hp-text" id="bossHpText">10 / 10 HP</span>
+          </div>
+          <span class="boss-team-pill is-locked" id="bossTeamPill">КОМАНДА: 0 / 1</span>
+        </div>
+        <div class="boss-hp-track">
+          <div class="boss-hp-fill" id="bossHpFill" style="width: 100%">
+            <div class="boss-hp-sheen"></div>
+          </div>
+        </div>
+        <div class="boss-hint" id="bossHint">Кликай по Вирусу или чини линию!</div>
+      </div>
+    </header>
+
+    <!-- Left Subtle Brand Badge -->
+    <aside class="hud-brand">
+      <div class="brand-tag">
+        <span class="brand-kicker">КВАНТОРИУМ // НОВОГОДНЯЯ СМЕНА</span>
+        <h1 class="brand-title">ФАБРИКА ПОДАРКОВ ФОТОНА</h1>
+      </div>
+      <div class="challenge-banner" id="challengeBanner" aria-live="polite" hidden>
+        <span class="challenge-banner-title" id="challengeBannerTitle">КВЕСТ ФОТОНА</span>
+        <div class="challenge-banner-meta">
+          <span class="challenge-banner-progress" id="challengeBannerProgress">0 / 0</span>
+          <span class="challenge-banner-timer" id="challengeBannerTimer">30с</span>
+        </div>
+        <div class="challenge-banner-track">
+          <div class="challenge-banner-fill" id="challengeBannerFill" style="width: 0%"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Floating Golden Assist Pill near Foton on the left (auto-fades after 3.5s) -->
+    <div class="assist-toast" id="assistToast" aria-live="polite">
+      <span class="assist-icon" aria-hidden="true">🛡</span>
+      <span class="assist-text" id="assistToastText">Макс помог команде!</span>
+    </div>
+
+    <!-- Right Side HUD: Compact Top 5 Engineers -->
+    <aside class="hud-right">
+      <section class="glass-panel leaderboard-panel">
+        <div class="corner-accent tl"></div>
+        <div class="corner-accent tr"></div>
+        <div class="corner-accent bl"></div>
+        <div class="corner-accent br"></div>
+
+        <div class="panel-header">
+          <svg class="panel-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 9H4a2 2 0 0 1-2-2V5h4"></path>
+            <path d="M18 9h2a2 2 0 0 0 2-2V5h-4"></path>
+            <path d="M6 4h12v6a6 6 0 0 1-12 0V4Z"></path>
+            <path d="M12 16v4"></path>
+            <path d="M8 20h8"></path>
+          </svg>
+          <h2>ТОП ИНЖЕНЕРОВ</h2>
+        </div>
+
+        <ol class="leaderboard-list" id="leaderboardList"></ol>
+      </section>
+    </aside>
+
+    <!-- Victory Banner + 4 Nomination Cards Strip (shown smoothly at 100% charge) -->
+    <div class="victory-banner" id="victoryBanner" aria-live="polite">
+      <div class="victory-inner">
+        <span class="victory-kicker" id="victoryKicker">ЭНЕРГИЯ МАКСИМАЛЬНА // 100%</span>
+        <div class="victory-title">НОВЫЙ ГОД СПАСЁН!</div>
+        <div class="victory-sub" id="victorySub">Команда зарядила колбу подарками!</div>
+      </div>
+      <div class="nominations-strip" id="nominationsStrip"></div>
+    </div>
+
+    <!-- Subtle Unobtrusive Demo Controls Toolbar (toggle with 'H') -->
+    <div class="demo-toolbar hidden" id="demoToolbar">
+      <button type="button" class="demo-btn" id="btnAddGift">+ Подарок</button>
+      <button type="button" class="demo-btn gold" id="btnAddGold">+ Золотой</button>
+      <button type="button" class="demo-btn virus" id="btnToggleStorm">Штурм</button>
+      <button type="button" class="demo-btn steal" id="btnVirusSteal">Кража</button>
+      <button type="button" class="demo-btn cyan" id="btnFireworks">Салют 100%</button>
+      <button type="button" class="demo-btn danger" id="btnReset">Сброс</button>
+      <span class="demo-hint" title="Нажмите H, чтобы скрыть или показать панель">H</span>
+    </div>
+
+    <!-- Subtle Classroom Projector Sound Toggle -->
+    <button type="button" class="sound-toggle-btn" id="btnSoundToggle" title="Звуковые эффекты проектора (Вкл / Выкл)" aria-pressed="false">
+      <span class="sound-icon" id="soundIcon">🔇</span>
+    </button>
+
+    <!-- Optional Performance HUD (toggle with 'P') -->
+    <div id="perfBadge" class="perf-badge" hidden aria-live="off">FPS --</div>
+  </div>
+
+  <script type="module" src="/js/capsule/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Фабрика подарков Фотона — Инфо-табло на входе</title>
+  <link rel="stylesheet" href="/css/entrance.css" />
+</head>
+<body>
+  <div class="stage">
+    <!-- 2K Studio Entrance Background + Window Snow + Bokeh + Live Hologram Foton in Left Kiosk -->
+    <canvas id="entranceCanvas" aria-label="Инфо-табло Фабрики подарков Фотона"></canvas>
+
+    <!-- Center Hallway HUD -->
+    <main class="center-hud">
+      <!-- Top Banner -->
+      <header class="chamfer-panel banner-card">
+        <div class="banner-kicker-row">
+          <span id="wsStatusDot" class="status-dot" title="Статус подключения"></span>
+          <span class="banner-kicker">КВАНТОРИУМ // НОВОГОДНЯЯ ЛАБОРАТОРИЯ</span>
+        </div>
+        <h1 class="banner-title">ФАБРИКА ПОДАРКОВ ФОТОНА</h1>
+      </header>
+
+      <!-- Live Countdown to New Year -->
+      <section class="chamfer-panel countdown-card" aria-label="Отсчёт до Нового года">
+        <div class="section-label">ДО НОВОГО ГОДА:</div>
+        <div class="countdown-row">
+          <div class="cd-cell">
+            <div id="cdDays" class="cd-num">00</div>
+            <div class="cd-lbl">ДН</div>
+          </div>
+          <div class="cd-sep">:</div>
+          <div class="cd-cell">
+            <div id="cdHours" class="cd-num">00</div>
+            <div class="cd-lbl">ЧАС</div>
+          </div>
+          <div class="cd-sep">:</div>
+          <div class="cd-cell">
+            <div id="cdMins" class="cd-num">00</div>
+            <div class="cd-lbl">МИН</div>
+          </div>
+          <div class="cd-sep">:</div>
+          <div class="cd-cell">
+            <div id="cdSecs" class="cd-num">00</div>
+            <div class="cd-lbl">СЕК</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Animated Rolling Odometer Daily Counter -->
+      <section class="chamfer-panel odometer-card" aria-label="Собрано подарков за день">
+        <div class="odometer-label-wrap">
+          <div class="odometer-title">СОБРАНО ПОДАРКОВ ЗА ДЕНЬ:</div>
+          <div id="shiftStatusSub" class="odometer-sub">ОЖИДАЕМ СТАРТ СМЕНЫ</div>
+        </div>
+        <div id="odometerWheels" class="odometer-wheels" aria-live="polite"></div>
+      </section>
+
+      <!-- 4 Gleaming Glass Nomination Cards -->
+      <section class="nom-grid" aria-label="Номинации смены">
+        <article id="nomCard-trophy" class="chamfer-panel nom-card">
+          <div class="nom-icon-box">
+            <img src="/assets/icons/icon_nom_trophy.png" alt="Главный инженер" />
+          </div>
+          <div class="nom-body">
+            <div class="nom-title">ГЛАВНЫЙ ИНЖЕНЕР</div>
+            <div id="nomWinner-trophy" class="nom-winner placeholder">Ожидаем смену...</div>
+            <div id="nomScore-trophy" class="nom-score">Больше всех подарков</div>
+          </div>
+        </article>
+
+        <article id="nomCard-shield" class="chamfer-panel nom-card">
+          <div class="nom-icon-box">
+            <img src="/assets/icons/icon_nom_shield.png" alt="Гроза вирусов" />
+          </div>
+          <div class="nom-body">
+            <div class="nom-title">ГРОЗА ВИРУСОВ</div>
+            <div id="nomWinner-shield" class="nom-winner placeholder">Ожидаем смену...</div>
+            <div id="nomScore-shield" class="nom-score">Защита конвейера</div>
+          </div>
+        </article>
+
+        <article id="nomCard-combo" class="chamfer-panel nom-card">
+          <div class="nom-icon-box">
+            <img src="/assets/icons/icon_nom_combo.png" alt="Мастер комбо" />
+          </div>
+          <div class="nom-body">
+            <div class="nom-title">МАСТЕР КОМБО</div>
+            <div id="nomWinner-combo" class="nom-winner placeholder">Ожидаем смену...</div>
+            <div id="nomScore-combo" class="nom-score">Золотые серии</div>
+          </div>
+        </article>
+
+        <article id="nomCard-team" class="chamfer-panel nom-card">
+          <div class="nom-icon-box">
+            <img src="/assets/icons/icon_nom_team.png" alt="Командный дух" />
+          </div>
+          <div class="nom-body">
+            <div class="nom-title">КОМАНДНЫЙ ДУХ</div>
+            <div id="nomWinner-team" class="nom-winner placeholder">Ожидаем смену...</div>
+            <div id="nomScore-team" class="nom-score">Помощь и скорость</div>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script src="/js/entrance.js"></script>
+</body>
+</html>

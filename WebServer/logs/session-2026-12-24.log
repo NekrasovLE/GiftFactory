@@ -1,0 +1,1157 @@
+[09:34:43.718] [INFO] [SERVER] Server started {"port":8080,"primaryIp":"192.168.0.146","allIps":["192.168.0.146"]}
+[09:34:44.230] [INFO] [WS] Client connected {"role":"laptop","clients":1}
+[09:34:44.386] [INFO] [WS] Client connected {"role":"entrance","clients":2}
+[09:34:45.713] [INFO] [WS] Client connected {"role":"laptop","clients":3}
+[09:34:45.714] [INFO] [WS] Client connected {"role":"laptop","clients":4}
+[09:34:45.726] [INFO] [WS] Client connected {"role":"laptop","clients":5}
+[09:34:45.730] [INFO] [WS] Client connected {"role":"laptop","clients":6}
+[09:34:45.748] [INFO] [WS] Client connected {"role":"laptop","clients":7}
+[09:34:45.752] [INFO] [WS] Client connected {"role":"laptop","clients":8}
+[09:34:45.753] [INFO] [WS] Client connected {"role":"laptop","clients":9}
+[09:34:45.761] [INFO] [WS] Client connected {"role":"laptop","clients":10}
+[09:34:45.778] [INFO] [WS] Client connected {"role":"laptop","clients":11}
+[09:34:45.803] [INFO] [WS] Client connected {"role":"laptop","clients":12}
+[09:34:45.803] [INFO] [WS] Client connected {"role":"laptop","clients":13}
+[09:34:45.819] [INFO] [WS] Client connected {"role":"laptop","clients":14}
+[09:34:46.425] [INFO] [WS] Client connected {"role":"admin","clients":15}
+[09:34:46.656] [INFO] [WS] Client connected {"role":"ue_main","clients":16}
+[09:34:58.850] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:34:58.882] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:34:59.356] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:34:59.386] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:34:59.626] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:34:59.657] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:34:59.828] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:34:59.898] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:35:00.001] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:35:00.033] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:35:00.129] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:35:00.161] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:35:00.215] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:35:00.244] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:35:00.403] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:35:00.433] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:35:01.420] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:35:01.451] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:35:04.272] [WARN] [CLIENT_PERF] Low FPS reported by ue_main {"role":"ue_main","fps":1,"frameMs":0.5,"physicsMs":0,"renderMs":0.5,"boxes":0,"particles":0,"sessionCount":0}
+[09:35:11.853] [INFO] [SHIFT] Session reset {"kickPlayers":true}
+[09:35:13.722] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":56.9,"heapMb":7.1,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":0,"broadcasts":36}
+[09:35:16.551] [INFO] [SHIFT] Session reset {"kickPlayers":true}
+[09:35:29.319] [INFO] [SHIFT] Shift started {"durationMinutes":10,"targetCount":40,"difficulty":"middle","onlineLaptops":13}
+[09:35:31.492] [INFO] [VIRUS] Global attack started {"reason":"mega_storm","bossPhase":2,"maxHp":18,"activeLaptops":1,"requiredContributors":1,"sessionCount":0}
+[09:35:43.724] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":52,"heapMb":6.7,"phase":"PLAYING","clients":16,"players":2,"sessionCount":0,"dailyTotal":0,"broadcasts":22}
+[09:36:09.060] [INFO] [VIRUS] Boss defeated {"defeatedBy":"вфцв","defeatedPhase":2,"defeatedReason":"mega_storm","bonusAdded":4,"sessionCount":4}
+[09:36:13.727] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":52.5,"heapMb":7,"phase":"PLAYING","clients":16,"players":2,"sessionCount":4,"dailyTotal":4,"broadcasts":51}
+[09:36:17.688] [WARN] [CLIENT_PERF] Low FPS reported by ue_main {"role":"ue_main","fps":0,"frameMs":0.6,"physicsMs":0,"renderMs":0.5,"boxes":0,"particles":98,"sessionCount":4}
+[09:36:28.823] [INFO] [ORDER] Order expired penalty {"playerName":"леркис","lost":1,"sessionCount":3}
+[09:36:41.531] [INFO] [SHIFT] Shift paused {"sessionCount":3}
+[09:36:43.741] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":52,"heapMb":7.3,"phase":"PLAYING","clients":16,"players":2,"sessionCount":3,"dailyTotal":4,"broadcasts":29}
+[09:36:47.890] [INFO] [SHIFT] Victory reached {"manual":true,"sessionCount":3,"targetCount":75,"dailyTotal":4,"shiftsCompleted":1}
+[09:37:10.445] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:37:10.649] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:37:13.752] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":54,"heapMb":7,"phase":"VICTORY","clients":16,"players":2,"sessionCount":4,"dailyTotal":5,"broadcasts":6}
+[09:37:23.433] [WARN] [CLIENT_PERF] Low FPS reported by ue_main {"role":"ue_main","fps":2,"frameMs":0.5,"physicsMs":0,"renderMs":0.5,"boxes":1,"particles":203,"sessionCount":4}
+[09:37:27.301] [INFO] [SHIFT] Shift started {"durationMinutes":10,"targetCount":75,"difficulty":"middle","onlineLaptops":13}
+[09:37:30.650] [INFO] [VIRUS] Global attack started {"reason":"mega_storm","bossPhase":2,"maxHp":36,"activeLaptops":2,"requiredContributors":2,"sessionCount":0}
+[09:37:43.757] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":53.7,"heapMb":7.1,"phase":"PLAYING","clients":16,"players":2,"sessionCount":0,"dailyTotal":5,"broadcasts":21}
+[09:38:13.761] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":52.9,"heapMb":7,"phase":"PLAYING","clients":16,"players":2,"sessionCount":0,"dailyTotal":5,"broadcasts":42}
+[09:38:39.479] [INFO] [DIRECTOR] Director mode changed {"mode":"boost","intensity":0.92,"paceLead":-0.12,"label":"✨ Поддержка ×0.92"}
+[09:38:43.769] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":52.1,"heapMb":7.6,"phase":"PLAYING","clients":16,"players":2,"sessionCount":0,"dailyTotal":5,"broadcasts":36}
+[09:39:13.778] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":52.7,"heapMb":7.2,"phase":"PLAYING","clients":16,"players":2,"sessionCount":0,"dailyTotal":5,"broadcasts":54}
+[09:39:43.786] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":52.5,"heapMb":7,"phase":"PLAYING","clients":16,"players":2,"sessionCount":0,"dailyTotal":5,"broadcasts":36}
+[09:40:13.796] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":52.7,"heapMb":7.1,"phase":"PLAYING","clients":16,"players":2,"sessionCount":0,"dailyTotal":5,"broadcasts":47}
+[09:40:27.088] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:40:27.628] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:40:34.016] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:40:34.213] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:40:38.589] [INFO] [VIRUS] Boss defeated {"defeatedBy":"валя","defeatedPhase":2,"defeatedReason":"mega_storm","bonusAdded":3,"sessionCount":3}
+[09:40:41.498] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:40:41.668] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:40:43.796] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":54.8,"heapMb":7.3,"phase":"PLAYING","clients":16,"players":3,"sessionCount":3,"dailyTotal":8,"broadcasts":44}
+[09:40:44.758] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:40:45.315] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:41:09.624] [INFO] [SHIFT] Session reset {"kickPlayers":true}
+[09:41:13.808] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":58.3,"heapMb":8.6,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":8,"broadcasts":31}
+[09:41:43.813] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":58.4,"heapMb":8.6,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":8,"broadcasts":0}
+[09:42:06.929] [INFO] [SHIFT] Shift started {"durationMinutes":10,"targetCount":40,"difficulty":"middle","onlineLaptops":13}
+[09:42:13.823] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":55.3,"heapMb":7.3,"phase":"PLAYING","clients":16,"players":0,"sessionCount":0,"dailyTotal":8,"broadcasts":9}
+[09:42:16.156] [INFO] [VIRUS] Global attack started {"reason":"manual","bossPhase":1,"maxHp":14,"activeLaptops":1,"requiredContributors":1,"sessionCount":0}
+[09:42:25.222] [INFO] [VIRUS] Global attack started {"reason":"mega_storm","bossPhase":2,"maxHp":18,"activeLaptops":1,"requiredContributors":1,"sessionCount":0}
+[09:42:33.921] [INFO] [VIRUS] Auto-steal triggered {"amount":1,"bossPhase":2,"sessionCount":27}
+[09:42:33.922] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.55,"paceLead":0.63,"label":"🔥 Оверклок ×1.55"}
+[09:42:34.022] [INFO] [VIRUS] Global attack started {"reason":"storm","bossPhase":1,"maxHp":14,"activeLaptops":1,"requiredContributors":1,"sessionCount":31}
+[09:42:41.930] [INFO] [SHIFT] Victory reached {"manual":false,"sessionCount":43,"targetCount":40,"dailyTotal":80,"shiftsCompleted":2}
+[09:42:43.834] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":54.4,"heapMb":7.5,"phase":"VICTORY","clients":16,"players":0,"sessionCount":43,"dailyTotal":80,"broadcasts":175}
+[09:42:59.808] [INFO] [SHIFT] Session reset {"kickPlayers":true}
+[09:43:06.895] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:43:07.090] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:43:10.348] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:43:10.764] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:43:13.849] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":56.8,"heapMb":7.6,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":6}
+[09:43:14.847] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:43:15.061] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:43:18.864] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:43:19.072] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:43:20.762] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:43:20.929] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:43:22.867] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:43:23.351] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:43:26.499] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:43:26.789] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:43:28.713] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[09:43:29.287] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[09:43:43.857] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":58.9,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":12}
+[09:44:13.865] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":58.9,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:44:43.868] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":58.9,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:45:13.875] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":58.9,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:45:43.890] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":59,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:46:13.903] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":58.9,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:46:43.911] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":58.9,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:47:13.925] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":58.9,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:47:43.932] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":58.9,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:48:13.934] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":59,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:48:43.943] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":59,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:49:13.945] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":59,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:49:43.953] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":59,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:50:13.957] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":59,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:50:43.972] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":59,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:51:13.987] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":59.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:51:43.993] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":59.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:52:14.006] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":59.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:52:44.017] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":59.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:53:14.029] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":59.1,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:53:44.040] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:54:14.050] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:54:44.050] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:55:14.053] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:55:44.066] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:56:14.066] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:56:44.077] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:57:14.091] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:57:44.101] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:58:14.107] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:58:44.121] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:59:14.136] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[09:59:44.145] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:00:14.154] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:00:44.157] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:01:14.172] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:01:44.176] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:02:14.178] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:02:44.188] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:03:14.197] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:03:44.211] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:04:14.211] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:04:44.211] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":59.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:05:14.214] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":59.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:05:44.229] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":59.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:06:14.234] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":59.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:06:44.244] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":59.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:07:14.249] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":59.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:07:44.250] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":59.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:08:14.256] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":59.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:08:44.262] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":59.3,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:09:14.272] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":59.3,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:09:44.275] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":59.3,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:10:14.278] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":59.3,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:10:44.283] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":59.3,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:11:14.287] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":59.3,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:11:44.299] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":59.3,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:12:14.313] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":59.3,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:12:44.326] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":59.3,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:13:14.333] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":59.3,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:13:23.703] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[10:13:44.343] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":1}
+[10:14:14.351] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:14:44.359] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:15:14.374] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:15:44.381] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:16:14.390] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:16:44.398] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:17:14.412] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:17:44.423] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:18:14.429] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:18:44.431] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:19:14.441] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":59.4,"heapMb":8,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:19:44.441] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:20:14.455] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:20:44.464] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:21:14.476] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:21:44.486] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:22:14.490] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:22:44.497] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:23:14.507] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:23:44.517] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:24:14.529] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:24:44.539] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:25:14.543] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:25:44.545] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:26:14.549] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:26:44.561] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:27:14.567] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:27:44.580] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":59.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:28:14.594] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":55.1,"heapMb":7.4,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:28:27.804] [INFO] [WS] Client disconnected {"role":"laptop","clients":14}
+[10:28:27.805] [INFO] [WS] Client disconnected {"role":"admin","clients":13}
+[10:28:27.805] [INFO] [WS] Client disconnected {"role":"ue_main","clients":12}
+[10:48:47.417] [WARN] [HEALTH] High event-loop lag detected {"lagMs":1202823,"rssMb":23.9,"heapMb":7.5,"phase":"LOBBY","clients":12,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":3}
+[10:48:48.117] [INFO] [WS] Client connected {"role":"laptop","clients":13}
+[10:48:48.118] [INFO] [WS] Client connected {"role":"laptop","clients":14}
+[10:48:48.118] [INFO] [WS] Client connected {"role":"laptop","clients":15}
+[10:48:48.123] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[10:48:48.126] [INFO] [WS] Client connected {"role":"laptop","clients":17}
+[10:48:48.192] [INFO] [WS] Client connected {"role":"entrance","clients":18}
+[10:48:48.218] [INFO] [WS] Client connected {"role":"laptop","clients":19}
+[10:48:48.222] [INFO] [WS] Client connected {"role":"laptop","clients":20}
+[10:48:48.223] [INFO] [WS] Client connected {"role":"laptop","clients":21}
+[10:48:48.235] [INFO] [WS] Client connected {"role":"laptop","clients":22}
+[10:48:48.237] [INFO] [WS] Client connected {"role":"laptop","clients":23}
+[10:48:48.296] [INFO] [WS] Client connected {"role":"laptop","clients":24}
+[10:48:49.505] [INFO] [WS] Client connected {"role":"admin","clients":25}
+[10:48:49.506] [INFO] [WS] Client connected {"role":"laptop","clients":26}
+[10:48:49.518] [INFO] [WS] Client connected {"role":"ue_main","clients":27}
+[10:49:07.064] [INFO] [WS] Client disconnected {"role":"laptop","clients":26}
+[10:49:07.095] [INFO] [WS] Client disconnected {"role":"laptop","clients":25}
+[10:49:07.111] [INFO] [WS] Client disconnected {"role":"laptop","clients":24}
+[10:49:07.126] [INFO] [WS] Client disconnected {"role":"laptop","clients":23}
+[10:49:07.126] [INFO] [WS] Client disconnected {"role":"laptop","clients":22}
+[10:49:07.127] [INFO] [WS] Client disconnected {"role":"laptop","clients":21}
+[10:49:07.157] [INFO] [WS] Client disconnected {"role":"laptop","clients":20}
+[10:49:07.157] [INFO] [WS] Client disconnected {"role":"laptop","clients":19}
+[10:49:07.158] [INFO] [WS] Client disconnected {"role":"laptop","clients":18}
+[10:49:07.158] [INFO] [WS] Client disconnected {"role":"entrance","clients":17}
+[10:49:07.204] [INFO] [WS] Client disconnected {"role":"laptop","clients":16}
+[10:49:07.409] [WARN] [CLIENT_PERF] Low FPS reported by ue_main {"role":"ue_main","fps":0,"frameMs":0.4,"physicsMs":0,"renderMs":0.4,"boxes":0,"particles":0,"sessionCount":0}
+[10:49:09.535] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[10:49:17.418] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":29.7,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":27}
+[10:49:47.431] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":29.7,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:50:17.437] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":29.7,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:50:47.450] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":29.7,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:51:17.460] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":30,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:51:47.462] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":30,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:52:17.475] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":29.3,"heapMb":7.4,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:52:47.482] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":29.3,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:53:17.490] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":29.3,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:53:47.498] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":29.3,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:54:17.513] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":29.3,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:54:47.525] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":29.3,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:55:17.527] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":29.4,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:55:47.529] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":29.4,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:56:17.531] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":29.4,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:56:47.546] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":29.4,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:57:17.552] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":29.4,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:57:47.557] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":29.4,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:58:17.558] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":29.4,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:58:47.566] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":29.4,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:59:17.567] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":29.4,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[10:59:47.578] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":29.4,"heapMb":7.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:00:16.877] [INFO] [WS] Client disconnected {"role":"laptop","clients":14}
+[11:00:17.578] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":29.5,"heapMb":7.5,"phase":"LOBBY","clients":14,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":1}
+[11:00:19.607] [INFO] [WS] Client connected {"role":"laptop","clients":15}
+[11:00:47.579] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":29.9,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":1}
+[11:01:17.581] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":29.9,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:01:47.595] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":29.9,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:02:17.610] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":29.9,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:02:47.620] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":29.9,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:03:17.620] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":29.9,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:03:47.623] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":29.9,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:04:17.633] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":29.9,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:04:47.637] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":29.9,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:05:17.650] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":29.9,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:05:47.661] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":30,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:06:17.668] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":30,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:06:47.676] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":30,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:07:17.687] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":30,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:07:47.700] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":30,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:08:17.712] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":30,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:08:47.723] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:09:17.725] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:09:47.741] [INFO] [HEALTH] Heartbeat {"lagMs":16,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:10:17.752] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:10:47.765] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:11:17.777] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:11:47.780] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:12:17.788] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:12:47.798] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:13:17.814] [INFO] [HEALTH] Heartbeat {"lagMs":16,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:13:47.814] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:14:17.826] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:14:47.841] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":30,"heapMb":7.7,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:15:12.584] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[11:15:17.851] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":30.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":1}
+[11:15:47.860] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":30.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:16:17.868] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":30.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:16:47.875] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:17:17.886] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:17:47.897] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:18:17.904] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:18:47.919] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:19:17.934] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:19:47.935] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:20:17.937] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:20:47.942] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:21:17.948] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:21:47.955] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:22:17.963] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:22:47.977] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:23:17.991] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:23:47.992] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:24:18.006] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:24:48.008] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:25:18.009] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:25:48.023] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":30.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:26:18.038] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":32.1,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":80,"broadcasts":1}
+[11:26:48.038] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":32.1,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:27:18.040] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":32.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":2,"sessionCount":0,"dailyTotal":80,"broadcasts":1}
+[11:27:48.052] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":32.2,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":2,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:28:00.026] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[11:28:02.527] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[11:28:18.062] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":32.3,"heapMb":8.1,"phase":"LOBBY","clients":16,"players":3,"sessionCount":0,"dailyTotal":80,"broadcasts":3}
+[11:28:48.075] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":32.3,"heapMb":8.1,"phase":"LOBBY","clients":16,"players":3,"sessionCount":0,"dailyTotal":80,"broadcasts":0}
+[11:29:04.507] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[11:29:18.088] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":32.4,"heapMb":8.1,"phase":"LOBBY","clients":15,"players":3,"sessionCount":0,"dailyTotal":80,"broadcasts":1}
+[11:29:48.091] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":32.4,"heapMb":8.2,"phase":"LOBBY","clients":15,"players":4,"sessionCount":0,"dailyTotal":80,"broadcasts":1}
+[11:29:56.366] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[11:30:18.092] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":41.3,"heapMb":8.3,"phase":"LOBBY","clients":16,"players":7,"sessionCount":0,"dailyTotal":80,"broadcasts":4}
+[11:30:33.183] [INFO] [SHIFT] Shift started {"durationMinutes":10,"targetCount":380,"difficulty":"middle","onlineLaptops":13}
+[11:30:48.095] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":35.1,"heapMb":7.8,"phase":"PLAYING","clients":16,"players":12,"sessionCount":0,"dailyTotal":80,"broadcasts":22}
+[11:31:00.961] [INFO] [ORDER] Order expired penalty {"playerName":"маша","lost":1,"sessionCount":0}
+[11:31:18.110] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":35,"heapMb":8.1,"phase":"PLAYING","clients":16,"players":12,"sessionCount":3,"dailyTotal":84,"broadcasts":45}
+[11:31:26.327] [INFO] [ORDER] Order expired penalty {"playerName":"настя","lost":4,"sessionCount":1}
+[11:31:48.119] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":34.2,"heapMb":7.7,"phase":"PLAYING","clients":16,"players":13,"sessionCount":7,"dailyTotal":92,"broadcasts":46}
+[11:31:51.432] [INFO] [ORDER] Order expired penalty {"playerName":"фафа","lost":4,"sessionCount":5}
+[11:31:52.330] [INFO] [DIRECTOR] Director mode changed {"mode":"boost","intensity":0.92,"paceLead":-0.12,"label":"✨ Поддержка ×0.92"}
+[11:32:01.778] [INFO] [ORDER] Order expired penalty {"playerName":"ф","lost":4,"sessionCount":5}
+[11:32:08.940] [INFO] [ORDER] Order expired penalty {"playerName":"тимур","lost":3,"sessionCount":6}
+[11:32:18.122] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":35.6,"heapMb":8.2,"phase":"PLAYING","clients":16,"players":13,"sessionCount":12,"dailyTotal":108,"broadcasts":64}
+[11:32:18.500] [INFO] [CHALLENGE] Team challenge started {"active":true,"kind":"gifts","target":17,"progress":0,"remainingSeconds":30,"title":"🎯 Квест Фотона: 17 подарков за 30с (+8%!)","rewardPct":8}
+[11:32:27.295] [INFO] [ORDER] Order expired penalty {"playerName":"фафа","lost":3,"sessionCount":10}
+[11:32:28.870] [INFO] [ORDER] Order expired penalty {"playerName":"настя","lost":3,"sessionCount":7}
+[11:32:31.122] [INFO] [ORDER] Order expired penalty {"playerName":"ф","lost":2,"sessionCount":5}
+[11:32:32.473] [INFO] [ORDER] Order expired penalty {"playerName":"с","lost":2,"sessionCount":3}
+[11:32:41.656] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":-0.08,"label":"В темпе"}
+[11:32:43.111] [INFO] [ORDER] Order expired penalty {"playerName":"сухарь","lost":2,"sessionCount":33}
+[11:32:43.291] [INFO] [ORDER] Order expired penalty {"playerName":"еся","lost":2,"sessionCount":33}
+[11:32:48.125] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":35.4,"heapMb":8.3,"phase":"PLAYING","clients":16,"players":13,"sessionCount":33,"dailyTotal":143,"broadcasts":61}
+[11:33:17.964] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.13,"paceLead":0.12,"label":"⚡ Ускорение ×1.13"}
+[11:33:18.134] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":35.3,"heapMb":8.2,"phase":"PLAYING","clients":16,"players":13,"sessionCount":49,"dailyTotal":159,"broadcasts":72}
+[11:33:19.173] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":50,"targetCount":420,"dailyTotal":160,"onlineClients":16}
+[11:33:20.693] [INFO] [ORDER] Order expired penalty {"playerName":"еся","lost":2,"sessionCount":48}
+[11:33:23.133] [INFO] [ORDER] Order expired penalty {"playerName":"с","lost":2,"sessionCount":48}
+[11:33:28.030] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.25,"paceLead":0.202,"label":"🔥 Оверклок ×1.25"}
+[11:33:48.144] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":35.5,"heapMb":8.1,"phase":"PLAYING","clients":16,"players":13,"sessionCount":65,"dailyTotal":179,"broadcasts":72}
+[11:34:04.122] [INFO] [ORDER] Order expired penalty {"playerName":"тимур","lost":3,"sessionCount":70}
+[11:34:04.756] [INFO] [ORDER] Order expired penalty {"playerName":"сухарь","lost":3,"sessionCount":67}
+[11:34:05.853] [INFO] [ORDER] Order expired penalty {"playerName":"настя","lost":3,"sessionCount":64}
+[11:34:16.189] [INFO] [ORDER] Order expired penalty {"playerName":"маша","lost":3,"sessionCount":68}
+[11:34:18.159] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":35.8,"heapMb":7.9,"phase":"PLAYING","clients":16,"players":13,"sessionCount":69,"dailyTotal":195,"broadcasts":72}
+[11:34:20.360] [INFO] [ORDER] Order expired penalty {"playerName":"сухарь","lost":3,"sessionCount":66}
+[11:34:23.235] [INFO] [ORDER] Order expired penalty {"playerName":"еся","lost":3,"sessionCount":64}
+[11:34:34.505] [INFO] [VIRUS] Global attack started {"reason":"director_heat","bossPhase":1,"maxHp":168,"activeLaptops":12,"requiredContributors":6,"sessionCount":72}
+[11:34:45.584] [INFO] [VIRUS] Auto-steal triggered {"amount":5,"bossPhase":1,"sessionCount":67}
+[11:34:48.158] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":36.5,"heapMb":8.3,"phase":"PLAYING","clients":16,"players":13,"sessionCount":67,"dailyTotal":204,"broadcasts":162}
+[11:34:56.668] [INFO] [VIRUS] Auto-steal triggered {"amount":4,"bossPhase":1,"sessionCount":63}
+[11:35:07.731] [INFO] [VIRUS] Auto-steal triggered {"amount":4,"bossPhase":1,"sessionCount":61}
+[11:35:07.731] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.21,"paceLead":0.187,"label":"⚡ Ускорение ×1.21"}
+[11:35:13.559] [INFO] [VIRUS] Boss defeated {"defeatedBy":"настя","defeatedPhase":1,"defeatedReason":"director_heat","bonusAdded":0,"sessionCount":61}
+[11:35:18.165] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":36.3,"heapMb":8.2,"phase":"PLAYING","clients":16,"players":13,"sessionCount":63,"dailyTotal":208,"broadcasts":276}
+[11:35:27.892] [INFO] [ORDER] Order expired penalty {"playerName":"еся","lost":2,"sessionCount":65}
+[11:35:48.170] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":36.5,"heapMb":8.1,"phase":"PLAYING","clients":16,"players":13,"sessionCount":79,"dailyTotal":226,"broadcasts":72}
+[11:35:54.080] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.25,"paceLead":0.201,"label":"🔥 Оверклок ×1.25"}
+[11:36:04.127] [INFO] [CHALLENGE] Team challenge started {"active":true,"kind":"gold","target":8,"progress":0,"remainingSeconds":30,"title":"✨ Золотой квест: 8 золотых за 30с (+8%!)","rewardPct":8}
+[11:36:12.545] [INFO] [ORDER] Order expired penalty {"playerName":"настя","lost":3,"sessionCount":92}
+[11:36:12.735] [INFO] [ORDER] Order expired penalty {"playerName":"Инженер","lost":3,"sessionCount":89}
+[11:36:12.757] [INFO] [ORDER] Order expired penalty {"playerName":"с","lost":3,"sessionCount":86}
+[11:36:13.190] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.2,"paceLead":0.178,"label":"⚡ Ускорение ×1.20"}
+[11:36:18.175] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":36.2,"heapMb":8.6,"phase":"PLAYING","clients":16,"players":13,"sessionCount":87,"dailyTotal":243,"broadcasts":72}
+[11:36:32.210] [INFO] [CHALLENGE] Team challenge completed {"kind":"gold","bonus":23,"rewardPct":8,"sessionCount":119}
+[11:36:32.211] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":119,"targetCount":420,"dailyTotal":275,"onlineClients":16}
+[11:36:32.297] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.32,"paceLead":0.262,"label":"🔥 Оверклок ×1.32"}
+[11:36:36.421] [INFO] [ORDER] Order expired penalty {"playerName":"Инженер","lost":3,"sessionCount":118}
+[11:36:44.472] [INFO] [ORDER] Order expired penalty {"playerName":"еся","lost":3,"sessionCount":117}
+[11:36:48.181] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":36.3,"heapMb":8.5,"phase":"PLAYING","clients":16,"players":13,"sessionCount":123,"dailyTotal":285,"broadcasts":77}
+[11:37:08.740] [INFO] [ORDER] Order expired penalty {"playerName":"еся","lost":3,"sessionCount":131}
+[11:37:16.758] [INFO] [ORDER] Order expired penalty {"playerName":"маша","lost":3,"sessionCount":137}
+[11:37:18.196] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":36.4,"heapMb":8.5,"phase":"PLAYING","clients":16,"players":13,"sessionCount":138,"dailyTotal":306,"broadcasts":80}
+[11:37:35.002] [INFO] [ORDER] Order expired penalty {"playerName":"фафа","lost":4,"sessionCount":142}
+[11:37:38.075] [INFO] [ORDER] Order expired penalty {"playerName":"настя","lost":4,"sessionCount":138}
+[11:37:46.865] [INFO] [VIRUS] Global attack started {"reason":"director_heat","bossPhase":1,"maxHp":168,"activeLaptops":12,"requiredContributors":6,"sessionCount":182}
+[11:37:48.205] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":36.5,"heapMb":8.2,"phase":"PLAYING","clients":16,"players":13,"sessionCount":182,"dailyTotal":358,"broadcasts":93}
+[11:37:49.217] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":184,"targetCount":420,"dailyTotal":360,"onlineClients":16}
+[11:37:57.931] [INFO] [VIRUS] Auto-steal triggered {"amount":6,"bossPhase":1,"sessionCount":180}
+[11:38:08.974] [INFO] [VIRUS] Auto-steal triggered {"amount":6,"bossPhase":1,"sessionCount":176}
+[11:38:18.208] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":36.9,"heapMb":8.6,"phase":"PLAYING","clients":16,"players":13,"sessionCount":176,"dailyTotal":364,"broadcasts":343}
+[11:38:19.594] [INFO] [VIRUS] Boss defeated {"defeatedBy":"сухарь","defeatedPhase":1,"defeatedReason":"director_heat","bonusAdded":0,"sessionCount":176}
+[11:38:27.696] [INFO] [ORDER] Order expired penalty {"playerName":"настя","lost":4,"sessionCount":174}
+[11:38:33.042] [INFO] [ORDER] Order expired penalty {"playerName":"тимур","lost":4,"sessionCount":174}
+[11:38:34.814] [INFO] [ORDER] Order expired penalty {"playerName":"еся","lost":4,"sessionCount":172}
+[11:38:48.221] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":36.9,"heapMb":8.8,"phase":"PLAYING","clients":16,"players":13,"sessionCount":180,"dailyTotal":380,"broadcasts":91}
+[11:38:48.766] [INFO] [ORDER] Order expired penalty {"playerName":"тимур","lost":4,"sessionCount":176}
+[11:38:53.140] [INFO] [ORDER] Order expired penalty {"playerName":"еся","lost":4,"sessionCount":175}
+[11:38:53.280] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.22,"paceLead":0.192,"label":"⚡ Ускорение ×1.22"}
+[11:38:59.313] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.25,"paceLead":0.201,"label":"🔥 Оверклок ×1.25"}
+[11:39:00.325] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.23,"paceLead":0.199,"label":"⚡ Ускорение ×1.23"}
+[11:39:01.340] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.25,"paceLead":0.2,"label":"🔥 Оверклок ×1.25"}
+[11:39:02.353] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.22,"paceLead":0.198,"label":"⚡ Ускорение ×1.22"}
+[11:39:05.379] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.25,"paceLead":0.201,"label":"🔥 Оверклок ×1.25"}
+[11:39:15.443] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.22,"paceLead":0.198,"label":"⚡ Ускорение ×1.22"}
+[11:39:18.221] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":37,"heapMb":8.3,"phase":"PLAYING","clients":16,"players":13,"sessionCount":192,"dailyTotal":400,"broadcasts":86}
+[11:39:23.508] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.25,"paceLead":0.2,"label":"🔥 Оверклок ×1.25"}
+[11:39:25.522] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.23,"paceLead":0.199,"label":"⚡ Ускорение ×1.23"}
+[11:39:26.632] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":200,"targetCount":420,"dailyTotal":408,"onlineClients":16}
+[11:39:27.533] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.25,"paceLead":0.204,"label":"🔥 Оверклок ×1.25"}
+[11:39:40.597] [INFO] [CHALLENGE] Team challenge started {"active":true,"kind":"gifts","target":17,"progress":0,"remainingSeconds":30,"title":"🎯 Квест Фотона: 17 подарков за 30с (+8%!)","rewardPct":8}
+[11:39:48.231] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":37.1,"heapMb":8.7,"phase":"PLAYING","clients":16,"players":13,"sessionCount":218,"dailyTotal":426,"broadcasts":90}
+[11:39:58.038] [INFO] [ORDER] Order expired penalty {"playerName":"МАКСИМ","lost":4,"sessionCount":220}
+[11:39:59.723] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.23,"paceLead":0.199,"label":"⚡ Ускорение ×1.23"}
+[11:40:02.260] [INFO] [ORDER] Order expired penalty {"playerName":"еся","lost":4,"sessionCount":218}
+[11:40:08.393] [INFO] [ORDER] Order expired penalty {"playerName":"настя","lost":4,"sessionCount":215}
+[11:40:10.057] [INFO] [ORDER] Order expired penalty {"playerName":"тимур","lost":4,"sessionCount":213}
+[11:40:18.234] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":37.1,"heapMb":8.5,"phase":"PLAYING","clients":16,"players":13,"sessionCount":216,"dailyTotal":440,"broadcasts":75}
+[11:40:23.170] [INFO] [ORDER] Order expired penalty {"playerName":"еся","lost":4,"sessionCount":214}
+[11:40:29.294] [INFO] [ORDER] Order expired penalty {"playerName":"тимур","lost":4,"sessionCount":219}
+[11:40:36.950] [INFO] [ORDER] Order expired penalty {"playerName":"сухарь","lost":4,"sessionCount":219}
+[11:40:42.551] [INFO] [ORDER] Order expired penalty {"playerName":"МАКСИМ","lost":4,"sessionCount":218}
+[11:40:44.708] [INFO] [ORDER] Order expired penalty {"playerName":"фафа","lost":4,"sessionCount":214}
+[11:40:47.973] [INFO] [ORDER] Order expired penalty {"playerName":"сухарь","lost":4,"sessionCount":212}
+[11:40:48.237] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":37.2,"heapMb":8.4,"phase":"PLAYING","clients":16,"players":13,"sessionCount":212,"dailyTotal":460,"broadcasts":76}
+[11:40:57.000] [INFO] [ORDER] Order expired penalty {"playerName":"Инженер","lost":4,"sessionCount":214}
+[11:40:57.081] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.087,"label":"В темпе"}
+[11:41:05.752] [INFO] [ORDER] Order expired penalty {"playerName":"МАКСИМ","lost":4,"sessionCount":214}
+[11:41:08.485] [INFO] [ORDER] Order expired penalty {"playerName":"маша","lost":4,"sessionCount":214}
+[11:41:18.244] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":37.4,"heapMb":8.8,"phase":"PLAYING","clients":16,"players":13,"sessionCount":221,"dailyTotal":481,"broadcasts":90}
+[11:41:22.331] [INFO] [VIRUS] Global attack started {"reason":"storm","bossPhase":1,"maxHp":168,"activeLaptops":12,"requiredContributors":6,"sessionCount":225}
+[11:41:33.306] [INFO] [VIRUS] Auto-steal triggered {"amount":5,"bossPhase":1,"sessionCount":229}
+[11:41:44.370] [INFO] [VIRUS] Auto-steal triggered {"amount":5,"bossPhase":1,"sessionCount":224}
+[11:41:48.251] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":37.1,"heapMb":8.8,"phase":"FINAL_STORM","clients":16,"players":13,"sessionCount":224,"dailyTotal":494,"broadcasts":367}
+[11:41:49.130] [INFO] [VIRUS] Boss defeated {"defeatedBy":"с","defeatedPhase":1,"defeatedReason":"storm","bonusAdded":17,"sessionCount":241}
+[11:41:56.096] [INFO] [ORDER] Order expired penalty {"playerName":"сухарь","lost":4,"sessionCount":239}
+[11:42:01.945] [INFO] [ORDER] Order expired penalty {"playerName":"МАКСИМ","lost":4,"sessionCount":239}
+[11:42:16.286] [INFO] [ORDER] Order expired penalty {"playerName":"сухарь","lost":3,"sessionCount":242}
+[11:42:18.266] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":37.7,"heapMb":9,"phase":"PLAYING","clients":16,"players":13,"sessionCount":243,"dailyTotal":524,"broadcasts":91}
+[11:42:24.138] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":250,"targetCount":420,"dailyTotal":531,"onlineClients":16}
+[11:42:25.514] [INFO] [ORDER] Order expired penalty {"playerName":"фафа","lost":3,"sessionCount":247}
+[11:42:38.718] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.16,"paceLead":0.145,"label":"⚡ Ускорение ×1.16"}
+[11:42:45.224] [INFO] [VIRUS] Global attack started {"reason":"manual","bossPhase":1,"maxHp":168,"activeLaptops":12,"requiredContributors":6,"sessionCount":295}
+[11:42:48.272] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":37.4,"heapMb":8.9,"phase":"PLAYING","clients":16,"players":13,"sessionCount":295,"dailyTotal":579,"broadcasts":103}
+[11:42:55.843] [INFO] [VIRUS] Auto-steal triggered {"amount":13,"bossPhase":1,"sessionCount":282}
+[11:43:06.877] [INFO] [VIRUS] Auto-steal triggered {"amount":12,"bossPhase":1,"sessionCount":273}
+[11:43:06.878] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.081,"label":"В темпе"}
+[11:43:12.740] [INFO] [SHIFT] Victory reached {"manual":false,"sessionCount":348,"targetCount":420,"dailyTotal":657,"shiftsCompleted":3}
+[11:43:18.282] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":37.3,"heapMb":9,"phase":"VICTORY","clients":16,"players":13,"sessionCount":348,"dailyTotal":657,"broadcasts":295}
+[11:43:29.433] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":349,"targetCount":420,"dailyTotal":658,"onlineClients":16}
+[11:43:48.291] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":36.8,"heapMb":9.1,"phase":"VICTORY","clients":16,"players":13,"sessionCount":349,"dailyTotal":658,"broadcasts":2}
+[11:44:14.323] [INFO] [SHIFT] Session reset {"kickPlayers":true}
+[11:44:18.291] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":36.8,"heapMb":9.2,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":2}
+[11:44:34.523] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[11:44:34.728] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[11:44:39.917] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[11:44:40.100] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[11:44:48.296] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":40.2,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":4}
+[11:44:54.102] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[11:44:54.303] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[11:44:57.332] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[11:44:57.489] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[11:45:11.555] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[11:45:11.786] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[11:45:18.310] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":42.4,"heapMb":8.1,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":6}
+[11:45:19.999] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[11:45:20.182] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[11:45:23.267] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[11:45:23.763] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[11:45:48.317] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":38.9,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":4}
+[11:46:18.323] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":38.9,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:46:48.330] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":38.9,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:46:50.001] [INFO] [ADMIN] Global difficulty changed {"difficulty":"junior","overrideAll":true}
+[11:47:18.343] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":2}
+[11:47:48.352] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:48:18.362] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:48:48.373] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":1}
+[11:49:18.383] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:49:48.384] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:50:18.388] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:50:48.391] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:51:18.401] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:51:48.410] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:52:18.410] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:52:48.412] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:53:18.419] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:53:48.422] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:54:18.433] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:54:48.433] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:55:18.448] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":39.3,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:55:48.450] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":39.4,"heapMb":8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":658,"broadcasts":1}
+[11:56:18.464] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":39.4,"heapMb":8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:56:48.474] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":39.4,"heapMb":8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:57:18.479] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":39.5,"heapMb":8.1,"phase":"LOBBY","clients":16,"players":3,"sessionCount":0,"dailyTotal":658,"broadcasts":2}
+[11:57:48.484] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":39.6,"heapMb":8.1,"phase":"LOBBY","clients":16,"players":5,"sessionCount":0,"dailyTotal":658,"broadcasts":2}
+[11:58:18.495] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":39.6,"heapMb":8.1,"phase":"LOBBY","clients":16,"players":5,"sessionCount":0,"dailyTotal":658,"broadcasts":0}
+[11:58:48.507] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":39.6,"heapMb":8.2,"phase":"LOBBY","clients":16,"players":6,"sessionCount":0,"dailyTotal":658,"broadcasts":1}
+[11:58:50.411] [INFO] [SHIFT] Shift started {"durationMinutes":10,"targetCount":250,"difficulty":"junior","onlineLaptops":13}
+[11:59:09.159] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[11:59:18.514] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":38.4,"heapMb":8.1,"phase":"PLAYING","clients":15,"players":11,"sessionCount":1,"dailyTotal":659,"broadcasts":38}
+[11:59:22.924] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[11:59:48.517] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":38.7,"heapMb":8.1,"phase":"PLAYING","clients":16,"players":12,"sessionCount":9,"dailyTotal":667,"broadcasts":46}
+[12:00:18.531] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":38,"heapMb":8.3,"phase":"PLAYING","clients":16,"players":12,"sessionCount":30,"dailyTotal":688,"broadcasts":68}
+[12:00:35.373] [INFO] [CHALLENGE] Team challenge started {"active":true,"kind":"gold","target":8,"progress":0,"remainingSeconds":30,"title":"✨ Золотой квест: 8 золотых за 30с (+8%!)","rewardPct":8}
+[12:00:47.267] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":50,"targetCount":250,"dailyTotal":708,"onlineClients":16}
+[12:00:48.532] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":38.3,"heapMb":8,"phase":"PLAYING","clients":16,"players":12,"sessionCount":50,"dailyTotal":708,"broadcasts":76}
+[12:01:04.151] [INFO] [CHALLENGE] Team challenge completed {"kind":"gold","bonus":18,"rewardPct":8,"sessionCount":75}
+[12:01:04.547] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.11,"paceLead":0.102,"label":"⚡ Ускорение ×1.11"}
+[12:01:18.541] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":38.3,"heapMb":8.4,"phase":"PLAYING","clients":16,"players":12,"sessionCount":88,"dailyTotal":746,"broadcasts":73}
+[12:01:20.186] [INFO] [VIRUS] Global attack started {"reason":"manual","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":89}
+[12:01:30.785] [INFO] [VIRUS] Auto-steal triggered {"amount":4,"bossPhase":1,"sessionCount":89}
+[12:01:41.829] [INFO] [VIRUS] Auto-steal triggered {"amount":4,"bossPhase":1,"sessionCount":86}
+[12:01:41.829] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.084,"label":"В темпе"}
+[12:01:48.555] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":38.7,"heapMb":7.9,"phase":"PLAYING","clients":16,"players":12,"sessionCount":87,"dailyTotal":753,"broadcasts":280}
+[12:01:52.911] [INFO] [VIRUS] Auto-steal triggered {"amount":4,"bossPhase":1,"sessionCount":83}
+[12:01:53.453] [INFO] [VIRUS] Boss defeated {"defeatedBy":"АНДРЕЙ","defeatedPhase":1,"defeatedReason":"manual","bonusAdded":0,"sessionCount":83}
+[12:01:53.911] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.31,"paceLead":0.252,"label":"🔥 Оверклок ×1.31"}
+[12:02:16.903] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":101,"targetCount":250,"dailyTotal":771,"onlineClients":16}
+[12:02:18.562] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":38.6,"heapMb":8.7,"phase":"PLAYING","clients":16,"players":12,"sessionCount":101,"dailyTotal":771,"broadcasts":123}
+[12:02:30.572] [INFO] [ORDER] Order expired penalty {"playerName":"аня","lost":4,"sessionCount":103}
+[12:02:33.474] [INFO] [ORDER] Order expired penalty {"playerName":"стёпа","lost":4,"sessionCount":104}
+[12:02:48.576] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":39.2,"heapMb":8.6,"phase":"PLAYING","clients":16,"players":12,"sessionCount":113,"dailyTotal":791,"broadcasts":82}
+[12:02:49.594] [INFO] [ORDER] Order expired penalty {"playerName":"влад","lost":4,"sessionCount":109}
+[12:02:50.357] [INFO] [ORDER] Order expired penalty {"playerName":"аня","lost":4,"sessionCount":106}
+[12:03:09.148] [INFO] [ORDER] Order expired penalty {"playerName":"влад","lost":4,"sessionCount":111}
+[12:03:18.576] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":38.6,"heapMb":8.3,"phase":"PLAYING","clients":16,"players":12,"sessionCount":116,"dailyTotal":806,"broadcasts":72}
+[12:03:48.585] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":38.8,"heapMb":8.5,"phase":"PLAYING","clients":16,"players":12,"sessionCount":136,"dailyTotal":826,"broadcasts":71}
+[12:03:51.150] [INFO] [ORDER] Order expired penalty {"playerName":"стёпа","lost":4,"sessionCount":132}
+[12:03:51.736] [INFO] [ORDER] Order expired penalty {"playerName":"ярик","lost":4,"sessionCount":129}
+[12:03:52.702] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.22,"paceLead":0.195,"label":"⚡ Ускорение ×1.22"}
+[12:04:12.871] [INFO] [CHALLENGE] Team challenge started {"active":true,"kind":"gifts","target":15,"progress":0,"remainingSeconds":30,"title":"🎯 Квест Фотона: 15 подарков за 30с (+8%!)","rewardPct":8}
+[12:04:14.710] [INFO] [ORDER] Order expired penalty {"playerName":"ярик","lost":4,"sessionCount":139}
+[12:04:17.490] [INFO] [ORDER] Order expired penalty {"playerName":"аня","lost":4,"sessionCount":135}
+[12:04:18.587] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":38.1,"heapMb":8.1,"phase":"PLAYING","clients":16,"players":12,"sessionCount":135,"dailyTotal":841,"broadcasts":70}
+[12:04:46.253] [INFO] [ORDER] Order expired penalty {"playerName":"Alex","lost":4,"sessionCount":144}
+[12:04:48.593] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":37.7,"heapMb":8.7,"phase":"PLAYING","clients":16,"players":12,"sessionCount":144,"dailyTotal":854,"broadcasts":60}
+[12:04:56.638] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":150,"targetCount":250,"dailyTotal":860,"onlineClients":16}
+[12:05:06.833] [INFO] [ORDER] Order expired penalty {"playerName":"влад","lost":4,"sessionCount":154}
+[12:05:18.603] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":38,"heapMb":8.2,"phase":"PLAYING","clients":16,"players":12,"sessionCount":155,"dailyTotal":869,"broadcasts":69}
+[12:05:34.272] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.38,"paceLead":0.314,"label":"🔥 Оверклок ×1.38"}
+[12:05:34.273] [INFO] [VIRUS] Global attack started {"reason":"director_heat","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":162}
+[12:05:45.348] [INFO] [VIRUS] Auto-steal triggered {"amount":6,"bossPhase":1,"sessionCount":161}
+[12:05:48.614] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":38.5,"heapMb":8.2,"phase":"PLAYING","clients":16,"players":12,"sessionCount":163,"dailyTotal":883,"broadcasts":125}
+[12:05:56.411] [INFO] [VIRUS] Auto-steal triggered {"amount":7,"bossPhase":1,"sessionCount":158}
+[12:06:07.494] [INFO] [VIRUS] Auto-steal triggered {"amount":7,"bossPhase":1,"sessionCount":155}
+[12:06:14.697] [INFO] [VIRUS] Boss defeated {"defeatedBy":"борис","defeatedPhase":1,"defeatedReason":"director_heat","bonusAdded":0,"sessionCount":158}
+[12:06:18.629] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":38.7,"heapMb":8.8,"phase":"PLAYING","clients":16,"players":12,"sessionCount":160,"dailyTotal":894,"broadcasts":282}
+[12:06:23.955] [INFO] [ORDER] Order expired penalty {"playerName":"АНДРЕЙ","lost":4,"sessionCount":159}
+[12:06:24.045] [INFO] [ORDER] Order expired penalty {"playerName":"борис","lost":4,"sessionCount":155}
+[12:06:31.452] [INFO] [ORDER] Order expired penalty {"playerName":"Alex","lost":4,"sessionCount":154}
+[12:06:35.666] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.23,"paceLead":0.199,"label":"⚡ Ускорение ×1.23"}
+[12:06:37.675] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.25,"paceLead":0.2,"label":"🔥 Оверклок ×1.25"}
+[12:06:38.685] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.23,"paceLead":0.199,"label":"⚡ Ускорение ×1.23"}
+[12:06:38.906] [INFO] [ORDER] Order expired penalty {"playerName":"аня","lost":4,"sessionCount":153}
+[12:06:48.643] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":38.7,"heapMb":8.4,"phase":"PLAYING","clients":16,"players":12,"sessionCount":156,"dailyTotal":906,"broadcasts":74}
+[12:07:10.755] [INFO] [ORDER] Order expired penalty {"playerName":"варя","lost":4,"sessionCount":162}
+[12:07:13.042] [INFO] [ORDER] Order expired penalty {"playerName":"влад","lost":4,"sessionCount":162}
+[12:07:13.946] [INFO] [ORDER] Order expired penalty {"playerName":"алисия","lost":4,"sessionCount":158}
+[12:07:18.650] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":38.5,"heapMb":8.9,"phase":"PLAYING","clients":16,"players":12,"sessionCount":160,"dailyTotal":922,"broadcasts":74}
+[12:07:31.433] [INFO] [ORDER] Order expired penalty {"playerName":"борис","lost":4,"sessionCount":164}
+[12:07:44.083] [INFO] [ORDER] Order expired penalty {"playerName":"влад","lost":4,"sessionCount":167}
+[12:07:48.663] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":38.6,"heapMb":8.3,"phase":"PLAYING","clients":16,"players":12,"sessionCount":169,"dailyTotal":939,"broadcasts":69}
+[12:07:57.204] [INFO] [ORDER] Order expired penalty {"playerName":"АНДРЕЙ","lost":4,"sessionCount":169}
+[12:07:59.040] [INFO] [ORDER] Order expired penalty {"playerName":"варя","lost":3,"sessionCount":169}
+[12:08:00.163] [INFO] [CHALLENGE] Team challenge started {"active":true,"kind":"gold","target":8,"progress":0,"remainingSeconds":30,"title":"✨ Золотой квест: 8 золотых за 30с (+8%!)","rewardPct":8}
+[12:08:02.652] [INFO] [ORDER] Order expired penalty {"playerName":"алисия","lost":3,"sessionCount":166}
+[12:08:03.197] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.083,"label":"В темпе"}
+[12:08:05.197] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.1,"paceLead":0.091,"label":"⚡ Ускорение ×1.10"}
+[12:08:10.243] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.089,"label":"В темпе"}
+[12:08:16.289] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.1,"paceLead":0.091,"label":"⚡ Ускорение ×1.10"}
+[12:08:17.291] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.089,"label":"В темпе"}
+[12:08:18.665] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":39,"heapMb":8.8,"phase":"PLAYING","clients":16,"players":12,"sessionCount":176,"dailyTotal":956,"broadcasts":71}
+[12:08:19.239] [INFO] [ORDER] Order expired penalty {"playerName":"влад","lost":3,"sessionCount":173}
+[12:08:24.256] [INFO] [CHALLENGE] Team challenge completed {"kind":"gold","bonus":26,"rewardPct":8,"sessionCount":202}
+[12:08:24.256] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":202,"targetCount":250,"dailyTotal":985,"onlineClients":16}
+[12:08:24.320] [INFO] [ORDER] Order expired penalty {"playerName":"аня","lost":3,"sessionCount":199}
+[12:08:24.326] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.17,"paceLead":0.148,"label":"⚡ Ускорение ×1.17"}
+[12:08:24.595] [INFO] [VIRUS] Global attack started {"reason":"storm","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":233}
+[12:08:25.328] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.3,"paceLead":0.247,"label":"🔥 Оверклок ×1.30"}
+[12:08:35.413] [INFO] [VIRUS] Auto-steal triggered {"amount":5,"bossPhase":1,"sessionCount":233}
+[12:08:46.456] [INFO] [VIRUS] Auto-steal triggered {"amount":5,"bossPhase":1,"sessionCount":231}
+[12:08:48.667] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":39,"heapMb":8.6,"phase":"FINAL_STORM","clients":16,"players":12,"sessionCount":231,"dailyTotal":1027,"broadcasts":234}
+[12:08:54.492] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.22,"paceLead":0.198,"label":"⚡ Ускорение ×1.22"}
+[12:08:55.495] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.25,"paceLead":0.2,"label":"🔥 Оверклок ×1.25"}
+[12:08:56.496] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.22,"paceLead":0.198,"label":"⚡ Ускорение ×1.22"}
+[12:08:57.502] [INFO] [VIRUS] Auto-steal triggered {"amount":5,"bossPhase":1,"sessionCount":229}
+[12:09:02.570] [INFO] [VIRUS] Boss defeated {"defeatedBy":"АНДРЕЙ","defeatedPhase":1,"defeatedReason":"storm","bonusAdded":17,"sessionCount":249}
+[12:09:03.544] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.28,"paceLead":0.23,"label":"🔥 Оверклок ×1.28"}
+[12:09:06.208] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":250,"targetCount":250,"dailyTotal":1051,"onlineClients":16}
+[12:09:17.316] [INFO] [ORDER] Order expired penalty {"playerName":"влад","lost":4,"sessionCount":248}
+[12:09:17.655] [INFO] [ORDER] Order expired penalty {"playerName":"варя","lost":4,"sessionCount":246}
+[12:09:18.675] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":39.6,"heapMb":9,"phase":"PLAYING","clients":16,"players":12,"sessionCount":246,"dailyTotal":1055,"broadcasts":185}
+[12:09:18.693] [INFO] [ORDER] Order expired penalty {"playerName":"алисия","lost":4,"sessionCount":242}
+[12:09:19.650] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.22,"paceLead":0.192,"label":"⚡ Ускорение ×1.22"}
+[12:09:30.311] [INFO] [ORDER] Order expired penalty {"playerName":"борис","lost":4,"sessionCount":241}
+[12:09:33.011] [INFO] [ORDER] Order expired penalty {"playerName":"Alex","lost":4,"sessionCount":243}
+[12:09:40.767] [INFO] [ORDER] Order expired penalty {"playerName":"стёпа","lost":4,"sessionCount":242}
+[12:09:44.462] [INFO] [ORDER] Order expired penalty {"playerName":"алисия","lost":4,"sessionCount":238}
+[12:09:48.679] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":39.1,"heapMb":8.9,"phase":"PLAYING","clients":16,"players":12,"sessionCount":243,"dailyTotal":1072,"broadcasts":77}
+[12:09:49.471] [INFO] [ORDER] Order expired penalty {"playerName":"Alex","lost":4,"sessionCount":239}
+[12:09:52.578] [INFO] [ORDER] Order expired penalty {"playerName":"ф","lost":4,"sessionCount":236}
+[12:10:01.999] [INFO] [ORDER] Order expired penalty {"playerName":"варя","lost":4,"sessionCount":235}
+[12:10:12.298] [INFO] [ORDER] Order expired penalty {"playerName":"влад","lost":4,"sessionCount":236}
+[12:10:15.697] [INFO] [ORDER] Order expired penalty {"playerName":"аня","lost":4,"sessionCount":234}
+[12:10:15.750] [INFO] [ORDER] Order expired penalty {"playerName":"Alex","lost":4,"sessionCount":230}
+[12:10:16.023] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.073,"label":"В темпе"}
+[12:10:16.529] [INFO] [ORDER] Order expired penalty {"playerName":"стёпа","lost":4,"sessionCount":226}
+[12:10:17.218] [INFO] [ORDER] Order expired penalty {"playerName":"алисия","lost":4,"sessionCount":222}
+[12:10:18.691] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":38.7,"heapMb":8.4,"phase":"PLAYING","clients":16,"players":12,"sessionCount":225,"dailyTotal":1086,"broadcasts":86}
+[12:10:25.089] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.17,"paceLead":0.153,"label":"⚡ Ускорение ×1.17"}
+[12:10:26.236] [INFO] [VIRUS] Global attack started {"reason":"manual","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":266}
+[12:10:37.144] [INFO] [VIRUS] Auto-steal triggered {"amount":9,"bossPhase":1,"sessionCount":261}
+[12:10:48.244] [INFO] [VIRUS] Auto-steal triggered {"amount":9,"bossPhase":1,"sessionCount":255}
+[12:10:48.692] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":39.1,"heapMb":8.9,"phase":"PLAYING","clients":16,"players":12,"sessionCount":256,"dailyTotal":1135,"broadcasts":189}
+[12:10:59.332] [INFO] [VIRUS] Auto-steal triggered {"amount":8,"bossPhase":1,"sessionCount":253}
+[12:10:59.332] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.076,"label":"В темпе"}
+[12:11:10.399] [INFO] [VIRUS] Auto-steal triggered {"amount":7,"bossPhase":1,"sessionCount":249}
+[12:11:18.152] [INFO] [VIRUS] Boss defeated {"defeatedBy":"борис","defeatedPhase":1,"defeatedReason":"manual","bonusAdded":0,"sessionCount":252}
+[12:11:18.699] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":39.3,"heapMb":8.9,"phase":"PLAYING","clients":16,"players":12,"sessionCount":252,"dailyTotal":1146,"broadcasts":209}
+[12:11:19.935] [INFO] [ORDER] Order expired penalty {"playerName":"аня","lost":4,"sessionCount":248}
+[12:11:32.525] [INFO] [ORDER] Order expired penalty {"playerName":"Alex","lost":3,"sessionCount":248}
+[12:11:48.710] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":39.5,"heapMb":8.8,"phase":"PLAYING","clients":16,"players":12,"sessionCount":256,"dailyTotal":1157,"broadcasts":59}
+[12:12:04.300] [INFO] [VIRUS] Global attack started {"reason":"manual","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":265}
+[12:12:06.973] [INFO] [SHIFT] Victory reached {"manual":false,"sessionCount":295,"targetCount":250,"dailyTotal":1196,"shiftsCompleted":4}
+[12:12:18.723] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":39.1,"heapMb":8.5,"phase":"VICTORY","clients":16,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":68}
+[12:12:48.736] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":39.1,"heapMb":8.5,"phase":"VICTORY","clients":16,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:13:18.738] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":39.1,"heapMb":8.5,"phase":"VICTORY","clients":16,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:13:25.972] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[12:13:48.743] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":39.2,"heapMb":8.5,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":1}
+[12:14:18.753] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":39.2,"heapMb":8.5,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:14:48.768] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":39.2,"heapMb":8.5,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:15:18.770] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":39.2,"heapMb":8.5,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:15:48.778] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":39.2,"heapMb":8.5,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:16:18.781] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":39.2,"heapMb":8.5,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:16:48.793] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:17:18.807] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:17:48.817] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:18:18.819] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:18:48.822] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:19:18.830] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:19:48.841] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:20:18.855] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:20:48.866] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:21:18.876] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:21:48.877] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:22:18.888] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:22:48.889] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:23:18.900] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:23:48.905] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:24:18.910] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:24:48.911] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:25:18.920] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:25:48.929] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:26:18.938] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:26:48.943] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:27:18.946] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:27:48.958] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:28:18.969] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:28:48.982] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:29:18.993] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:29:48.995] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:30:19.004] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:30:49.009] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:31:19.018] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:31:49.021] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:32:19.033] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":39.2,"heapMb":8.6,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:32:49.038] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:33:19.040] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:33:49.042] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:34:19.045] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:34:49.053] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:35:19.068] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:35:49.073] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:36:19.077] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:36:49.083] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:37:19.084] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:37:49.092] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:38:19.092] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:38:49.107] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:39:19.119] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:39:49.129] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:40:19.142] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:40:49.143] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:41:19.146] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:41:49.156] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:42:19.170] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:42:49.181] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:43:19.183] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":39.2,"heapMb":8.7,"phase":"VICTORY","clients":15,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:43:24.760] [INFO] [WS] Client disconnected {"role":"laptop","clients":14}
+[12:43:49.196] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":39.2,"heapMb":8.8,"phase":"VICTORY","clients":14,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":1}
+[12:44:19.204] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":39.2,"heapMb":8.8,"phase":"VICTORY","clients":14,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:44:49.210] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":39.2,"heapMb":8.8,"phase":"VICTORY","clients":14,"players":12,"sessionCount":296,"dailyTotal":1197,"broadcasts":0}
+[12:45:06.647] [INFO] [WS] Client disconnected {"role":"laptop","clients":13}
+[12:45:07.097] [INFO] [WS] Client connected {"role":"laptop","clients":14}
+[12:45:09.465] [INFO] [WS] Client disconnected {"role":"laptop","clients":13}
+[12:45:09.973] [INFO] [WS] Client connected {"role":"laptop","clients":14}
+[12:45:17.620] [INFO] [SHIFT] Session reset {"kickPlayers":true}
+[12:45:19.212] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":37,"heapMb":7.3,"phase":"LOBBY","clients":14,"players":0,"sessionCount":0,"dailyTotal":1197,"broadcasts":6}
+[12:45:49.215] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":37,"heapMb":7.3,"phase":"LOBBY","clients":14,"players":0,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:46:04.793] [INFO] [WS] Client disconnected {"role":"laptop","clients":13}
+[12:46:05.143] [INFO] [WS] Client connected {"role":"laptop","clients":14}
+[12:46:08.467] [INFO] [WS] Client connected {"role":"laptop","clients":15}
+[12:46:16.519] [INFO] [WS] Client disconnected {"role":"laptop","clients":14}
+[12:46:16.679] [INFO] [WS] Client connected {"role":"laptop","clients":15}
+[12:46:19.229] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":42.4,"heapMb":7.8,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":6}
+[12:46:19.289] [INFO] [WS] Client disconnected {"role":"laptop","clients":14}
+[12:46:19.625] [INFO] [WS] Client connected {"role":"laptop","clients":15}
+[12:46:20.027] [INFO] [WS] Client disconnected {"role":"laptop","clients":14}
+[12:46:20.522] [INFO] [WS] Client connected {"role":"laptop","clients":15}
+[12:46:22.868] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[12:46:49.232] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":40.9,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":5}
+[12:47:19.233] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":40.9,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:47:49.243] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":40.9,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:48:19.256] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":40.9,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:48:49.268] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":40.9,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:49:19.275] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":40.9,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:49:49.286] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":40.9,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:50:19.299] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":41,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:50:51.002] [WARN] [HEALTH] High event-loop lag detected {"lagMs":1703,"rssMb":41,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:51:21.004] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":41,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:51:51.010] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":41,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:52:21.016] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":41,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:52:51.016] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:53:21.022] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:53:51.035] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:54:21.043] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:54:51.050] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:55:21.050] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:55:51.053] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:56:21.066] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:56:51.075] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:57:21.081] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:57:51.084] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:58:21.093] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:58:51.107] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:59:21.116] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[12:59:51.124] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:00:21.130] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":41.1,"heapMb":7.7,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:00:51.138] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:01:21.142] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:01:51.142] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:02:21.152] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:02:51.165] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:03:21.167] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:03:51.173] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:04:21.184] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:04:51.194] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:05:21.207] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:05:51.217] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:06:21.227] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:06:51.241] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:07:21.253] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:07:51.263] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:08:21.264] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:08:51.271] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:09:21.272] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:09:51.281] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:10:21.285] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:10:51.290] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:11:21.291] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:11:51.296] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:12:21.303] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:12:51.303] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:13:21.304] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:13:51.305] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:14:21.313] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:14:51.316] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:15:21.332] [INFO] [HEALTH] Heartbeat {"lagMs":16,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:15:51.346] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:16:21.359] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:16:51.363] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:17:21.379] [INFO] [HEALTH] Heartbeat {"lagMs":16,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:17:51.389] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:18:21.395] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":41.1,"heapMb":7.8,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:18:51.408] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":41.1,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:19:21.420] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":41.1,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:19:51.428] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:20:21.433] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:20:51.435] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:21:21.441] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:21:51.450] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:22:21.453] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:22:51.462] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:23:21.477] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:23:51.489] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:24:21.497] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:24:51.502] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:25:21.503] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:25:51.511] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:26:21.516] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:26:51.520] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:27:21.522] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:27:51.526] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:28:21.527] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:28:51.529] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:29:21.537] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:29:51.549] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:30:21.563] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:30:51.571] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":41.4,"heapMb":7.9,"phase":"LOBBY","clients":16,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[13:31:15.550] [INFO] [WS] Client disconnected {"role":"ue_main","clients":15}
+[13:31:15.551] [INFO] [WS] Client disconnected {"role":"admin","clients":14}
+[13:31:15.551] [INFO] [WS] Client disconnected {"role":"laptop","clients":13}
+[14:07:35.432] [WARN] [HEALTH] High event-loop lag detected {"lagMs":2173860,"rssMb":28.7,"heapMb":8,"phase":"LOBBY","clients":13,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":3}
+[14:07:35.532] [INFO] [WS] Client connected {"role":"laptop","clients":14}
+[14:07:35.532] [INFO] [WS] Client connected {"role":"laptop","clients":15}
+[14:07:35.648] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[14:07:35.649] [INFO] [WS] Client connected {"role":"laptop","clients":17}
+[14:07:35.652] [INFO] [WS] Client connected {"role":"laptop","clients":18}
+[14:07:35.652] [INFO] [WS] Client connected {"role":"laptop","clients":19}
+[14:07:35.667] [INFO] [WS] Client connected {"role":"laptop","clients":20}
+[14:07:35.667] [INFO] [WS] Client connected {"role":"laptop","clients":21}
+[14:07:35.670] [INFO] [WS] Client connected {"role":"laptop","clients":22}
+[14:07:35.671] [INFO] [WS] Client connected {"role":"laptop","clients":23}
+[14:07:35.685] [INFO] [WS] Client connected {"role":"laptop","clients":24}
+[14:07:37.295] [INFO] [WS] Client connected {"role":"laptop","clients":25}
+[14:07:37.295] [INFO] [WS] Client connected {"role":"admin","clients":26}
+[14:07:37.308] [INFO] [WS] Client connected {"role":"ue_main","clients":27}
+[14:07:37.707] [INFO] [WS] Client connected {"role":"entrance","clients":28}
+[14:07:54.490] [INFO] [WS] Client disconnected {"role":"laptop","clients":27}
+[14:07:54.490] [INFO] [WS] Client disconnected {"role":"laptop","clients":26}
+[14:07:54.567] [INFO] [WS] Client disconnected {"role":"laptop","clients":25}
+[14:07:54.568] [INFO] [WS] Client disconnected {"role":"laptop","clients":24}
+[14:07:54.568] [INFO] [WS] Client disconnected {"role":"laptop","clients":23}
+[14:07:54.568] [INFO] [WS] Client disconnected {"role":"laptop","clients":22}
+[14:07:54.569] [INFO] [WS] Client disconnected {"role":"laptop","clients":21}
+[14:07:54.569] [INFO] [WS] Client disconnected {"role":"laptop","clients":20}
+[14:07:54.569] [INFO] [WS] Client disconnected {"role":"laptop","clients":19}
+[14:07:54.598] [INFO] [WS] Client disconnected {"role":"entrance","clients":18}
+[14:07:54.928] [INFO] [WS] Client disconnected {"role":"laptop","clients":17}
+[14:07:54.943] [INFO] [WS] Client disconnected {"role":"laptop","clients":16}
+[14:07:54.958] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[14:08:03.333] [WARN] [CLIENT_PERF] Low FPS reported by ue_main {"role":"ue_main","fps":0,"frameMs":0.4,"physicsMs":0,"renderMs":0.4,"boxes":0,"particles":0,"sessionCount":0}
+[14:08:05.437] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":30.5,"heapMb":7.8,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":28}
+[14:08:08.103] [INFO] [ADMIN] Global difficulty changed {"difficulty":"middle","overrideAll":true}
+[14:08:35.442] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":31.6,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":2}
+[14:09:05.449] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:09:35.455] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:10:05.466] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:10:35.478] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:11:05.488] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:11:35.494] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:12:05.502] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:12:35.509] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:13:05.511] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:13:35.515] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:14:05.521] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:14:35.534] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:15:05.544] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:15:35.555] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:16:05.556] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:16:35.570] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:17:05.580] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:17:35.588] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:18:05.598] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":31.9,"heapMb":7.9,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:18:35.606] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":44.6,"heapMb":8,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:19:05.622] [INFO] [HEALTH] Heartbeat {"lagMs":16,"rssMb":44.6,"heapMb":8,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:19:35.626] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":44.6,"heapMb":8,"phase":"LOBBY","clients":15,"players":1,"sessionCount":0,"dailyTotal":1197,"broadcasts":0}
+[14:20:05.641] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":44.8,"heapMb":8,"phase":"LOBBY","clients":15,"players":3,"sessionCount":0,"dailyTotal":1197,"broadcasts":2}
+[14:20:35.652] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":44.3,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":8,"sessionCount":0,"dailyTotal":1197,"broadcasts":5}
+[14:21:05.661] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":44.4,"heapMb":7.6,"phase":"LOBBY","clients":15,"players":9,"sessionCount":0,"dailyTotal":1197,"broadcasts":1}
+[14:21:17.512] [INFO] [SHIFT] Shift started {"durationMinutes":10,"targetCount":300,"difficulty":"middle","onlineLaptops":12}
+[14:21:33.594] [INFO] [ORDER] Order expired penalty {"playerName":"Слава","lost":2,"sessionCount":0}
+[14:21:35.675] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":45.5,"heapMb":7.9,"phase":"PLAYING","clients":15,"players":9,"sessionCount":1,"dailyTotal":1200,"broadcasts":29}
+[14:21:37.400] [INFO] [ORDER] Order expired penalty {"playerName":"Мунис","lost":1,"sessionCount":0}
+[14:22:05.688] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":45.4,"heapMb":8,"phase":"PLAYING","clients":15,"players":12,"sessionCount":13,"dailyTotal":1213,"broadcasts":59}
+[14:22:09.142] [INFO] [ORDER] Order expired penalty {"playerName":"Инженер","lost":3,"sessionCount":17}
+[14:22:32.945] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.12,"paceLead":0.11,"label":"⚡ Ускорение ×1.12"}
+[14:22:35.692] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":45.4,"heapMb":8.2,"phase":"PLAYING","clients":15,"players":12,"sessionCount":33,"dailyTotal":1236,"broadcasts":88}
+[14:22:45.901] [INFO] [VIRUS] Global attack started {"reason":"manual","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":45}
+[14:22:51.342] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":51,"targetCount":300,"dailyTotal":1254,"onlineClients":15}
+[14:22:56.181] [INFO] [VIRUS] Auto-steal triggered {"amount":6,"bossPhase":1,"sessionCount":47}
+[14:23:05.705] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":45.8,"heapMb":8.3,"phase":"PLAYING","clients":15,"players":12,"sessionCount":51,"dailyTotal":1260,"broadcasts":340}
+[14:23:06.717] [INFO] [VIRUS] Boss defeated {"defeatedBy":"Слава","defeatedPhase":1,"defeatedReason":"manual","bonusAdded":0,"sessionCount":51}
+[14:23:23.400] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.25,"paceLead":0.2,"label":"🔥 Оверклок ×1.25"}
+[14:23:24.411] [INFO] [CHALLENGE] Team challenge started {"active":true,"kind":"gifts","target":15,"progress":0,"remainingSeconds":30,"title":"🎯 Квест Фотона: 15 подарков за 30с (+8%!)","rewardPct":8}
+[14:23:35.719] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":46.1,"heapMb":8,"phase":"PLAYING","clients":15,"players":12,"sessionCount":79,"dailyTotal":1288,"broadcasts":122}
+[14:23:47.987] [INFO] [CHALLENGE] Team challenge completed {"kind":"gifts","bonus":42,"rewardPct":8,"sessionCount":131}
+[14:23:47.987] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":131,"targetCount":300,"dailyTotal":1340,"onlineClients":15}
+[14:23:48.633] [INFO] [VIRUS] Global attack started {"reason":"director_heat","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":131}
+[14:23:59.731] [INFO] [VIRUS] Auto-steal triggered {"amount":9,"bossPhase":1,"sessionCount":126}
+[14:24:04.618] [INFO] [VIRUS] Boss defeated {"defeatedBy":"Елисей","defeatedPhase":1,"defeatedReason":"director_heat","bonusAdded":0,"sessionCount":128}
+[14:24:05.720] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":45.6,"heapMb":8.1,"phase":"PLAYING","clients":15,"players":12,"sessionCount":128,"dailyTotal":1346,"broadcasts":371}
+[14:24:24.700] [INFO] [ORDER] Order expired penalty {"playerName":"демид","lost":4,"sessionCount":138}
+[14:24:35.722] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":46.3,"heapMb":8,"phase":"PLAYING","clients":15,"players":12,"sessionCount":145,"dailyTotal":1367,"broadcasts":93}
+[14:24:37.920] [INFO] [ORDER] Order expired penalty {"playerName":"Серега","lost":4,"sessionCount":145}
+[14:24:39.480] [INFO] [ORDER] Order expired penalty {"playerName":"Артемий","lost":4,"sessionCount":143}
+[14:24:48.660] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":151,"targetCount":300,"dailyTotal":1381,"onlineClients":15}
+[14:24:58.162] [INFO] [VIRUS] Global attack started {"reason":"manual","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":161}
+[14:25:05.724] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":46.8,"heapMb":8.2,"phase":"PLAYING","clients":15,"players":12,"sessionCount":103,"dailyTotal":1394,"broadcasts":164}
+[14:25:08.288] [INFO] [VIRUS] Auto-steal triggered {"amount":8,"bossPhase":1,"sessionCount":95}
+[14:25:18.280] [INFO] [VIRUS] Boss defeated {"defeatedBy":"Артемий","defeatedPhase":1,"defeatedReason":"manual","bonusAdded":0,"sessionCount":99}
+[14:25:21.733] [INFO] [ORDER] Order expired penalty {"playerName":"демид","lost":4,"sessionCount":97}
+[14:25:35.729] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":46.5,"heapMb":8.4,"phase":"PLAYING","clients":15,"players":12,"sessionCount":111,"dailyTotal":1414,"broadcasts":321}
+[14:25:49.604] [INFO] [VIRUS] Global attack started {"reason":"director_heat","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":127}
+[14:26:00.722] [INFO] [VIRUS] Auto-steal triggered {"amount":8,"bossPhase":1,"sessionCount":122}
+[14:26:05.736] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":46.5,"heapMb":8.5,"phase":"PLAYING","clients":15,"players":12,"sessionCount":126,"dailyTotal":1437,"broadcasts":309}
+[14:26:09.947] [INFO] [VIRUS] Boss defeated {"defeatedBy":"Мунис","defeatedPhase":1,"defeatedReason":"director_heat","bonusAdded":0,"sessionCount":127}
+[14:26:14.294] [INFO] [ORDER] Order expired penalty {"playerName":"Артемий","lost":4,"sessionCount":125}
+[14:26:35.742] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":46.3,"heapMb":8.3,"phase":"PLAYING","clients":15,"players":12,"sessionCount":147,"dailyTotal":1462,"broadcasts":185}
+[14:26:50.087] [INFO] [ORDER] Order expired penalty {"playerName":"макс","lost":4,"sessionCount":156}
+[14:26:50.954] [INFO] [ORDER] Order expired penalty {"playerName":"демид","lost":4,"sessionCount":155}
+[14:26:53.691] [INFO] [ORDER] Order expired penalty {"playerName":"Мунис","lost":4,"sessionCount":154}
+[14:27:05.750] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":46.4,"heapMb":8.4,"phase":"PLAYING","clients":15,"players":12,"sessionCount":171,"dailyTotal":1498,"broadcasts":122}
+[14:27:21.472] [INFO] [CHALLENGE] Team challenge started {"active":true,"kind":"gold","target":8,"progress":0,"remainingSeconds":30,"title":"✨ Золотой квест: 8 золотых за 30с (+8%!)","rewardPct":8}
+[14:27:26.140] [INFO] [CHALLENGE] Team challenge completed {"kind":"gold","bonus":46,"rewardPct":8,"sessionCount":242}
+[14:27:26.140] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":242,"targetCount":300,"dailyTotal":1569,"onlineClients":15}
+[14:27:34.759] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":250,"targetCount":300,"dailyTotal":1577,"onlineClients":15}
+[14:27:35.752] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":46.6,"heapMb":8.2,"phase":"PLAYING","clients":15,"players":12,"sessionCount":251,"dailyTotal":1578,"broadcasts":120}
+[14:27:39.993] [INFO] [ORDER] Order expired penalty {"playerName":"демид","lost":4,"sessionCount":250}
+[14:27:40.140] [INFO] [ORDER] Order expired penalty {"playerName":"макс","lost":4,"sessionCount":247}
+[14:27:50.723] [INFO] [VIRUS] Global attack started {"reason":"director_heat","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":257}
+[14:28:01.826] [INFO] [VIRUS] Auto-steal triggered {"amount":11,"bossPhase":1,"sessionCount":247}
+[14:28:05.756] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":46.8,"heapMb":8.9,"phase":"PLAYING","clients":15,"players":12,"sessionCount":249,"dailyTotal":1595,"broadcasts":310}
+[14:28:08.911] [INFO] [VIRUS] Boss defeated {"defeatedBy":"Мунис","defeatedPhase":1,"defeatedReason":"director_heat","bonusAdded":0,"sessionCount":249}
+[14:28:13.931] [INFO] [VIRUS] Global attack started {"reason":"mega_storm","bossPhase":2,"maxHp":198,"activeLaptops":11,"requiredContributors":6,"sessionCount":256}
+[14:28:22.952] [INFO] [VIRUS] Auto-steal triggered {"amount":10,"bossPhase":2,"sessionCount":246}
+[14:28:32.019] [INFO] [VIRUS] Auto-steal triggered {"amount":10,"bossPhase":2,"sessionCount":236}
+[14:28:35.764] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":46.8,"heapMb":8.3,"phase":"PLAYING","clients":15,"players":12,"sessionCount":236,"dailyTotal":1602,"broadcasts":163}
+[14:28:41.110] [INFO] [VIRUS] Auto-steal triggered {"amount":9,"bossPhase":2,"sessionCount":227}
+[14:28:41.110] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.21,"paceLead":0.185,"label":"⚡ Ускорение ×1.21"}
+[14:28:50.175] [INFO] [VIRUS] Auto-steal triggered {"amount":8,"bossPhase":2,"sessionCount":219}
+[14:28:59.253] [INFO] [VIRUS] Auto-steal triggered {"amount":8,"bossPhase":2,"sessionCount":211}
+[14:29:05.778] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":46.8,"heapMb":8.8,"phase":"PLAYING","clients":15,"players":12,"sessionCount":211,"dailyTotal":1602,"broadcasts":121}
+[14:29:08.324] [INFO] [VIRUS] Auto-steal triggered {"amount":7,"bossPhase":2,"sessionCount":204}
+[14:29:12.344] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.089,"label":"В темпе"}
+[14:29:17.400] [INFO] [VIRUS] Auto-steal triggered {"amount":7,"bossPhase":2,"sessionCount":197}
+[14:29:26.447] [INFO] [VIRUS] Auto-steal triggered {"amount":6,"bossPhase":2,"sessionCount":191}
+[14:29:35.493] [INFO] [VIRUS] Auto-steal triggered {"amount":6,"bossPhase":2,"sessionCount":185}
+[14:29:35.792] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":46.8,"heapMb":8.8,"phase":"PLAYING","clients":15,"players":12,"sessionCount":185,"dailyTotal":1602,"broadcasts":105}
+[14:29:44.544] [INFO] [VIRUS] Auto-steal triggered {"amount":5,"bossPhase":2,"sessionCount":180}
+[14:29:45.378] [INFO] [VIRUS] Boss defeated {"defeatedBy":"Некит","defeatedPhase":2,"defeatedReason":"mega_storm","bonusAdded":18,"sessionCount":198}
+[14:30:05.798] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":46.4,"heapMb":8.9,"phase":"PLAYING","clients":15,"players":12,"sessionCount":198,"dailyTotal":1620,"broadcasts":80}
+[14:30:35.808] [INFO] [SHIFT] Session reset {"kickPlayers":true}
+[14:30:35.809] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":46.7,"heapMb":8.5,"phase":"LOBBY","clients":15,"players":0,"sessionCount":0,"dailyTotal":1620,"broadcasts":31}
+[14:30:50.268] [INFO] [ADMIN] Global difficulty changed {"difficulty":"senior","overrideAll":true}
+[14:30:51.241] [INFO] [ADMIN] Global difficulty changed {"difficulty":"overdrive","overrideAll":true}
+[14:30:57.155] [INFO] [SHIFT] Shift started {"durationMinutes":10,"targetCount":300,"difficulty":"overdrive","onlineLaptops":12}
+[14:31:05.813] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":46.8,"heapMb":9,"phase":"PLAYING","clients":15,"players":11,"sessionCount":4,"dailyTotal":1624,"broadcasts":31}
+[14:31:35.821] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":46.9,"heapMb":8.7,"phase":"PLAYING","clients":15,"players":11,"sessionCount":41,"dailyTotal":1661,"broadcasts":101}
+[14:31:43.333] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":51,"targetCount":300,"dailyTotal":1671,"onlineClients":15}
+[14:31:43.609] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.1,"paceLead":0.093,"label":"⚡ Ускорение ×1.10"}
+[14:31:46.637] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.088,"label":"В темпе"}
+[14:31:47.639] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.1,"paceLead":0.09,"label":"⚡ Ускорение ×1.10"}
+[14:31:57.172] [INFO] [VIRUS] Global attack started {"reason":"manual","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":63}
+[14:32:05.828] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":46.8,"heapMb":8.8,"phase":"PLAYING","clients":15,"players":11,"sessionCount":65,"dailyTotal":1685,"broadcasts":171}
+[14:32:07.808] [INFO] [VIRUS] Auto-steal triggered {"amount":5,"bossPhase":1,"sessionCount":63}
+[14:32:18.903] [INFO] [VIRUS] Auto-steal triggered {"amount":5,"bossPhase":1,"sessionCount":66}
+[14:32:18.903] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.085,"label":"В темпе"}
+[14:32:23.948] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.1,"paceLead":0.09,"label":"⚡ Ускорение ×1.10"}
+[14:32:24.425] [INFO] [VIRUS] Boss defeated {"defeatedBy":"Мунис","defeatedPhase":1,"defeatedReason":"manual","bonusAdded":0,"sessionCount":70}
+[14:32:24.961] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.088,"label":"В темпе"}
+[14:32:25.961] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.11,"paceLead":0.097,"label":"⚡ Ускорение ×1.11"}
+[14:32:34.862] [INFO] [VIRUS] Global attack started {"reason":"mega_storm","bossPhase":2,"maxHp":198,"activeLaptops":11,"requiredContributors":6,"sessionCount":82}
+[14:32:35.833] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":46.5,"heapMb":8.6,"phase":"PLAYING","clients":15,"players":11,"sessionCount":82,"dailyTotal":1712,"broadcasts":315}
+[14:32:43.101] [INFO] [VIRUS] Auto-steal triggered {"amount":7,"bossPhase":2,"sessionCount":75}
+[14:32:43.102] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.078,"label":"В темпе"}
+[14:32:52.174] [INFO] [VIRUS] Auto-steal triggered {"amount":7,"bossPhase":2,"sessionCount":68}
+[14:33:01.257] [INFO] [VIRUS] Auto-steal triggered {"amount":7,"bossPhase":2,"sessionCount":61}
+[14:33:05.847] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":46.6,"heapMb":8.7,"phase":"PLAYING","clients":15,"players":11,"sessionCount":61,"dailyTotal":1712,"broadcasts":135}
+[14:33:10.331] [INFO] [VIRUS] Auto-steal triggered {"amount":6,"bossPhase":2,"sessionCount":55}
+[14:33:19.416] [INFO] [VIRUS] Auto-steal triggered {"amount":6,"bossPhase":2,"sessionCount":49}
+[14:33:28.501] [INFO] [VIRUS] Auto-steal triggered {"amount":5,"bossPhase":2,"sessionCount":44}
+[14:33:31.839] [INFO] [VIRUS] Boss defeated {"defeatedBy":"Матвей333","defeatedPhase":2,"defeatedReason":"mega_storm","bonusAdded":17,"sessionCount":61}
+[14:33:35.849] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":46.7,"heapMb":8.7,"phase":"PLAYING","clients":15,"players":11,"sessionCount":61,"dailyTotal":1729,"broadcasts":169}
+[14:33:51.068] [INFO] [SHIFT] Session reset {"kickPlayers":true}
+[14:34:05.858] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":46.5,"heapMb":8.8,"phase":"LOBBY","clients":15,"players":7,"sessionCount":0,"dailyTotal":1729,"broadcasts":24}
+[14:34:11.685] [INFO] [SHIFT] Shift started {"durationMinutes":10,"targetCount":100,"difficulty":"overdrive","onlineLaptops":12}
+[14:34:35.868] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":47.1,"heapMb":8.7,"phase":"PLAYING","clients":15,"players":11,"sessionCount":28,"dailyTotal":1757,"broadcasts":79}
+[14:34:36.149] [INFO] [DIRECTOR] Director mode changed {"mode":"overclock","intensity":1.3,"paceLead":0.248,"label":"🔥 Оверклок ×1.30"}
+[14:34:41.187] [INFO] [VIRUS] Global attack started {"reason":"director_heat","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":33}
+[14:34:52.267] [INFO] [VIRUS] Auto-steal triggered {"amount":2,"bossPhase":1,"sessionCount":39}
+[14:35:00.385] [INFO] [VIRUS] Global attack started {"reason":"storm","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":46}
+[14:35:04.068] [INFO] [WS] Client disconnected {"role":"laptop","clients":14}
+[14:35:04.625] [INFO] [WS] Client connected {"role":"laptop","clients":15}
+[14:35:04.936] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":50,"targetCount":100,"dailyTotal":1781,"onlineClients":15}
+[14:35:05.880] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":49.3,"heapMb":7.9,"phase":"FINAL_STORM","clients":15,"players":11,"sessionCount":50,"dailyTotal":1781,"broadcasts":282}
+[14:35:11.441] [INFO] [VIRUS] Auto-steal triggered {"amount":2,"bossPhase":1,"sessionCount":56}
+[14:35:22.551] [INFO] [VIRUS] Auto-steal triggered {"amount":2,"bossPhase":1,"sessionCount":66}
+[14:35:32.036] [INFO] [VIRUS] Boss defeated {"defeatedBy":"Мирон","defeatedPhase":1,"defeatedReason":"storm","bonusAdded":5,"sessionCount":80}
+[14:35:32.036] [INFO] [VIRUS] Global attack started {"reason":"mega_storm","bossPhase":2,"maxHp":198,"activeLaptops":11,"requiredContributors":6,"sessionCount":80}
+[14:35:35.894] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":48.3,"heapMb":8.1,"phase":"FINAL_STORM","clients":15,"players":11,"sessionCount":80,"dailyTotal":1815,"broadcasts":324}
+[14:35:40.686] [INFO] [VIRUS] Auto-steal triggered {"amount":2,"bossPhase":2,"sessionCount":78}
+[14:35:49.761] [INFO] [VIRUS] Auto-steal triggered {"amount":2,"bossPhase":2,"sessionCount":76}
+[14:35:58.860] [INFO] [VIRUS] Auto-steal triggered {"amount":2,"bossPhase":2,"sessionCount":74}
+[14:36:05.901] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":48.3,"heapMb":7.6,"phase":"FINAL_STORM","clients":15,"players":11,"sessionCount":74,"dailyTotal":1815,"broadcasts":148}
+[14:36:05.913] [INFO] [ADMIN] Global difficulty changed {"difficulty":"senior","overrideAll":true}
+[14:36:07.957] [INFO] [VIRUS] Auto-steal triggered {"amount":2,"bossPhase":2,"sessionCount":72}
+[14:36:17.038] [INFO] [VIRUS] Auto-steal triggered {"amount":2,"bossPhase":2,"sessionCount":70}
+[14:36:26.126] [INFO] [VIRUS] Auto-steal triggered {"amount":2,"bossPhase":2,"sessionCount":68}
+[14:36:35.202] [INFO] [VIRUS] Auto-steal triggered {"amount":2,"bossPhase":2,"sessionCount":66}
+[14:36:35.914] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":48.3,"heapMb":7.8,"phase":"FINAL_STORM","clients":15,"players":11,"sessionCount":66,"dailyTotal":1815,"broadcasts":115}
+[14:36:44.292] [INFO] [VIRUS] Auto-steal triggered {"amount":2,"bossPhase":2,"sessionCount":64}
+[14:36:45.267] [INFO] [VIRUS] Boss defeated {"defeatedBy":"макс","defeatedPhase":2,"defeatedReason":"mega_storm","bonusAdded":5,"sessionCount":69}
+[14:36:45.292] [INFO] [VIRUS] Global attack started {"reason":"director_heat","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":69}
+[14:36:56.396] [INFO] [VIRUS] Auto-steal triggered {"amount":4,"bossPhase":1,"sessionCount":66}
+[14:37:02.619] [INFO] [VIRUS] Global attack started {"reason":"storm","bossPhase":1,"maxHp":154,"activeLaptops":11,"requiredContributors":6,"sessionCount":96}
+[14:37:03.358] [INFO] [SHIFT] Victory reached {"manual":false,"sessionCount":183,"targetCount":100,"dailyTotal":1938,"shiftsCompleted":5}
+[14:37:03.489] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":185,"targetCount":100,"dailyTotal":1940,"onlineClients":15}
+[14:37:05.916] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":48.4,"heapMb":7.7,"phase":"VICTORY","clients":15,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":132}
+[14:37:35.927] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":47.4,"heapMb":7.8,"phase":"VICTORY","clients":15,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":0}
+[14:38:05.939] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":47.4,"heapMb":7.8,"phase":"VICTORY","clients":15,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":0}
+[14:38:35.943] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":47.4,"heapMb":7.8,"phase":"VICTORY","clients":15,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":0}
+[14:39:05.952] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":47.4,"heapMb":7.8,"phase":"VICTORY","clients":15,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":0}
+[14:39:35.953] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":47.4,"heapMb":7.8,"phase":"VICTORY","clients":15,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":0}
+[14:40:05.968] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":47.4,"heapMb":7.8,"phase":"VICTORY","clients":15,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":0}
+[14:40:35.972] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":47.4,"heapMb":7.8,"phase":"VICTORY","clients":15,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":0}
+[14:40:50.604] [INFO] [WS] Client connected {"role":"laptop","clients":16}
+[14:41:05.985] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":47.4,"heapMb":7.9,"phase":"VICTORY","clients":16,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":1}
+[14:41:35.990] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":47.4,"heapMb":7.9,"phase":"VICTORY","clients":16,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":0}
+[14:42:05.994] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":47.5,"heapMb":7.9,"phase":"VICTORY","clients":16,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":0}
+[14:42:35.996] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":47.5,"heapMb":7.9,"phase":"VICTORY","clients":16,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":0}
+[14:43:06.010] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":47.5,"heapMb":7.9,"phase":"VICTORY","clients":16,"players":11,"sessionCount":185,"dailyTotal":1940,"broadcasts":0}
+[14:43:13.863] [INFO] [SHIFT] Session reset {"kickPlayers":true}
+[14:43:22.019] [INFO] [ADMIN] Global difficulty changed {"difficulty":"middle","overrideAll":true}
+[14:43:36.020] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":47.6,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":5}
+[14:44:06.030] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":47.6,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:44:36.041] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":47.6,"heapMb":8,"phase":"LOBBY","clients":16,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:44:44.611] [INFO] [WS] Client connected {"role":"laptop","clients":17}
+[14:45:06.055] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":47.8,"heapMb":7.7,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":1}
+[14:45:11.827] [INFO] [ADMIN] Global difficulty changed {"difficulty":"senior","overrideAll":true}
+[14:45:13.120] [INFO] [ADMIN] Global difficulty changed {"difficulty":"overdrive","overrideAll":true}
+[14:45:36.061] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":47.9,"heapMb":7.8,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":3}
+[14:46:06.073] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":47.9,"heapMb":7.8,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:46:36.081] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":47.9,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:47:06.081] [INFO] [HEALTH] Heartbeat {"lagMs":0,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:47:36.082] [INFO] [HEALTH] Heartbeat {"lagMs":1,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:48:06.096] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:48:36.109] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:49:06.118] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:49:36.129] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:50:06.137] [INFO] [HEALTH] Heartbeat {"lagMs":8,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:50:36.148] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:51:06.162] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:51:36.171] [INFO] [HEALTH] Heartbeat {"lagMs":9,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:52:06.185] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:52:36.199] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:53:06.209] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:53:36.211] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":48.1,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:54:06.213] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":48.2,"heapMb":7.9,"phase":"LOBBY","clients":17,"players":0,"sessionCount":0,"dailyTotal":1940,"broadcasts":0}
+[14:54:36.223] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":48.3,"heapMb":8,"phase":"LOBBY","clients":17,"players":1,"sessionCount":0,"dailyTotal":1940,"broadcasts":1}
+[14:54:56.478] [INFO] [ADMIN] Global difficulty changed {"difficulty":"senior","overrideAll":true}
+[14:55:00.406] [INFO] [SHIFT] Shift started {"durationMinutes":10,"targetCount":300,"difficulty":"senior","onlineLaptops":14}
+[14:55:06.225] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":48,"heapMb":7.9,"phase":"PLAYING","clients":17,"players":7,"sessionCount":0,"dailyTotal":1940,"broadcasts":16}
+[14:55:21.830] [INFO] [ORDER] Order expired penalty {"playerName":"арт66767","lost":2,"sessionCount":0}
+[14:55:29.365] [INFO] [ORDER] Order expired penalty {"playerName":"вика","lost":1,"sessionCount":0}
+[14:55:30.923] [INFO] [ORDER] Order expired penalty {"playerName":"алёна","lost":1,"sessionCount":0}
+[14:55:36.237] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":48.3,"heapMb":8.5,"phase":"PLAYING","clients":17,"players":12,"sessionCount":0,"dailyTotal":1944,"broadcasts":53}
+[14:55:41.658] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":1,"sessionCount":0}
+[14:55:57.294] [INFO] [ORDER] Order expired penalty {"playerName":"вика","lost":3,"sessionCount":4}
+[14:55:58.384] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":3,"sessionCount":3}
+[14:56:06.248] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":48.2,"heapMb":7.8,"phase":"PLAYING","clients":17,"players":13,"sessionCount":9,"dailyTotal":1960,"broadcasts":61}
+[14:56:07.795] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":3,"sessionCount":9}
+[14:56:12.886] [INFO] [WS] Client disconnected {"role":"laptop","clients":16}
+[14:56:13.050] [INFO] [WS] Client connected {"role":"laptop","clients":17}
+[14:56:15.584] [INFO] [ORDER] Order expired penalty {"playerName":"кирусикс","lost":3,"sessionCount":13}
+[14:56:34.974] [INFO] [ORDER] Order expired penalty {"playerName":"арт66767","lost":3,"sessionCount":28}
+[14:56:36.254] [INFO] [HEALTH] Heartbeat {"lagMs":6,"rssMb":47.3,"heapMb":8,"phase":"PLAYING","clients":17,"players":13,"sessionCount":28,"dailyTotal":1988,"broadcasts":93}
+[14:56:37.103] [INFO] [ORDER] Order expired penalty {"playerName":"алёна","lost":3,"sessionCount":25}
+[14:56:46.042] [INFO] [CHALLENGE] Team challenge started {"active":true,"kind":"gifts","target":18,"progress":0,"remainingSeconds":30,"title":"🎯 Квест Фотона: 18 подарков за 30с (+8%!)","rewardPct":8}
+[14:56:50.053] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":3,"sessionCount":36}
+[14:57:04.106] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":3,"sessionCount":45}
+[14:57:06.259] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":47.4,"heapMb":8.1,"phase":"PLAYING","clients":17,"players":13,"sessionCount":46,"dailyTotal":2015,"broadcasts":103}
+[14:57:13.373] [INFO] [CHALLENGE] Team challenge completed {"kind":"gifts","bonus":24,"rewardPct":8,"sessionCount":74}
+[14:57:13.373] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":74,"targetCount":300,"dailyTotal":2043,"onlineClients":17}
+[14:57:26.652] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":3,"sessionCount":85}
+[14:57:36.254] [INFO] [ORDER] Order expired penalty {"playerName":"саша","lost":4,"sessionCount":90}
+[14:57:36.272] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":47.5,"heapMb":7.9,"phase":"PLAYING","clients":17,"players":13,"sessionCount":90,"dailyTotal":2066,"broadcasts":94}
+[14:57:41.771] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":100,"targetCount":300,"dailyTotal":2076,"onlineClients":17}
+[14:57:42.436] [INFO] [ORDER] Order expired penalty {"playerName":"арсений","lost":4,"sessionCount":98}
+[14:57:53.583] [INFO] [ORDER] Order expired penalty {"playerName":"лиза","lost":4,"sessionCount":99}
+[14:58:06.275] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":47.5,"heapMb":8.3,"phase":"PLAYING","clients":17,"players":13,"sessionCount":110,"dailyTotal":2094,"broadcasts":112}
+[14:58:22.990] [INFO] [ORDER] Order expired penalty {"playerName":"вика","lost":4,"sessionCount":127}
+[14:58:26.813] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":4,"sessionCount":128}
+[14:58:36.291] [INFO] [HEALTH] Heartbeat {"lagMs":16,"rssMb":48,"heapMb":8.5,"phase":"PLAYING","clients":17,"players":13,"sessionCount":136,"dailyTotal":2128,"broadcasts":105}
+[14:58:42.724] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":4,"sessionCount":142}
+[14:58:48.827] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":4,"sessionCount":143}
+[14:58:55.324] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":150,"targetCount":300,"dailyTotal":2150,"onlineClients":17}
+[14:59:06.295] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":48,"heapMb":8.3,"phase":"PLAYING","clients":17,"players":13,"sessionCount":160,"dailyTotal":2160,"broadcasts":115}
+[14:59:26.233] [INFO] [ORDER] Order expired penalty {"playerName":"Инженер","lost":4,"sessionCount":178}
+[14:59:35.911] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":4,"sessionCount":189}
+[14:59:36.310] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":47.3,"heapMb":8.1,"phase":"PLAYING","clients":17,"players":13,"sessionCount":189,"dailyTotal":2197,"broadcasts":117}
+[14:59:42.427] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":200,"targetCount":300,"dailyTotal":2208,"onlineClients":17}
+[14:59:49.521] [INFO] [CHALLENGE] Team challenge started {"active":true,"kind":"gold","target":9,"progress":0,"remainingSeconds":30,"title":"✨ Золотой квест: 9 золотых за 30с (+8%!)","rewardPct":8}
+[14:59:54.834] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":4,"sessionCount":203}
+[14:59:55.746] [INFO] [ORDER] Order expired penalty {"playerName":"алёна","lost":4,"sessionCount":201}
+[14:59:58.377] [INFO] [ORDER] Order expired penalty {"playerName":"Инженер","lost":4,"sessionCount":202}
+[14:59:59.854] [INFO] [CHALLENGE] Team challenge completed {"kind":"gold","bonus":43,"rewardPct":8,"sessionCount":249}
+[15:00:00.623] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.16,"paceLead":0.143,"label":"⚡ Ускорение ×1.16"}
+[15:00:01.460] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":251,"targetCount":300,"dailyTotal":2271,"onlineClients":17}
+[15:00:06.320] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":47.4,"heapMb":8.2,"phase":"PLAYING","clients":17,"players":13,"sessionCount":254,"dailyTotal":2274,"broadcasts":123}
+[15:00:10.096] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":4,"sessionCount":257}
+[15:00:23.820] [INFO] [ORDER] Order expired penalty {"playerName":"лиза","lost":4,"sessionCount":269}
+[15:00:36.322] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":47.5,"heapMb":8.3,"phase":"PLAYING","clients":17,"players":13,"sessionCount":279,"dailyTotal":2307,"broadcasts":123}
+[15:00:38.841] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":4,"sessionCount":279}
+[15:00:48.050] [INFO] [ORDER] Order expired penalty {"playerName":"Инженер","lost":4,"sessionCount":288}
+[15:00:53.151] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":4,"sessionCount":286}
+[15:00:54.196] [INFO] [ORDER] Order expired penalty {"playerName":"алёна","lost":4,"sessionCount":284}
+[15:01:06.334] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":48,"heapMb":8.7,"phase":"PLAYING","clients":17,"players":13,"sessionCount":294,"dailyTotal":2338,"broadcasts":127}
+[15:01:08.127] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":300,"targetCount":300,"dailyTotal":2344,"onlineClients":17}
+[15:01:13.356] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":4,"sessionCount":298}
+[15:01:31.897] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":4,"sessionCount":313}
+[15:01:32.363] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.089,"label":"В темпе"}
+[15:01:33.370] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.1,"paceLead":0.093,"label":"⚡ Ускорение ×1.10"}
+[15:01:34.359] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":4,"sessionCount":315}
+[15:01:34.374] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.089,"label":"В темпе"}
+[15:01:36.348] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":48.3,"heapMb":8.7,"phase":"PLAYING","clients":17,"players":13,"sessionCount":316,"dailyTotal":2372,"broadcasts":123}
+[15:01:39.893] [INFO] [VIRUS] Global attack started {"reason":"storm","bossPhase":1,"maxHp":182,"activeLaptops":13,"requiredContributors":7,"sessionCount":322}
+[15:01:50.518] [INFO] [VIRUS] Auto-steal triggered {"amount":10,"bossPhase":1,"sessionCount":317}
+[15:01:55.383] [INFO] [VIRUS] Boss defeated {"defeatedBy":"саша","defeatedPhase":1,"defeatedReason":"storm","bonusAdded":34,"sessionCount":351}
+[15:01:55.561] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.12,"paceLead":0.106,"label":"⚡ Ускорение ×1.12"}
+[15:01:59.744] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":352,"targetCount":300,"dailyTotal":2418,"onlineClients":17}
+[15:02:04.962] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":4,"sessionCount":354}
+[15:02:05.465] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":4,"sessionCount":352}
+[15:02:05.592] [INFO] [ORDER] Order expired penalty {"playerName":"арт66767","lost":4,"sessionCount":348}
+[15:02:05.637] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.085,"label":"В темпе"}
+[15:02:06.359] [INFO] [HEALTH] Heartbeat {"lagMs":11,"rssMb":48.3,"heapMb":8.3,"phase":"PLAYING","clients":17,"players":13,"sessionCount":348,"dailyTotal":2426,"broadcasts":442}
+[15:02:27.801] [INFO] [ORDER] Order expired penalty {"playerName":"Инженер","lost":4,"sessionCount":368}
+[15:02:36.373] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":48.3,"heapMb":8.5,"phase":"PLAYING","clients":17,"players":13,"sessionCount":379,"dailyTotal":2461,"broadcasts":124}
+[15:02:48.065] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":4,"sessionCount":390}
+[15:02:51.070] [INFO] [CHALLENGE] Team challenge started {"active":true,"kind":"gifts","target":18,"progress":0,"remainingSeconds":30,"title":"🎯 Квест Фотона: 18 подарков за 30с (+8%!)","rewardPct":8}
+[15:02:54.299] [INFO] [ORDER] Order expired penalty {"playerName":"алёна","lost":4,"sessionCount":390}
+[15:03:03.072] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":4,"sessionCount":394}
+[15:03:06.388] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":48.3,"heapMb":8.9,"phase":"PLAYING","clients":17,"players":13,"sessionCount":397,"dailyTotal":2491,"broadcasts":113}
+[15:03:09.230] [INFO] [ORDER] Order expired penalty {"playerName":"Инженер","lost":4,"sessionCount":393}
+[15:03:09.601] [INFO] [ORDER] Order expired penalty {"playerName":"сонечка клюева67","lost":4,"sessionCount":389}
+[15:03:14.384] [INFO] [CHALLENGE] Team challenge completed {"kind":"gifts","bonus":54,"rewardPct":8,"sessionCount":448}
+[15:03:14.385] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":448,"targetCount":300,"dailyTotal":2550,"onlineClients":17}
+[15:03:15.246] [INFO] [DIRECTOR] Director mode changed {"mode":"heat","intensity":1.13,"paceLead":0.116,"label":"⚡ Ускорение ×1.13"}
+[15:03:15.467] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":451,"targetCount":300,"dailyTotal":2553,"onlineClients":17}
+[15:03:19.806] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":4,"sessionCount":449}
+[15:03:20.718] [INFO] [ORDER] Order expired penalty {"playerName":"алёна","lost":4,"sessionCount":446}
+[15:03:36.395] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":48.3,"heapMb":8.6,"phase":"PLAYING","clients":17,"players":13,"sessionCount":467,"dailyTotal":2577,"broadcasts":113}
+[15:03:43.788] [INFO] [ORDER] Order expired penalty {"playerName":"Инженер","lost":4,"sessionCount":468}
+[15:03:44.489] [INFO] [DIRECTOR] Director mode changed {"mode":"normal","intensity":1,"paceLead":0.089,"label":"В темпе"}
+[15:03:58.296] [INFO] [ORDER] Order expired penalty {"playerName":"алёна","lost":4,"sessionCount":478}
+[15:03:59.349] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":4,"sessionCount":474}
+[15:04:06.402] [INFO] [HEALTH] Heartbeat {"lagMs":7,"rssMb":48.3,"heapMb":8.4,"phase":"PLAYING","clients":17,"players":13,"sessionCount":480,"dailyTotal":2602,"broadcasts":112}
+[15:04:16.477] [INFO] [ORDER] Order expired penalty {"playerName":"кирусикс","lost":4,"sessionCount":488}
+[15:04:18.677] [INFO] [ORDER] Order expired penalty {"playerName":"маржона","lost":4,"sessionCount":487}
+[15:04:28.728] [INFO] [ORDER] Order expired penalty {"playerName":"сонечка клюева67","lost":4,"sessionCount":493}
+[15:04:30.467] [INFO] [GIFTS] Shift gift milestone reached {"sessionCount":500,"targetCount":300,"dailyTotal":2634,"onlineClients":17}
+[15:04:30.667] [INFO] [ORDER] Order expired penalty {"playerName":"алёна","lost":4,"sessionCount":496}
+[15:04:36.407] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":48.3,"heapMb":8.7,"phase":"PLAYING","clients":17,"players":13,"sessionCount":505,"dailyTotal":2643,"broadcasts":129}
+[15:04:42.239] [INFO] [ORDER] Order expired penalty {"playerName":"мира","lost":4,"sessionCount":502}
+[15:04:52.209] [INFO] [SHIFT] Victory reached {"manual":false,"sessionCount":514,"targetCount":300,"dailyTotal":2656,"shiftsCompleted":6}
+[15:05:06.422] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":58}
+[15:05:36.424] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:06:06.437] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:06:36.440] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:07:06.443] [INFO] [HEALTH] Heartbeat {"lagMs":3,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:07:36.459] [INFO] [HEALTH] Heartbeat {"lagMs":16,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:08:06.471] [INFO] [HEALTH] Heartbeat {"lagMs":12,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:08:36.484] [INFO] [HEALTH] Heartbeat {"lagMs":13,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:09:06.498] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:09:36.500] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:10:06.505] [INFO] [HEALTH] Heartbeat {"lagMs":5,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:10:36.520] [INFO] [HEALTH] Heartbeat {"lagMs":15,"rssMb":47.3,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:11:06.530] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":47.4,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:11:36.540] [INFO] [HEALTH] Heartbeat {"lagMs":10,"rssMb":47.4,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:12:06.542] [INFO] [HEALTH] Heartbeat {"lagMs":2,"rssMb":47.4,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:12:36.547] [INFO] [HEALTH] Heartbeat {"lagMs":4,"rssMb":47.4,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:13:06.560] [INFO] [HEALTH] Heartbeat {"lagMs":14,"rssMb":47.4,"heapMb":8.6,"phase":"VICTORY","clients":17,"players":13,"sessionCount":514,"dailyTotal":2656,"broadcasts":0}
+[15:13:22.688] [INFO] [WS] Client disconnected {"role":"admin","clients":16}
+[15:13:22.689] [INFO] [WS] Client disconnected {"role":"laptop","clients":15}
+[15:13:29.071] [INFO] [WS] Client disconnected {"role":"ue_main","clients":14}

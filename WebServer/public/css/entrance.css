@@ -1,0 +1,394 @@
+:root {
+  --bg-deep: #07111d;
+  --glass-bg: rgba(7, 23, 38, 0.80);
+  --glass-bg-strong: rgba(5, 18, 32, 0.88);
+  --teal-glow: rgba(45, 212, 191, 0.22);
+  --cyan: #38e8ff;
+  --cyan-soft: rgba(56, 232, 255, 0.22);
+  --cyan-border: rgba(56, 232, 255, 0.50);
+  --gold: #ffd54f;
+  --gold-warm: #f59e0b;
+  --gold-border: rgba(255, 213, 79, 0.62);
+  --text-main: #f0f9ff;
+  --text-dim: #9ec0d8;
+  --font-ui: 'Segoe UI', 'Inter', system-ui, -apple-system, Roboto, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--bg-deep);
+  color: var(--text-main);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+.stage {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+#entranceCanvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  z-index: 1;
+}
+
+/* Center Hallway HUD — positioned cleanly between left kiosk and right tree/window */
+.center-hud {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -48%);
+  z-index: 10;
+  width: min(860px, 47vw);
+  max-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, 1.4vh, 16px);
+  pointer-events: none;
+}
+
+@media (max-aspect-ratio: 4/3) {
+  .center-hud {
+    width: min(820px, 78vw);
+  }
+}
+
+/* Chamfered Dark-Teal Glass + Gold Panel */
+.chamfer-panel {
+  position: relative;
+  background: linear-gradient(160deg, rgba(10, 34, 52, 0.86) 0%, var(--glass-bg) 55%, rgba(5, 19, 32, 0.90) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid var(--gold-border);
+  clip-path: polygon(
+    14px 0%,
+    calc(100% - 14px) 0%,
+    100% 14px,
+    100% calc(100% - 14px),
+    calc(100% - 14px) 100%,
+    14px 100%,
+    0% calc(100% - 14px),
+    0% 14px
+  );
+  box-shadow:
+    0 14px 36px rgba(0, 8, 18, 0.65),
+    inset 0 1px 0 rgba(255, 232, 160, 0.25),
+    inset 0 0 28px rgba(56, 232, 255, 0.08);
+}
+
+.chamfer-panel::before {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border: 1px solid rgba(56, 232, 255, 0.26);
+  clip-path: polygon(
+    11px 0%,
+    calc(100% - 11px) 0%,
+    100% 11px,
+    100% calc(100% - 11px),
+    calc(100% - 11px) 100%,
+    11px 100%,
+    0% calc(100% - 11px),
+    0% 11px
+  );
+  pointer-events: none;
+}
+
+/* 1. Top Banner */
+.banner-card {
+  padding: clamp(12px, 1.6vh, 18px) clamp(18px, 2vw, 28px);
+  text-align: center;
+  border-color: var(--gold-border);
+}
+
+.banner-kicker-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 4px;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #64748b;
+  box-shadow: 0 0 8px rgba(100, 116, 139, 0.6);
+  transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.status-dot.online {
+  background: #34d399;
+  box-shadow: 0 0 10px rgba(52, 211, 153, 0.9);
+}
+
+.banner-kicker {
+  font-size: clamp(10px, 0.78vw, 13px);
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.banner-title {
+  font-size: clamp(22px, 2.35vw, 42px);
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  line-height: 1.08;
+  text-transform: uppercase;
+  background: linear-gradient(180deg, #ffffff 0%, #e0f7ff 58%, #ffd54f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 14px rgba(56, 232, 255, 0.35));
+}
+
+/* 2. Countdown to New Year */
+.countdown-card {
+  padding: clamp(10px, 1.3vh, 16px) clamp(16px, 1.8vw, 26px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(6px, 0.9vh, 10px);
+}
+
+.section-label {
+  font-size: clamp(11px, 0.85vw, 15px);
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  text-shadow: 0 0 12px rgba(255, 213, 79, 0.35);
+}
+
+.countdown-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(6px, 0.8vw, 14px);
+}
+
+.cd-cell {
+  min-width: clamp(64px, 5.4vw, 96px);
+  padding: clamp(6px, 0.8vh, 10px) clamp(8px, 0.8vw, 12px);
+  background: rgba(3, 14, 25, 0.86);
+  border: 1px solid rgba(56, 232, 255, 0.45);
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: inset 0 0 14px rgba(56, 232, 255, 0.14);
+}
+
+.cd-num {
+  font-size: clamp(24px, 2.5vw, 44px);
+  font-weight: 900;
+  line-height: 1;
+  color: var(--cyan);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 16px rgba(56, 232, 255, 0.55);
+}
+
+.cd-lbl {
+  margin-top: 4px;
+  font-size: clamp(9px, 0.65vw, 11px);
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--text-dim);
+  text-transform: uppercase;
+}
+
+.cd-sep {
+  font-size: clamp(22px, 2.2vw, 38px);
+  font-weight: 900;
+  color: var(--gold);
+  opacity: 0.85;
+  transform: translateY(-7px);
+}
+
+/* 3. Rolling Odometer Daily Counter */
+.odometer-card {
+  padding: clamp(10px, 1.3vh, 16px) clamp(16px, 1.8vw, 26px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.odometer-label-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.odometer-title {
+  font-size: clamp(13px, 1.05vw, 19px);
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-main);
+}
+
+.odometer-sub {
+  font-size: clamp(10px, 0.72vw, 13px);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+  text-transform: uppercase;
+}
+
+.odometer-wheels {
+  display: flex;
+  align-items: center;
+  gap: clamp(4px, 0.45vw, 7px);
+}
+
+.odo-slot {
+  width: clamp(34px, 2.6vw, 48px);
+  height: clamp(46px, 3.8vw, 64px);
+  overflow: hidden;
+  border-radius: 8px;
+  background: linear-gradient(180deg, #030c17 0%, #092136 50%, #030c17 100%);
+  border: 1.5px solid var(--gold-border);
+  box-shadow:
+    inset 0 6px 10px rgba(0, 0, 0, 0.65),
+    inset 0 -6px 10px rgba(0, 0, 0, 0.65),
+    0 0 14px rgba(255, 213, 79, 0.22);
+  position: relative;
+}
+
+.odo-slot::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 1px;
+  background: rgba(255, 213, 79, 0.22);
+  pointer-events: none;
+}
+
+.odo-reel {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.odo-digit {
+  height: clamp(46px, 3.8vw, 64px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(26px, 2.3vw, 40px);
+  font-weight: 900;
+  color: var(--gold);
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 0 14px rgba(255, 213, 79, 0.6);
+}
+
+/* 4. Four Gleaming Glass Nomination Cards */
+.nom-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(8px, 1vw, 14px);
+}
+
+.nom-card {
+  padding: clamp(10px, 1.25vh, 15px) clamp(12px, 1.2vw, 18px);
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 1vw, 15px);
+  min-height: clamp(78px, 9.6vh, 112px);
+  transition: border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.nom-card.has-winner {
+  border-color: rgba(255, 213, 79, 0.85);
+  box-shadow:
+    0 12px 30px rgba(0, 8, 18, 0.62),
+    0 0 22px rgba(255, 213, 79, 0.20),
+    inset 0 0 24px rgba(255, 213, 79, 0.08);
+}
+
+.nom-icon-box {
+  width: clamp(48px, 4.1vw, 72px);
+  height: clamp(48px, 4.1vw, 72px);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: radial-gradient(circle at 50% 45%, rgba(56, 232, 255, 0.22), rgba(4, 15, 27, 0.78));
+  border: 1px solid rgba(255, 213, 79, 0.42);
+  padding: 4px;
+}
+
+.nom-icon-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.55));
+}
+
+.nom-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.nom-title {
+  font-size: clamp(10px, 0.78vw, 13px);
+  font-weight: 800;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+  color: var(--gold);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.nom-winner {
+  font-size: clamp(15px, 1.35vw, 24px);
+  font-weight: 900;
+  color: var(--text-main);
+  line-height: 1.12;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.nom-winner.placeholder {
+  font-size: clamp(13px, 1.05vw, 18px);
+  font-weight: 700;
+  color: var(--text-dim);
+}
+
+.nom-score {
+  font-size: clamp(11px, 0.82vw, 14px);
+  font-weight: 700;
+  color: var(--cyan);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}

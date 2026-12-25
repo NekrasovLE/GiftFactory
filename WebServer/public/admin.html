@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Пульт преподавателя — Фабрика подарков Фотона</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+  <link rel="stylesheet" href="/css/admin.css" />
+</head>
+<body class="admin-page">
+  <div class="fairy-garland"></div>
+  <div class="admin-wrap">
+    <!-- Compact Header & Connections -->
+    <div class="holo-card admin-header">
+      <div class="admin-header-info">
+        <div class="admin-kicker">Кванториум // Панель управления сменой</div>
+        <div class="holo-title admin-main-title">🎛️ Пульт преподавателя — Фабрика подарков Фотона</div>
+      </div>
+      <div class="admin-header-badges" style="display:flex; flex-wrap:wrap; gap:8px;">
+        <button id="btnOpenAdminQr" type="button" class="badge qr-trigger-btn" title="Открыть крупный QR-код для телефона">📱 QR для телефона</button>
+        <span id="badgeAdminPin" class="badge special" style="display:none;" title="PIN для входа в пульт с телефона по Wi-Fi">PIN: ----</span>
+        <span id="badgeLaptops" class="badge">💻 Ноутбуков: 0</span>
+        <span id="badgeUEMain" class="badge">🧪 Колба: 0</span>
+        <span id="badgeUEEntrance" class="badge">🚪 Вход: 0</span>
+      </div>
+    </div>
+
+    <!-- Prominent Classroom Links Card (fetched from /api/info) -->
+    <section class="holo-card links-card" aria-label="Ссылки для класса">
+      <div class="links-card-header">
+        <div class="links-card-title">Ссылки для класса</div>
+        <span id="lanIpPill" class="links-card-ip-pill">LAN IP: определяю...</span>
+      </div>
+      <div class="links-grid">
+        <!-- Kids Laptops -->
+        <div class="link-tile primary">
+          <div>
+            <div class="link-tile-label">Ноутбуки детей</div>
+            <div id="urlLaptop" class="link-tile-url">http://...:8080</div>
+          </div>
+          <div class="link-tile-actions">
+            <button type="button" id="btnCopyLaptop" class="btn-link-action gold">Копировать</button>
+            <a id="btnDownloadBat" href="/api/laptop-launcher.bat" download="Play_GiftFactory.bat" class="btn-link-action">⬇ .bat для ноутбуков</a>
+          </div>
+        </div>
+
+        <!-- Entrance Screen -->
+        <div class="link-tile">
+          <div>
+            <div class="link-tile-label">Доп. экран (Вход / Номинации)</div>
+            <div id="urlEntrance" class="link-tile-url">http://...:8080/entrance</div>
+          </div>
+          <div class="link-tile-actions">
+            <a id="openEntrance" href="/entrance" target="_blank" rel="noopener" class="btn-link-action">Открыть</a>
+            <button type="button" id="btnCopyEntrance" class="btn-link-action">Копировать</button>
+          </div>
+        </div>
+
+        <!-- Main Capsule Screen -->
+        <div class="link-tile">
+          <div>
+            <div class="link-tile-label">Главный экран (Колба)</div>
+            <div id="urlCapsule" class="link-tile-url">http://...:8080/capsule</div>
+          </div>
+          <div class="link-tile-actions">
+            <a id="openCapsule" href="/capsule" target="_blank" rel="noopener" class="btn-link-action">Открыть</a>
+            <button type="button" id="btnCopyCapsule" class="btn-link-action">Копировать</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Compact QR Strip for Teacher's Phone -->
+      <div class="admin-qr-strip">
+        <button type="button" id="adminQrSmall" class="admin-qr-box" title="Нажмите, чтобы увеличить QR-код" aria-label="Увеличить QR-код для телефона"></button>
+        <div class="admin-qr-info">
+          <div class="link-tile-label admin-qr-label">📱 Пульт на телефоне</div>
+          <div id="urlAdmin" class="link-tile-url">http://...:8080/admin</div>
+          <div id="adminQrHint" class="admin-qr-hint">Наведите камеру телефона, чтобы открыть пульт</div>
+        </div>
+        <div class="admin-qr-actions">
+          <button type="button" id="btnCopyAdmin" class="btn-link-action">Копировать</button>
+          <button type="button" id="btnEnlargeAdminQr" class="btn-link-action gold">Увеличить QR</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mobile-only Sticky Top HUD (always visible while scrolling with one thumb) -->
+    <div class="holo-card mobile-sticky-hud" aria-label="Статус смены">
+      <div class="mobile-hud-top">
+        <span id="mBadgePhase" class="badge cal">⏳ Ожидание</span>
+        <span id="mBadgeSpecialOrder" class="badge special" style="display:none;">🎅 30с</span>
+        <span id="mBadgeTimer" class="timer-pill">⏱ 10:00</span>
+      </div>
+      <div class="mobile-hud-progress">
+        <div class="mobile-hud-progress-row">
+          <span id="mLblCount" class="progress-big">0 / 60 (0%)</span>
+          <span class="mobile-hud-daily">За день: <strong id="mLblDaily">0</strong> 🎁</span>
+        </div>
+        <div class="capsule-progress-shell mobile-hud-bar">
+          <div id="mBarFill" class="capsule-progress-fill" style="width: 2%;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ZONE 1: Collapsible Pre-Game Settings Accordion -->
+    <details id="preGameSettings" class="holo-card" open>
+      <summary>
+        <span class="summary-left">
+          <span class="summary-chevron">▶</span>
+          <span>⚙ Настройки перед стартом</span>
+        </span>
+        <span id="settingsSummaryMeta" class="summary-meta">10 мин • Средние (9–11) • Цель: 60</span>
+      </summary>
+      <div class="settings-body">
+        <div class="settings-grid">
+          <!-- Shift Duration -->
+          <div class="settings-block">
+            <div class="settings-block-title">⏱ Длительность смены</div>
+            <div class="dur-controls">
+              <button class="dur-btn" data-dur="7">7 мин</button>
+              <button class="dur-btn active" data-dur="10">10 мин</button>
+              <button class="dur-btn" data-dur="12">12 мин</button>
+              <div class="custom-dur-wrap">
+                <label for="inpCustomDur">Своё:</label>
+                <input id="inpCustomDur" class="num-input" type="number" min="1" max="60" value="10" />
+                <button id="btnApplyDur" class="btn-cyber btn-inline-ok">Ок</button>
+              </div>
+            </div>
+            <div style="font-size:12px; color:var(--text-muted);">Любое значение от 1 до 60 минут</div>
+          </div>
+
+          <!-- Group Difficulty -->
+          <div class="settings-block">
+            <div class="settings-block-title">🎚 Сложность группы</div>
+            <div class="preset-row">
+              <button class="preset-btn" data-diff="junior">
+                <div class="preset-age">🐣 6–8</div>
+                <div class="preset-label">Младшие</div>
+              </button>
+              <button class="preset-btn active" data-diff="middle">
+                <div class="preset-age">🔧 9–11</div>
+                <div class="preset-label">Средние</div>
+              </button>
+              <button class="preset-btn" data-diff="senior">
+                <div class="preset-age">⚡ 12–15</div>
+                <div class="preset-label">Старшие</div>
+              </button>
+              <button class="preset-btn preset-overdrive" data-diff="overdrive">
+                <div class="preset-age">🔥 Профи</div>
+                <div class="preset-label">Овердрайв</div>
+              </button>
+            </div>
+            <label class="chk-row" style="font-size:12px; color:var(--text-muted);">
+              <input type="checkbox" id="chkOverrideAll" checked /> Применить и к тем, у кого меняли вручную
+            </label>
+          </div>
+
+          <!-- Target Gifts & Toggles -->
+          <div class="settings-block">
+            <div class="settings-block-title">🎯 Цель колбы и механики</div>
+            <div class="target-input-row" style="display:flex; align-items:center; gap:8px;">
+              <label for="inpTarget" style="font-size:13px; flex:1;">Цель подарков (100%):</label>
+              <input id="inpTarget" class="num-input" type="number" min="5" max="5000" step="5" value="60" />
+              <button id="btnApplyTarget" class="btn-cyber btn-inline-ok">Ок</button>
+            </div>
+            <label class="chk-row">
+              <input type="checkbox" id="chkAutoTarget" checked /> Авто-расчёт цели в лобби (по детям, времени и сложности)
+            </label>
+            <label class="chk-row">
+              <input type="checkbox" id="chkAutoBalance" checked /> Авто-баланс (ИИ-директор по заряду и таймеру)
+            </label>
+            <label class="chk-row">
+              <input type="checkbox" id="chkVirus" checked /> Поломки от Вируса и штурм на 75%
+            </label>
+            <label class="chk-row">
+              <input type="checkbox" id="chkUrgent" checked /> Срочные заказы с золотым бонусом
+            </label>
+          </div>
+        </div>
+
+        <!-- Reset & Cleanup Row -->
+        <div class="settings-footer">
+          <button id="btnResetKeep" class="btn-cyber btn-reset-action">↺ Сброс счёта (оставить детей)</button>
+          <button id="btnResetKick" class="btn-cyber btn-danger btn-reset-action">🧹 Новая группа (очистить всё)</button>
+          <button id="btnResetDaily" class="btn-reset-daily">
+            Обнулить дневной счётчик (утро нового дня)
+          </button>
+        </div>
+      </div>
+    </details>
+
+    <!-- ZONE 2: Primary Live Controls (Always Front & Center) -->
+    <div class="holo-card live-panel">
+      <div class="live-header">
+        <div class="live-title">🎮 Пульт во время смены</div>
+        <div class="live-status-group">
+          <span id="badgePhase" class="badge lg cal">⏳ Ожидание старта</span>
+          <span id="badgeDirector" class="badge lg" title="Режим адаптивного ИИ-директора темпа">🎛 В темпе</span>
+          <span id="badgeSpecialOrder" class="badge lg special" style="display:none;">🎅 Спецзаказ: 30с</span>
+          <span id="badgeTimer" class="timer-pill">⏱ 10:00</span>
+        </div>
+      </div>
+
+      <!-- Big Clear Progress Bar -->
+      <div class="live-progress-wrap">
+        <div class="progress-meta">
+          <div>
+            <span style="font-size:15px; font-weight:700;">Заряд Энерго-колбы: </span>
+            <span id="lblCount" class="progress-big">0 / 60 (0%)</span>
+            <span id="lblStormHint" style="color:var(--text-muted); font-size:13px; margin-left:10px;">(Штурм на 75%)</span>
+          </div>
+          <div style="font-size:14px; color:var(--gold);">
+            Всего за день: <strong id="lblDaily">0</strong> 🎁
+          </div>
+        </div>
+        <div class="capsule-progress-shell" style="height:34px;">
+          <div id="barFill" class="capsule-progress-fill" style="width: 2%;"></div>
+        </div>
+      </div>
+
+      <!-- Primary Action Row -->
+      <div class="primary-actions">
+        <button id="btnStart" class="btn-cyber">🚀 СТАРТ СМЕНЫ</button>
+        <button id="btnPause" class="btn-cyber">⏸ Пауза</button>
+        <button id="btnVirus" class="btn-cyber btn-virus">👾 АТАКА ВИРУСА!</button>
+        <button id="btnMegaVirus" class="btn-cyber btn-mega-virus">🔥 МЕГА-БОСС (Ф2)</button>
+        <button id="btnSpecialOrder" class="btn-cyber btn-gold">🎅 Спецзаказ (30с)</button>
+        <button id="btnVictory" class="btn-cyber btn-gold">🏆 ФИНАЛ / САЛЮТ</button>
+        <button id="btnOvertime" class="btn-cyber">⏱ +2 мин</button>
+        <button id="btnReloadClients" class="btn-cyber">🔄 Обновить экраны</button>
+      </div>
+
+      <!-- Dedicated Charge Balance Strip -->
+      <div class="charge-strip">
+        <div class="charge-strip-header">
+          <div class="charge-strip-title">⚡ Баланс заряда колбы (режиссура смены)</div>
+          <div class="charge-strip-hint">Подкрутить прогресс на ±10%, чтобы уложиться точно в тайминг смены</div>
+        </div>
+        <div class="charge-btn-row">
+          <button id="btnChargePlus" class="btn-cyber btn-charge-plus">✨ Помочь детям (+10%)</button>
+          <button id="btnChargeMinus" class="btn-cyber btn-charge-minus">👾 Вирус украл заряд (−10%)</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Connected Laptops Table -->
+    <div class="holo-card kids-card-panel" style="padding:18px;">
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+        <div style="font-weight:700; font-size:16px;">💻 Ноутбуки инженеров</div>
+        <div style="font-size:13px; color:var(--text-muted);">Личную сложность ребёнка можно менять прямо во время смены</div>
+      </div>
+      <div class="kids-table-wrap" style="overflow-x:auto;">
+        <table id="kidsTable" class="kids-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Имя и упаковка</th>
+              <th>Клиент</th>
+              <th>Статус</th>
+              <th>Подарков</th>
+              <th>Золотых / Макс. комбо</th>
+              <th>Починок / Щитов</th>
+              <th>Личная сложность</th>
+            </tr>
+          </thead>
+          <tbody id="playersBody">
+            <tr class="empty-row"><td colspan="8" style="color:var(--text-muted); text-align:center; padding:22px;">Пока никто не подключился — откройте адрес сервера на ноутбуках</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Recent Events Feed -->
+    <div class="holo-card" style="padding:16px 18px;">
+      <div style="font-weight:700; font-size:15px; margin-bottom:8px;">📜 Живая лента событий фабрики</div>
+      <div id="eventsList" style="display:flex; flex-direction:column; gap:6px; font-size:13px; max-height:160px; overflow-y:auto;"></div>
+    </div>
+  </div>
+
+  <!-- Large QR Modal for Phone Access -->
+  <div id="adminQrModal" class="admin-pin-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="adminQrModalTitle">
+    <div class="holo-card admin-qr-modal-card">
+      <div class="admin-kicker">Пульт преподавателя на телефоне</div>
+      <h2 id="adminQrModalTitle" class="admin-pin-title">Отсканируйте QR-код</h2>
+      <div id="adminQrLarge" class="admin-qr-large-box"></div>
+      <div id="adminQrModalUrl" class="admin-qr-modal-url">http://...:8080/admin</div>
+      <div id="adminQrModalPin" class="admin-qr-modal-pin" hidden></div>
+      <button id="btnCloseAdminQr" type="button" class="btn-cyber admin-pin-submit">Закрыть</button>
+    </div>
+  </div>
+
+  <!-- Remote LAN Admin PIN Modal -->
+  <div id="adminPinModal" class="admin-pin-overlay" hidden role="dialog" aria-modal="true" aria-labelledby="adminPinTitle">
+    <div class="holo-card admin-pin-card">
+      <div class="admin-kicker">Защита пульта в локальной сети</div>
+      <h2 id="adminPinTitle" class="admin-pin-title">Введите PIN преподавателя</h2>
+      <p class="admin-pin-desc">4-значный PIN указан в окне сервера или вверху пульта на компьютере учителя.</p>
+      <input id="inpAdminPin" class="admin-pin-input" type="password" inputmode="numeric" maxlength="12" placeholder="••••" autocomplete="off" />
+      <div id="adminPinError" class="admin-pin-error" hidden>Неверный PIN. Попробуйте ещё раз.</div>
+      <button id="btnSubmitAdminPin" type="button" class="btn-cyber btn-gold admin-pin-submit">Войти в пульт</button>
+    </div>
+  </div>
+
+  <script src="/js/qr.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

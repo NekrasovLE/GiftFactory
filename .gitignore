@@ -1,0 +1,20 @@
+# Generated release archive (build on demand via Build_Release.bat)
+GiftFactory_Release.zip
+
+# Local laptop override IP saved by Play_GiftFactory.bat
+server_ip.txt
+
+# Per-classroom persistent daily counters (never overwrite on git update!)
+WebServer/data/daily_stats.json
+WebServer/data/*.bak
+
+# Manual root copy folder (keep WebServer/logs/ tracked so classroom logs sync to Git)
+/logs/
+
+# Temp & OS/IDE files
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
