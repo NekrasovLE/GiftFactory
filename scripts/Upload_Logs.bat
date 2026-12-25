@@ -9,7 +9,8 @@ rem  Commits and pushes ONLY WebServer\logs\ without touching
 rem  daily_stats.json or code files.
 rem ================================================================
 
-cd /d "%~dp0"
+for %%I in ("%~dp0..") do set "ROOT=%%~fI\"
+cd /d "%ROOT%"
 
 where git >nul 2>&1
 if errorlevel 1 (

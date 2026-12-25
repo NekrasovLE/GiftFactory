@@ -9,10 +9,9 @@ rem  Preserves WebServer\data\daily_stats.json and keeps larger
 rem  local WebServer\logs\*.log files intact during update.
 rem ================================================================
 
-cd /d "%~dp0"
-set "ROOT=%~dp0"
-set "BAK=%TEMP%\gf_update_bak_%PID%"
-if not defined PID set "BAK=%TEMP%\gf_update_bak"
+for %%I in ("%~dp0..") do set "ROOT=%%~fI\"
+cd /d "%ROOT%"
+set "BAK=%TEMP%\gf_update_bak"
 
 where git >nul 2>&1
 if errorlevel 1 (

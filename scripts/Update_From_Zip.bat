@@ -10,9 +10,10 @@ rem  Preserves WebServer\data\daily_stats.json, WebServer\logs\,
 rem  and server_ip.txt.
 rem ================================================================
 
-cd /d "%~dp0"
-set "ROOT=%~dp0"
+for %%I in ("%~dp0..") do set "ROOT=%%~fI\"
+cd /d "%ROOT%"
 set "ZIP=%ROOT%GiftFactory_Release.zip"
+if not exist "%ZIP%" if exist "%~dp0GiftFactory_Release.zip" set "ZIP=%~dp0GiftFactory_Release.zip"
 set "BAK=%TEMP%\gf_zip_bak"
 set "STAGE=%TEMP%\gf_zip_stage"
 

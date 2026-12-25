@@ -8,7 +8,8 @@ rem  Pure 7-bit ASCII (English) with CRLF line endings.
 rem  Runs unit tests, pulls remote logs, commits and pushes main.
 rem ================================================================
 
-cd /d "%~dp0"
+for %%I in ("%~dp0..") do set "ROOT=%%~fI\"
+cd /d "%ROOT%"
 
 where git >nul 2>&1
 if errorlevel 1 (
