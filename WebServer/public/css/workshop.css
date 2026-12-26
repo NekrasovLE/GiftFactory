@@ -1110,11 +1110,31 @@ body {
   background: rgba(6, 24, 40, 0.72);
   border: 1px solid rgba(56, 232, 255, 0.44);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.32);
+  font-family: var(--font-ui);
   font-size: 12px;
   font-weight: 700;
   color: #e6f8ff;
   z-index: 12;
-  pointer-events: none;
+  pointer-events: auto;
+  cursor: pointer;
+  transition: border-color 0.16s ease, background 0.16s ease, transform 0.14s ease;
+}
+
+.engineer-chip:hover {
+  border-color: #38e8ff;
+  background: rgba(10, 38, 62, 0.88);
+  transform: translateY(-1px);
+}
+
+.engineer-chip:active {
+  transform: translateY(0);
+}
+
+.engineer-chip-edit {
+  font-size: 11px;
+  color: #7ee7ff;
+  opacity: 0.85;
+  line-height: 1;
 }
 
 .engineer-chip-dot {
@@ -2900,6 +2920,38 @@ body {
   font-size: 13px;
   font-weight: 800;
   letter-spacing: 0.03em;
+}
+
+.lobby-wait-actions {
+  margin-top: 18px;
+  display: flex;
+  justify-content: center;
+}
+
+.lobby-edit-btn {
+  padding: 11px 22px;
+  border-radius: 12px;
+  border: 1.5px solid rgba(56, 232, 255, 0.72);
+  background: linear-gradient(180deg, rgba(16, 62, 92, 0.92), rgba(8, 32, 54, 0.96));
+  color: #e6fbff;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.36), 0 0 14px rgba(56, 232, 255, 0.22);
+  transition: transform 0.14s ease, border-color 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+}
+
+.lobby-edit-btn:hover {
+  border-color: var(--mint);
+  background: linear-gradient(180deg, rgba(22, 82, 118, 0.96), rgba(12, 44, 72, 0.98));
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.42), 0 0 18px rgba(90, 247, 208, 0.34);
+  transform: translateY(-1px);
+}
+
+.lobby-edit-btn:active {
+  transform: translateY(0) scale(0.98);
 }
 
 /* ==================== LIVE ORDER TIMER BAR ==================== */

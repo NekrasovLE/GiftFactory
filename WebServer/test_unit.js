@@ -553,6 +553,22 @@ function tests() {
     assert.strictEqual(stateFrom(admin).leaderboard.length, 1, 'no duplicate leaderboard row allowed');
     assert.strictEqual(stateFrom(admin).leaderboard[0].giftsSent, 5);
     assert.strictEqual(stateFrom(admin).sessionCount, 5, 'sessionCount must stay untouched');
+
+    // Editing name & wrap color/pattern mid-shift updates the same record without duplicates or losing progress
+    room.handleMessage(kidB, {
+      type: 'REGISTER',
+      playerId: 'new_tok',
+      name: 'Алиса-Про',
+      wrapColor: '#22c55e',
+      wrapPattern: 'rocket',
+      clientType: 'Web',
+    });
+    const edited = stateFrom(admin).leaderboard;
+    assert.strictEqual(edited.length, 1, 'profile edit must not duplicate leaderboard row');
+    assert.strictEqual(edited[0].name, 'Алиса-Про', 'profile edit must update name');
+    assert.strictEqual(edited[0].wrapColor, '#22c55e', 'profile edit must update wrapColor');
+    assert.strictEqual(edited[0].wrapPattern, 'rocket', 'profile edit must update wrapPattern');
+    assert.strictEqual(edited[0].giftsSent, 5, 'profile edit must keep giftsSent === 5');
   }
 }
 

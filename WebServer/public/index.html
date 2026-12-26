@@ -209,10 +209,11 @@
         </div>
 
         <!-- SUBTLE ENGINEER BADGE TOP-RIGHT -->
-        <div id="engineer-chip" class="engineer-chip" hidden>
+        <button id="engineer-chip" class="engineer-chip" type="button" hidden title="Изменить имя и упаковку">
           <span id="engineer-chip-dot" class="engineer-chip-dot" title="Цвет упаковки"></span>
           <span id="engineer-chip-name" class="engineer-chip-name">Макс</span>
-        </div>
+          <span class="engineer-chip-edit" aria-hidden="true">✎</span>
+        </button>
       </main>
 
       <!-- BENCH-APRON STATION-BOUND CONTROL BAR (4 ALIGNED GROUPS + CONVEYOR CONTROLS) -->
@@ -446,6 +447,11 @@
         <h2 id="lobby-wait-title" class="pause-title">Ждём общего начала смены!</h2>
         <p id="lobby-wait-subtitle" class="pause-subtitle">Твой конвейер готов. Как только преподаватель нажмёт «СТАРТ СМЕНЫ», игра начнётся у всех одновременно!</p>
         <div id="lobby-wait-count" class="lobby-wait-count">Подключено инженеров: 1</div>
+        <div class="lobby-wait-actions">
+          <button id="btn-edit-profile-lobby" class="lobby-edit-btn" type="button">
+            ✎ Изменить имя и упаковку
+          </button>
+        </div>
       </div>
     </section>
 

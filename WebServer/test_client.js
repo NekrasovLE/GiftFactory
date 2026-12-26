@@ -816,6 +816,106 @@ async function main() {
     }
   }
 
+  // Test 13: Enter key guard in registration & reopen profile editor in LOBBY / PLAYING
+  {
+    ui.resetRegistrationFormForNewGroup();
+    game.started = false;
+    game.editingProfile = false;
+    game.victoryShown = false;
+    game.gifts = [];
+    game.giftsSent = 0;
+    serverState.phase = 'LOBBY';
+    serverState.paused = false;
+    serverState.virusAttack.active = false;
+    game.bossStorm.active = false;
+    game.stationHack.active = false;
+    game.pixelModal.active = false;
+    game.beltVirus.active = false;
+    game.cyberDash.active = false;
+
+    ui.initRegistrationUI();
+
+    // Pressing Enter inside #reg-name must NOT accidentally start the shift
+    el.regName.value = 'Миша';
+    profile.name = 'Миша';
+    el.regName.dispatchEvent({ type: 'keydown', key: 'Enter' });
+    assert.strictEqual(game.started, false, 'Enter in #reg-name must NOT start the shift');
+
+    // Start shift in LOBBY with accidental empty name -> defaults to 'Инженер'
+    el.regName.value = '';
+    profile.name = '';
+    ui.startShift(true);
+    assert.strictEqual(game.started, true);
+    assert.strictEqual(profile.name, 'Инженер');
+    assert.strictEqual(el.lobbyWaitOverlay.hidden, false, '#lobby-wait-overlay must show in LOBBY');
+
+    // Click #btn-edit-profile-lobby -> opens registration editor & clears default 'Инженер'
+    el.btnEditProfileLobby.dispatchEvent({ type: 'click' });
+    assert.strictEqual(game.editingProfile, true, 'openProfileEditor must set editingProfile=true');
+    assert.strictEqual(el.regName.value, '', 'default Инженер should clear for fresh name input');
+    assert.strictEqual(el.regOverlay.classList.contains('is-hidden'), false, '#reg-overlay must be visible');
+    assert.strictEqual(el.lobbyWaitOverlay.hidden, true, '#lobby-wait-overlay must hide while editing');
+    assert.strictEqual(el.btnStartShift.textContent, 'СОХРАНИТЬ И ВЕРНУТЬСЯ!');
+
+    // Save updated name, color & pattern in LOBBY
+    el.regName.value = 'Миша';
+    profile.wrapColorId = 'emerald';
+    profile.wrapPatternId = 'rocket';
+    ui.startShift(true);
+    assert.strictEqual(game.editingProfile, false);
+    assert.strictEqual(profile.name, 'Миша');
+    assert.strictEqual(sessionStorage.getItem('gf_last_name'), 'Миша');
+    assert.strictEqual(sessionStorage.getItem('gf_wrap_color'), 'emerald');
+    assert.strictEqual(sessionStorage.getItem('gf_wrap_pattern'), 'rocket');
+    assert.strictEqual(el.engineerChipName.textContent, 'Миша');
+    assert.strictEqual(el.btnStartShift.textContent, 'НАЧАТЬ СМЕНУ!');
+    assert.strictEqual(el.lobbyWaitOverlay.hidden, false, '#lobby-wait-overlay must return after saving in LOBBY');
+
+    // During PLAYING: #engineer-chip click opens editor without losing giftsSent or active belt gifts
+    serverState.phase = 'PLAYING';
+    game.giftsSent = 7;
+    conveyor.spawnGiftOnBelt();
+    const beltCountBefore = game.gifts.length;
+    assert.ok(beltCountBefore >= 1, 'belt should have an active gift');
+
+    el.engineerChip.dispatchEvent({ type: 'click' });
+    assert.strictEqual(game.editingProfile, true, '#engineer-chip must open profile editor in PLAYING');
+    el.regName.value = 'Мишаня';
+    profile.wrapColorId = 'azure';
+    ui.startShift(true);
+    assert.strictEqual(game.editingProfile, false);
+    assert.strictEqual(profile.name, 'Мишаня');
+    assert.strictEqual(game.giftsSent, 7, 'editing profile must preserve giftsSent');
+    assert.strictEqual(game.gifts.length, beltCountBefore, 'editing profile must NOT reset active conveyor gifts');
+
+    // Blocked during active bossStorm / stationHack
+    game.bossStorm.active = true;
+    ui.openProfileEditor();
+    assert.strictEqual(game.editingProfile, false, 'profile editor must be blocked during bossStorm');
+    game.bossStorm.active = false;
+    game.stationHack.active = true;
+    ui.openProfileEditor();
+    assert.strictEqual(game.editingProfile, false, 'profile editor must be blocked during stationHack');
+    game.stationHack.active = false;
+
+    // LOBBY -> PLAYING while editingProfile -> saving spawns the first gift
+    serverState.phase = 'LOBBY';
+    game.gifts = [];
+    ui.openProfileEditor();
+    assert.strictEqual(game.editingProfile, true);
+    serverState.phase = 'PLAYING';
+    ui.startShift(true);
+    assert.ok(game.gifts.length >= 1, 'returning from lobby profile edit after shift start must spawn a gift');
+
+    // showVictory closes editingProfile and hides #reg-overlay
+    ui.openProfileEditor();
+    assert.strictEqual(game.editingProfile, true);
+    ui.showVictory(42);
+    assert.strictEqual(game.editingProfile, false, 'showVictory must clear editingProfile');
+    assert.strictEqual(el.regOverlay.classList.contains('is-hidden'), true, 'showVictory must hide #reg-overlay');
+    assert.strictEqual(el.btnStartShift.textContent, 'НАЧАТЬ СМЕНУ!');
+  }
+
   console.log('[CLIENT] ALL CHECKS PASSED!');
 }
 

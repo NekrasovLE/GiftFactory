@@ -96,6 +96,7 @@ export function setKnownGroupEpoch(epoch) {
 
 export const game = {
   started: false,
+  editingProfile: false,
   giftsSent: 0,
   combo: 0,
   maxCombo: 0,
@@ -488,6 +489,7 @@ export const el = {
   lobbyWaitOverlay: document.getElementById('lobby-wait-overlay'),
   lobbyWaitSubtitle: document.getElementById('lobby-wait-subtitle'),
   lobbyWaitCount: document.getElementById('lobby-wait-count'),
+  btnEditProfileLobby: document.getElementById('btn-edit-profile-lobby'),
   pauseOverlay: document.getElementById('pause-overlay'),
   workshopCanvas: document.getElementById('workshop-canvas'),
 

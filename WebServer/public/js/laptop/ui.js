@@ -60,7 +60,7 @@ export function updateWsIndicator() {
 }
 
 export function updateShiftOverlays() {
-  const waiting = game.started && isWaitingForStart();
+  const waiting = game.started && !game.editingProfile && isWaitingForStart();
   if (el.lobbyWaitOverlay) {
     el.lobbyWaitOverlay.hidden = !waiting;
     if (waiting) {
@@ -75,15 +75,27 @@ export function updateShiftOverlays() {
     }
   }
   if (el.pauseOverlay) {
-    el.pauseOverlay.hidden = !(game.started && serverState.paused && !waiting);
+    el.pauseOverlay.hidden = !(game.started && !game.editingProfile && serverState.paused && !waiting);
   }
   if (el.specialOrderVignette) {
-    el.specialOrderVignette.hidden = !(game.started && serverState.specialOrderActive && !serverState.paused && !waiting);
+    el.specialOrderVignette.hidden = !(
+      game.started &&
+      !game.editingProfile &&
+      serverState.specialOrderActive &&
+      !serverState.paused &&
+      !waiting
+    );
   }
   if (el.challengePill) {
     const ch = serverState.teamChallenge;
     const showCh = Boolean(
-      game.started && !waiting && !serverState.paused && serverState.phase === 'PLAYING' && ch && ch.active
+      game.started &&
+        !game.editingProfile &&
+        !waiting &&
+        !serverState.paused &&
+        serverState.phase === 'PLAYING' &&
+        ch &&
+        ch.active
     );
     el.challengePill.hidden = !showCh;
     if (showCh && el.challengeText) {
@@ -195,6 +207,10 @@ export function showVictory(totalCount) {
     game.iceFreeze.active = false;
     game.iceFreeze.shardsLeft = 0;
   }
+  game.editingProfile = false;
+  if (el.btnStartShift) el.btnStartShift.textContent = 'НАЧАТЬ СМЕНУ!';
+  if (el.regOverlay) el.regOverlay.classList.add('is-hidden');
+  if (el.app) el.app.classList.remove('is-registering');
   game.victoryShown = true;
   const pct = Math.max(0, Math.min(100, Math.round(serverState.progressPct || 0)));
   if (el.victoryKicker) {
@@ -232,6 +248,8 @@ export function resetRegistrationFormForNewGroup() {
   rotatePlayerId();
   profile.name = '';
   profile.registered = false;
+  game.editingProfile = false;
+  if (el.btnStartShift) el.btnStartShift.textContent = 'НАЧАТЬ СМЕНУ!';
   if (el.regName) {
     el.regName.value = '';
     setTimeout(() => {
@@ -333,11 +351,18 @@ export function initRegistrationUI() {
 
   el.regName.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') {
-      startShift();
+      e.preventDefault();
+      if (typeof el.regName.blur === 'function') el.regName.blur();
     }
   });
 
   el.btnStartShift.addEventListener('click', startShift);
+  if (el.btnEditProfileLobby) {
+    el.btnEditProfileLobby.addEventListener('click', openProfileEditor);
+  }
+  if (el.engineerChip) {
+    el.engineerChip.addEventListener('click', openProfileEditor);
+  }
   if (el.btnVictoryClose) {
     el.btnVictoryClose.addEventListener('click', () => {
       el.victoryOverlay.hidden = true;
@@ -409,9 +434,44 @@ export function redrawPatternThumbnails() {
   });
 }
 
+export function openProfileEditor() {
+  if (!game.started || game.editingProfile || game.victoryShown || serverState.phase === 'VICTORY') return;
+  if (
+    game.bossStorm.active ||
+    game.stationHack.active ||
+    game.pixelModal.active ||
+    game.beltVirus.active ||
+    game.cyberDash.active
+  ) {
+    return;
+  }
+
+  game.editingProfile = true;
+  el.regName.value = profile.name && profile.name !== 'Инженер' ? profile.name : '';
+  profile.name = el.regName.value;
+  updateGreeting();
+  syncRegistrationSelections();
+  if (el.btnStartShift) el.btnStartShift.textContent = 'СОХРАНИТЬ И ВЕРНУТЬСЯ!';
+  el.app.classList.add('is-registering');
+  el.regOverlay.classList.remove('is-hidden');
+  updateShiftOverlays();
+  sfx.click();
+  setTimeout(() => {
+    try {
+      el.regName.focus();
+    } catch {
+      // ignore
+    }
+  }, 60);
+}
+
 export function startShift(silent = false) {
-  if (game.started) return;
-  const cleanName = (el.regName.value || '').trim() || profile.name || 'Инженер';
+  if (game.started && !game.editingProfile) return;
+  const wasEditing = Boolean(game.editingProfile);
+  const wasAlreadyStarted = Boolean(game.started);
+  const cleanName = wasEditing
+    ? (el.regName.value || '').trim() || 'Инженер'
+    : (el.regName.value || '').trim() || profile.name || 'Инженер';
   profile.name = cleanName;
   profile.registered = true;
   writeStorage(sessionStorage, 'gf_last_name', cleanName);
@@ -422,6 +482,10 @@ export function startShift(silent = false) {
   if (!silent) sfx.startShift();
   sendRegister();
 
+  game.editingProfile = false;
+  game.started = true;
+  if (el.btnStartShift) el.btnStartShift.textContent = 'НАЧАТЬ СМЕНУ!';
+
   el.regOverlay.classList.add('is-hidden');
   el.app.classList.remove('is-registering');
 
@@ -431,12 +495,17 @@ export function startShift(silent = false) {
   el.engineerChipDot.style.background = color.hex;
   el.engineerChipDot.style.boxShadow = `0 0 8px ${color.hex}`;
 
-  game.started = true;
-  setFotonMood('wave', 2200);
-  resetConveyorQueue();
-  if (serverState.phase === 'VICTORY') {
+  if (!wasAlreadyStarted) {
+    setFotonMood('wave', 2200);
+    resetConveyorQueue();
+    if (serverState.phase === 'VICTORY') {
+      showVictory(serverState.sessionCount);
+    } else if (!isWaitingForStart()) {
+      spawnGiftOnBelt();
+    }
+  } else if (serverState.phase === 'VICTORY') {
     showVictory(serverState.sessionCount);
-  } else if (!isWaitingForStart()) {
+  } else if (!isWaitingForStart() && game.gifts.length === 0) {
     spawnGiftOnBelt();
   }
   updateShiftOverlays();

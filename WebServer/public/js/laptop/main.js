@@ -123,12 +123,18 @@ setNetHandlers({
     lastServerPhase = nextPhase;
 
     if (prevPhase === 'LOBBY' && (nextPhase === 'PLAYING' || nextPhase === 'FINAL_STORM') && game.started) {
-      resetConveyorQueue();
-      spawnGiftOnBelt();
-      sfx.startShift();
-      setFotonMood('wave', 2200);
-      renderOrderCard();
-      renderControlDeck();
+      if (game.editingProfile) {
+        if (nextPhase === 'FINAL_STORM') {
+          startShift(true);
+        }
+      } else {
+        resetConveyorQueue();
+        spawnGiftOnBelt();
+        sfx.startShift();
+        setFotonMood('wave', 2200);
+        renderOrderCard();
+        renderControlDeck();
+      }
     }
 
     if (nextPhase === 'VICTORY' && game.started) {
@@ -145,6 +151,7 @@ setNetHandlers({
   onVirusAttackState: () => {
     if (!game.started) return;
     if (serverState.virusAttack.active || serverState.phase === 'FINAL_STORM') {
+      if (game.editingProfile) startShift(true);
       const nextPhase = Number(serverState.virusAttack.bossPhase) === 2 ? 2 : 1;
       if (!game.bossStorm.active || (!game.bossStorm.localOnly && Number(game.bossStorm.bossPhase) !== nextPhase)) {
         startBossStorm(false, nextPhase);
@@ -188,6 +195,7 @@ setNetHandlers({
     const busy =
       game.stationHack.active || game.pixelModal.active || game.beltVirus.active || game.bossStorm.active;
     if (msg.reason === 'storm' || msg.reason === 'mega_storm' || Number(msg.bossPhase) === 2) {
+      if (game.editingProfile) startShift(true);
       startBossStorm(false, Number(msg.bossPhase) === 2 ? 2 : 1);
     } else if (msg.glitchType === 'catch_virus') {
       if (!busy) startBeltVirus();
@@ -291,6 +299,7 @@ function update(dt, nowMs) {
   game.beltReversing = game.gifts.some((g) => g.state === 'moving' && g.tierPhase === 'reversing');
   const conveyorPaused =
     serverState.paused ||
+    game.editingProfile ||
     game.stationHack.active ||
     game.pixelModal.active ||
     game.beltDriveMode === 'stop' ||
@@ -355,7 +364,7 @@ function update(dt, nowMs) {
     }
   }
 
-  if (!game.started || serverState.paused || isWaitingForStart()) return;
+  if (!game.started || game.editingProfile || serverState.paused || isWaitingForStart()) return;
 
   // Calibration hack bar oscillation (faster on senior / overdrive)
   if (game.stationHack.active && game.stationHack.mode === 'calib') {
@@ -472,7 +481,7 @@ function frame(nowMs) {
   const timeSec = nowMs * 0.001;
 
   update(dt, nowMs);
-  const regOpen = !game.started && el.regOverlay && !el.regOverlay.classList.contains('is-hidden');
+  const regOpen = (!game.started || game.editingProfile) && el.regOverlay && !el.regOverlay.classList.contains('is-hidden');
   const fullOverlayOpen =
     game.cyberDash.active ||
     game.pixelModal.active ||
@@ -581,7 +590,7 @@ el.btnPixelClear.addEventListener('click', () => {
 });
 
 el.workshopCanvas.addEventListener('pointerdown', (e) => {
-  if (!game.started || isWaitingForStart() || serverState.paused || game.stationHack.active || game.pixelModal.active) return;
+  if (!game.started || game.editingProfile || isWaitingForStart() || serverState.paused || game.stationHack.active || game.pixelModal.active) return;
   const rect = el.workshopCanvas.getBoundingClientRect();
   const mx = e.clientX - rect.left;
   const my = e.clientY - rect.top;
